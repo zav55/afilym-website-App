@@ -6,6 +6,10 @@ Everything for the EFILYM website (Pakistan) lives in this repo: research, photo
 - **Contact:** 03268639654 · 03226388281 · khanefilym@gmail.com · Shahpur Sadar, Sargodha
 - **Whiteboard (visual version of this research):** https://claude.ai/artifact/8JHi7Hn6bVstFED9viJ9kY
 
+## Make images
+
+**[FLOW-PROMPTS.md](FLOW-PROMPTS.md)** has all 24 Google Flow prompts (4 per collection), each with the reference photos to upload. Save finished images in `generated/<collection>/`.
+
 ## Where things are
 
 | Folder | What's in it |
