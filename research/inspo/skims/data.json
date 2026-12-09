@@ -1,0 +1,5322 @@
+{
+ "site": "skims",
+ "capturedAt": "2026-12-06T21:36:30.834Z",
+ "pages": {
+  "home": {
+   "status": 200,
+   "finalUrl": "https://skims.com/",
+   "headerAtTop": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "bottom": 48,
+    "underTags": [
+     "DIV.absolute inset-0 flex size-ful",
+     "DIV.relative mx-auto h-9 w-full it",
+     "DIV.min-w-0 flex-1",
+     "DIV.flex w-full items-center gap-6",
+     "DIV.relative flex items-center bor",
+     "NAV."
+    ]
+   },
+   "data": {
+    "url": "https://skims.com/",
+    "title": "SKIMS | Solutions For Every Body",
+    "docHeight": 4355,
+    "typography": {
+     "h1": [
+      {
+       "text": "THE SKIMS HOLIDAY SHOP",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "48px",
+       "fontWeight": "900",
+       "lineHeight": "56px",
+       "letterSpacing": "1.2px",
+       "textTransform": "uppercase",
+       "color": "#f6f6f6",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "NEW ARRIVALS",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "48px",
+       "fontWeight": "900",
+       "lineHeight": "56px",
+       "letterSpacing": "1.2px",
+       "textTransform": "uppercase",
+       "color": "#f6f6f6",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "NIKESKIMS WINTER TRAIN",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "48px",
+       "fontWeight": "900",
+       "lineHeight": "56px",
+       "letterSpacing": "1.2px",
+       "textTransform": "uppercase",
+       "color": "#f6f6f6",
+       "fontStyle": "normal"
+      }
+     ],
+     "h2": [
+      {
+       "text": "GET YOUR GIFTS ON TIME!",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "24px",
+       "fontWeight": "900",
+       "lineHeight": "30px",
+       "letterSpacing": "0.6px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Standard Shipping",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "700",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Express Shipping",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "700",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h3": [
+      {
+       "text": "HELP",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "900",
+       "lineHeight": "20px",
+       "letterSpacing": "0.4px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "MORE",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "900",
+       "lineHeight": "20px",
+       "letterSpacing": "0.4px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h4": [],
+     "body": [
+      {
+       "text": "Skip to main content\nSign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nC",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000",
+       "fontStyle": "normal"
+      }
+     ],
+     "p": [
+      {
+       "text": "The sets you'll live in—your most effortless outfits start here",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#ffffff",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Cozy jackets and zip-ups that bring plush softness to your seasonal outerwear",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#ffffff",
+       "fontStyle": "normal"
+      }
+     ],
+     "nav": [
+      {
+       "text": "New",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#ffffff",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Holiday Shop",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#ffffff",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Best Sellers",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#ffffff",
+       "fontStyle": "normal"
+      }
+     ],
+     "button": [
+      {
+       "text": "Sign Up for Email & SMS",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "USD",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Live Chat",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "28px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "price": [],
+     "input": []
+    },
+    "fontFamilies": [
+     [
+      "Inter, sans-serif",
+      62
+     ],
+     [
+      "T-Star, sans-serif",
+      17
+     ]
+    ],
+    "fontSizeWeight": [
+     [
+      "12px/400",
+      28
+     ],
+     [
+      "14px/700",
+      17
+     ],
+     [
+      "16px/900",
+      8
+     ],
+     [
+      "16px/400",
+      7
+     ],
+     [
+      "48px/900",
+      4
+     ],
+     [
+      "12px/700",
+      4
+     ],
+     [
+      "16px/700",
+      3
+     ],
+     [
+      "14px/400",
+      3
+     ],
+     [
+      "24px/900",
+      2
+     ],
+     [
+      "30px/900",
+      2
+     ],
+     [
+      "36px/900",
+      1
+     ]
+    ],
+    "bgColors": [
+     [
+      "#ffffff",
+      18
+     ],
+     [
+      "#2d2a26",
+      2
+     ],
+     [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.16)",
+      1
+     ],
+     [
+      "#eee6da",
+      1
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.04)",
+      1
+     ]
+    ],
+    "bgColorsByArea": [
+     [
+      "#ffffff",
+      8614
+     ],
+     [
+      "#eee6da",
+      412
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.04)",
+      18
+     ],
+     [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.16)",
+      16
+     ],
+     [
+      "#2d2a26",
+      2
+     ]
+    ],
+    "textColors": [
+     [
+      "#2d2a26",
+      41
+     ],
+     [
+      "#ffffff",
+      23
+     ],
+     [
+      "#f6f6f6",
+      8
+     ],
+     [
+      "#000000",
+      6
+     ],
+     [
+      "#986b58",
+      1
+     ]
+    ],
+    "htmlBg": "#000000 a0",
+    "bodyBg": "#000000 a0",
+    "rootVarsSample": {
+     "--oke-widget-spaceAbove": "20px",
+     "--oke-widget-spaceBelow": "20px",
+     "--oke-starRating-spaceAbove": "0",
+     "--oke-starRating-spaceBelow": "0",
+     "--oke-button-backgroundColor": "#f7f7f8",
+     "--oke-button-backgroundColorHover": "#f4f4f6",
+     "--oke-button-backgroundColorActive": "#676986",
+     "--oke-button-textColor": "#272d45",
+     "--oke-button-textColorHover": "#272d45",
+     "--oke-button-textColorActive": "#fff",
+     "--oke-button-borderColor": "#dbdde4",
+     "--oke-button-borderColorHover": "#dbdde4",
+     "--oke-button-borderColorActive": "#676986",
+     "--oke-button-borderRadius": "4px",
+     "--oke-button-borderWidth": "1px",
+     "--oke-button-fontWeight": "700",
+     "--oke-button-fontSize": "var(--oke-text-regular,14px)",
+     "--oke-button-fontFamily": "inherit",
+     "--oke-border-color": "#e5e5eb",
+     "--oke-border-width": "1px",
+     "--oke-text-primaryColor": "#2d2a26",
+     "--oke-text-secondaryColor": "#676986",
+     "--oke-text-fontFamily": "inherit",
+     "--oke-avatar-backgroundColor": "#e5e5eb",
+     "--oke-avatar-placeholderTextColor": "#2c3e50",
+     "--oke-highlightColor": "#0e7a82",
+     "--oke-shadingColor": "#f7f7f8",
+     "--oke-attributeBar-shadingColor": "#9a9db1",
+     "--oke-attributeBar-borderColor": "undefined",
+     "--oke-attributeBar-backgroundColor": "#d3d4dd",
+     "--oke-attributeBar-markerColor": "#00caaa",
+     "--oke-filter-backgroundColor": "#fff",
+     "--oke-filter-backgroundColorActive": "#676986",
+     "--oke-filter-borderColor": "#dbdde4",
+     "--oke-filter-borderColorActive": "#676986",
+     "--oke-filter-textColor": "#2c3e50",
+     "--oke-filter-textColorActive": "#fff",
+     "--oke-filter-borderRadius": "100px",
+     "--oke-filter-searchHighlightColor": "#b2f9e9",
+     "--oke-mediaGrid-chevronColor": "#676986",
+     "--oke-stars-foregroundColor": "#2d2a26",
+     "--oke-stars-backgroundColor": "#e5e5e5",
+     "--oke-stars-borderWidth": "0"
+    },
+    "buttons": [
+     {
+      "text": "Sign Up for Email & SMS",
+      "h": 16,
+      "w": 138,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "USD",
+      "h": 18,
+      "w": 61,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 16px 400 none ls:normal"
+     },
+     {
+      "text": "Live Chat",
+      "h": 28,
+      "w": 53,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     }
+    ],
+    "inputs": [
+     {
+      "type": "search",
+      "ph": "Search",
+      "h": 18,
+      "radius": "0px",
+      "border": "0px solid rgb(255, 255, 255)",
+      "bg": "#000000 a0",
+      "font": "Inter 16px"
+     },
+     {
+      "type": "email",
+      "ph": "your email",
+      "h": 18,
+      "radius": "0px",
+      "border": "0px solid rgb(45, 42, 38)",
+      "bg": "#000000 a0",
+      "font": "Inter 16px"
+     }
+    ],
+    "maxWidths": [
+     [
+      "50%",
+      4
+     ],
+     [
+      "768px",
+      1
+     ],
+     [
+      "1600px",
+      1
+     ]
+    ],
+    "commonContentWidths": [
+     [
+      "672 (left 24)",
+      15
+     ],
+     [
+      "672 (left 384)",
+      5
+     ],
+     [
+      "1344 (left 48)",
+      4
+     ],
+     [
+      "1307 (left 24)",
+      3
+     ],
+     [
+      "962 (left 16)",
+      3
+     ],
+     [
+      "720 (left 0)",
+      3
+     ],
+     [
+      "620 (left 410)",
+      2
+     ],
+     [
+      "768 (left 336)",
+      2
+     ]
+    ],
+    "header": {
+     "tag": "HEADER",
+     "cls": "sticky top-0 z-50 w-full",
+     "h": 48,
+     "top": 0,
+     "position": "sticky",
+     "bg": "#000000 a0",
+     "positionChain": [
+      "HEADER.sticky top-0 z-50 w-full:sticky top=0px z=50"
+     ],
+     "children": [
+      {
+       "tag": "NAV",
+       "cls": "",
+       "h": 48,
+       "top": 0,
+       "bg": "#000000 a0",
+       "pos": "static",
+       "text": "Sign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nClothing\nBras\nUnderwear\nShapewear\nMens\nAccessories\nKids\nSale\nS"
+      }
+     ]
+    },
+    "fixedOrSticky": [
+     {
+      "tag": "HEADER",
+      "cls": "sticky top-0 z-50 w-full",
+      "pos": "sticky",
+      "top": 0,
+      "h": 48,
+      "w": 1440,
+      "bg": "#000000 a0",
+      "text": "Sign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nCl"
+     }
+    ],
+    "topStrip": [
+     "Sign Up for Email & SMS"
+    ],
+    "sections": [
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 48,
+      "h": 624,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "THE SKIMS HOLIDAY SHOP"
+      ],
+      "imgs": 2,
+      "videos": 0,
+      "links": 3,
+      "text": "THE SKIMS HOLIDAY SHOP You’ve waited all year for this—everything you need for the holiday season is here. Shop Now"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 672,
+      "h": 20,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [],
+      "imgs": 0,
+      "videos": 0,
+      "links": 0,
+      "text": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 692,
+      "h": 481,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [],
+      "imgs": 4,
+      "videos": 0,
+      "links": 4,
+      "text": "GIFTS FOR HER GIFTS FOR HIM MATCHING FAMILY PJS SEXY GIFTS"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 1173,
+      "h": 286,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "GET YOUR GIFTS ON TIME!",
+       "Standard Shipping",
+       "Express Shipping"
+      ],
+      "imgs": 3,
+      "videos": 0,
+      "links": 0,
+      "text": "GET YOUR GIFTS ON TIME! Standard Shipping Order by Dec. 19 for delivery by Dec. 24 Express Shipping Order by Dec. 21 12PM PT for delivery by Dec. 24 Priority Shipping Order by Dec. 23 12PM PT for deli"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 1459,
+      "h": 20,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [],
+      "imgs": 0,
+      "videos": 0,
+      "links": 0,
+      "text": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 1479,
+      "h": 628,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "NEW ARRIVALS"
+      ],
+      "imgs": 2,
+      "videos": 0,
+      "links": 3,
+      "text": "NEW ARRIVALS New today, gone tomorrow—shop our latest arrivals before they sell out Shop Now"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 2107,
+      "h": 15,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [],
+      "imgs": 0,
+      "videos": 0,
+      "links": 0,
+      "text": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 2122,
+      "h": 150,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "MATCHING SETS",
+       "JACKETS"
+      ],
+      "imgs": 4,
+      "videos": 0,
+      "links": 4,
+      "text": "MATCHING SETS The sets you'll live in—your most effortless outfits start here Shop Now JACKETS Cozy jackets and zip-ups that bring plush softness to your seasonal outerwear Shop Now"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 2272,
+      "h": 20,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [],
+      "imgs": 0,
+      "videos": 0,
+      "links": 0,
+      "text": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 2292,
+      "h": 675,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "NIKESKIMS WINTER TRAIN"
+      ],
+      "imgs": 2,
+      "videos": 0,
+      "links": 3,
+      "text": "NIKESKIMS WINTER TRAIN Take on the season in cold-weather outerwear, sleek performance layers, and an icy, iridescent palette. Shop Now"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 2966,
+      "h": 360,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "NEW MARKDOWNS UP TO 50% OFF"
+      ],
+      "imgs": 2,
+      "videos": 0,
+      "links": 3,
+      "text": "NEW MARKDOWNS UP TO 50% OFF Get even deeper discounts on your favorite collections Shop Now"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 3326,
+      "h": 304,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "SKIMS IS A SOLUTIONS ORIENTED BRAND CREATING THE NEXT GENERA"
+      ],
+      "imgs": 0,
+      "videos": 0,
+      "links": 0,
+      "text": "SKIMS IS A SOLUTIONS ORIENTED BRAND CREATING THE NEXT GENERATION OF UNDERWEAR, CLOTHING AND SHAPEWEAR."
+     }
+    ],
+    "sectionGaps": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     0
+    ],
+    "footer": {
+     "bg": "#000000 a0",
+     "color": "#000000",
+     "h": 725,
+     "text": "HELP\nReturn Center\nOrder & Return Tracking\nSize Guides\nOrdering\nShipping\nFAQs\nContact Us\nLive Chat\nSTAY IN THE KNOW\nBe the first to discover new drops, special offers, and all things SKIMS\nBy submitting your email you agree to receive recurring automated marketing messages from SKIMS. View Terms & Privacy\nText SKIMS to 68805 to never miss a drop!\nBy texting SKIMS to 68805, you agree to receive recurring automated promotional and personalized marketing text messages (e.g. cart reminders) from SKIMS at the cell number used when signing up. Consent is not a condition of any purchase. Reply HELP for help and STOP to cancel. Msg frequency varies. Msg & data rates may apply. View Terms & Privacy.\nMORE\nAbout\nSKIMS Rewards\nE-Gift Card\nStore Locator\nEnvironmental and Social Partnerships\nCareers\nBlog\nSitemap\nCA Transparency Act\nAccessibility\nPrivacy\nTerms\nDo Not Sell or Share My Personal Information",
+     "groups": [
+      {
+       "heading": "HELP",
+       "links": [
+        "Return Center",
+        "Order & Return Tracking",
+        "Size Guides",
+        "Ordering",
+        "Shipping",
+        "FAQs",
+        "Contact Us"
+       ]
+      },
+      {
+       "heading": "MORE",
+       "links": [
+        "About",
+        "SKIMS Rewards",
+        "E-Gift Card",
+        "Store Locator",
+        "Environmental and Social Partnerships",
+        "Careers",
+        "Blog"
+       ]
+      },
+      {
+       "heading": "",
+       "links": [
+        "Return Center",
+        "Order & Return Tracking",
+        "Size Guides",
+        "Ordering",
+        "Shipping",
+        "FAQs",
+        "Contact Us"
+       ]
+      },
+      {
+       "heading": "",
+       "links": [
+        "About",
+        "SKIMS Rewards",
+        "E-Gift Card",
+        "Store Locator",
+        "Environmental and Social Partnerships",
+        "Careers",
+        "Blog"
+       ]
+      },
+      {
+       "heading": "HELP\nReturn Center\nOrder & Return Tracki",
+       "links": [
+        "Sitemap",
+        "CA Transparency Act",
+        "Accessibility",
+        "Privacy",
+        "Terms",
+        "Do Not Sell or Share My Personal Information"
+       ]
+      }
+     ]
+    },
+    "tech": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "lenis": false,
+     "swiper": true,
+     "splide": false,
+     "flickity": false,
+     "slick": false,
+     "emblaLike": false,
+     "keenSlider": false,
+     "framer": false,
+     "lottie": false,
+     "three": false,
+     "shopify": true,
+     "shopifyTheme": null,
+     "hydrogen": false,
+     "next": false,
+     "nextAppRouter": false,
+     "nuxt": false,
+     "react": true,
+     "vue": false,
+     "aos": false,
+     "tailwindish": 445,
+     "scriptHosts": [
+      "tr.snapchat.com",
+      "analytics.tiktok.com",
+      "static.agentio.com",
+      "rules.quantcount.com",
+      "www.googletagmanager.com",
+      "s.pinimg.com",
+      "s.axon.ai",
+      "c.albss.com",
+      "sc-static.net",
+      "d34r8q7sht0t9k.cloudfront.net",
+      "c.hrzn-nxt.com",
+      "d.impactradius-event.com",
+      "js.appboycdn.com",
+      "tags.creativecdn.com",
+      "secure.quantserve.com",
+      "bat.bing.com",
+      "connect.facebook.net",
+      "cdn.quantummetric.com",
+      "9236cacba5af.cdn4.forter.com",
+      "web.global-e.com",
+      "cdn.dynamicyield.com",
+      "js.klarna.com",
+      "cdn.cookielaw.org",
+      "web-sdk-cdn.singular.net",
+      "cdn-static.okendo.io",
+      "st.dynamicyield.com",
+      "sierra.chat",
+      "webservices.global-e.com",
+      "cdn-us.algoliaradar.com",
+      "googleads.g.doubleclick.net",
+      "cdn.attn.tv",
+      "res4.applovin.com",
+      "static-tracking.klaviyo.com",
+      "static.klaviyo.com",
+      "cdn.shopify.com",
+      "crossborder-integration.global-e.com",
+      "b-code.liadm.com",
+      "dynamic.criteo.com",
+      "static.myshlf.us",
+      "sslwidget.criteo.com"
+     ],
+     "generator": null
+    },
+    "videos": [],
+    "marquee": [],
+    "runningAnimations": [],
+    "revealCandidates": [
+     "svg.[object SVGAnimatedString]",
+     "symbol.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "symbol.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "svg.[object SVGAnimatedString]",
+     "title.[object SVGAnimatedString]",
+     "g.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "svg.[object SVGAnimatedString]"
+    ],
+    "transitions": [
+     [
+      "color, background-color, border-color, o 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      11
+     ],
+     [
+      "color, background-color, border-color, o 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      7
+     ],
+     [
+      "all 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      2
+     ],
+     [
+      "outline-color 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      2
+     ],
+     [
+      "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "opacity 0.3s linear",
+      1
+     ],
+     [
+      "border-color, background-color, padding- 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "color, background-color, border-color, o 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "opacity, visibility 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ]
+    ],
+    "quickAdd": [
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     }
+    ],
+    "productCards": [
+     {
+      "w": 962,
+      "h": 64,
+      "imgW": 66,
+      "imgH": 10,
+      "ratio": "6.625",
+      "natural": "71x11",
+      "imgCount": 10,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New | Holiday Shop | Best Sellers | Clothing | Bras | Underwear | Shapewear | Mens | Accessories | Kids | Sale",
+      "swatchLike": 12,
+      "cls": "flex h-full w-max min-w-full items-center pr-6"
+     },
+     {
+      "w": 0,
+      "h": 0,
+      "imgW": 0,
+      "imgH": 0,
+      "ratio": null,
+      "natural": "0x0",
+      "imgCount": 10,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "EVERYDAY COTTONBIKINI$20ColoronyxSelect SizeSelect SizeAdd to BagESSENTIAL KNITWRAP SWEATER$98$58ColormerlotSelect SizeSelect SizeAdd to BagSKIMS ULTIMATETEARDROP PUSH-UP BRA$64ColorsiennaSelect Band ",
+      "swatchLike": 0,
+      "cls": "swiper-wrapper"
+     },
+     {
+      "w": 1440,
+      "h": 4355,
+      "imgW": 16,
+      "imgH": 16,
+      "ratio": "1.000",
+      "natural": "48x48",
+      "imgCount": 48,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "Skip to main content | Sign Up for Email & SMS | USD | New | Holiday Shop | Best Sellers | Clothing | Bras | Underwear | Shapewear | Mens | Accessories | Kids | Sale | Search closed | THE SKIMS HOLIDA",
+      "swatchLike": 17,
+      "cls": ""
+     }
+    ],
+    "cardTextStyles": [
+     {
+      "text": "New",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#ffffff",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "All New Arrivals",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Mens New Arrivals",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Back In Stock",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Trending",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Holiday Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Cotton Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Fleece Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     }
+    ],
+    "productGrid": {
+     "display": "flex",
+     "cols": "none",
+     "gap": "normal",
+     "colGap": "normal",
+     "rowGap": "normal",
+     "children": 4,
+     "w": 1440,
+     "padding": "0px 16px"
+    },
+    "radii": [
+     [
+      "DIV:24px",
+      2
+     ],
+     [
+      "SPAN:3.35544e+07px",
+      1
+     ],
+     [
+      "BUTTON:3.35544e+07px",
+      1
+     ]
+    ],
+    "accordions": [
+     "Toggle New navigation",
+     "Toggle Holiday Shop navigation",
+     "Toggle navigation",
+     "Toggle Best Sellers navigation",
+     "Toggle Clothing navigation",
+     "Toggle Bras navigation",
+     "Toggle Underwear navigation",
+     "Toggle Shapewear navigation",
+     "Toggle Mens navigation",
+     "Toggle Accessories navigation",
+     "Toggle Kids navigation",
+     "Toggle Sale navigation"
+    ],
+    "h1all": [
+     "H1: THE SKIMS HOLIDAY SHOP",
+     "H2: GET YOUR GIFTS ON TIME!",
+     "H2: Standard Shipping",
+     "H2: Express Shipping",
+     "H2: Priority Shipping",
+     "H1: NEW ARRIVALS",
+     "H2: MATCHING SETS",
+     "H2: JACKETS",
+     "H1: NIKESKIMS WINTER TRAIN",
+     "H1: NEW MARKDOWNS UP TO 50% OFF",
+     "H2: SKIMS IS A SOLUTIONS ORIENTED BRAND CREATING THE NEXT GENERATION OF UNDERWEAR, C",
+     "H2: STAY IN THE KNOW"
+    ],
+    "imageAlts": []
+   },
+   "headerAfterScroll": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "top": 0,
+    "h": 48,
+    "position": "sticky"
+   },
+   "topNav": [
+    "New",
+    "Holiday Shop",
+    "Best Sellers",
+    "Clothing",
+    "Bras",
+    "Underwear",
+    "Shapewear",
+    "Mens",
+    "Accessories",
+    "Kids",
+    "Sale"
+   ],
+   "megaMenu": [
+    {
+     "item": "New",
+     "panel": [
+      "[SPAN] Search closed",
+      "Shop Now",
+      "All New Arrivals",
+      "Mens New Arrivals",
+      "Back In Stock",
+      "[P] Trending",
+      "The Holiday Shop",
+      "The Cotton Shop",
+      "The Fleece Shop",
+      "The Outerwear Shop",
+      "[P] Color Spotlight",
+      "Merlot",
+      "Pink",
+      "Espresso",
+      "Fog",
+      "Currant",
+      "Seasonal Prints"
+     ]
+    },
+    {
+     "item": "Holiday Shop",
+     "panel": [
+      "[SPAN] Search closed",
+      "Shop Now",
+      "All New Arrivals",
+      "Mens New Arrivals",
+      "Back In Stock",
+      "[P] Trending",
+      "The Holiday Shop",
+      "The Cotton Shop",
+      "The Fleece Shop",
+      "The Outerwear Shop",
+      "[P] Color Spotlight",
+      "Merlot",
+      "Pink",
+      "Espresso",
+      "Fog",
+      "Currant",
+      "Seasonal Prints"
+     ]
+    },
+    {
+     "item": "Best Sellers",
+     "panel": [
+      "[SPAN] Search closed",
+      "Shop Now",
+      "All Best Sellers",
+      "[P] Collections",
+      "Cotton Collections",
+      "Fits Everybody",
+      "Lace",
+      "SKIMS Body",
+      "Soft Lounge",
+      "SKIMS Ultimate"
+     ]
+    },
+    {
+     "item": "Clothing",
+     "panel": [
+      "[SPAN] Search closed",
+      "Shop Now",
+      "All Best Sellers",
+      "[P] Collections",
+      "Cotton Collections",
+      "Fits Everybody",
+      "Lace",
+      "SKIMS Body",
+      "Soft Lounge",
+      "SKIMS Ultimate"
+     ]
+    }
+   ],
+   "mobile": {
+    "header": 154,
+    "h1": "30px",
+    "docH": 4614
+   }
+  },
+  "category": {
+   "status": 200,
+   "finalUrl": "https://skims.com/collections/clothing",
+   "headerAtTop": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "bottom": 113,
+    "underTags": [
+     "DIV.flex h-full w-max min-w-full i",
+     "DIV.scrollbar-hidden h-full overfl",
+     "DIV.relative hidden min-w-0 flex-1",
+     "DIV.flex h-14 items-center justify",
+     "DIV.relative border-b border-grayL",
+     "NAV."
+    ]
+   },
+   "data": {
+    "url": "https://skims.com/collections/clothing",
+    "title": "Women's Clothing | Bodysuits, Loungewear & More | SKIMS",
+    "docHeight": 7189,
+    "typography": {
+     "h1": [
+      {
+       "text": "WOMEN'S CLOTHING",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "30px",
+       "fontWeight": "900",
+       "lineHeight": "36px",
+       "letterSpacing": "0.75px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h2": [
+      {
+       "text": "COTTON JERSEY",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "16px",
+       "letterSpacing": "0.3px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "COTTON JERSEY",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "16px",
+       "letterSpacing": "0.3px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "COTTON JERSEY",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "16px",
+       "letterSpacing": "0.3px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h3": [
+      {
+       "text": "Long Sleeve T-Shirt",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "0.35px",
+       "textTransform": "capitalize",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Henley Long Sleeve",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "0.35px",
+       "textTransform": "capitalize",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Sequin Knit Long Sleeve Top",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "0.35px",
+       "textTransform": "capitalize",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h4": [],
+     "body": [
+      {
+       "text": "Skip to main content\nSign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nC",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000",
+       "fontStyle": "normal"
+      }
+     ],
+     "p": [
+      {
+       "text": "All Clothing",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Tees & Tanks",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Hoodies & Sweatshirts",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "nav": [
+      {
+       "text": "New",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Holiday Shop",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Best Sellers",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "button": [
+      {
+       "text": "Sign Up for Email & SMS",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "USD",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Filter",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "price": [],
+     "input": []
+    },
+    "fontFamilies": [
+     [
+      "Inter, sans-serif",
+      155
+     ],
+     [
+      "T-Star, sans-serif",
+      50
+     ]
+    ],
+    "fontSizeWeight": [
+     [
+      "12px/700",
+      63
+     ],
+     [
+      "14px/700",
+      56
+     ],
+     [
+      "14px/400",
+      37
+     ],
+     [
+      "12px/400",
+      31
+     ],
+     [
+      "16px/900",
+      7
+     ],
+     [
+      "30px/900",
+      6
+     ],
+     [
+      "24px/900",
+      2
+     ],
+     [
+      "16px/400",
+      1
+     ],
+     [
+      "20px/900",
+      1
+     ],
+     [
+      "14px/900",
+      1
+     ]
+    ],
+    "bgColors": [
+     [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+      48
+     ],
+     [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+      34
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.02)",
+      34
+     ],
+     [
+      "#2d2a26",
+      28
+     ],
+     [
+      "#e8e5df",
+      25
+     ],
+     [
+      "#715d5e",
+      19
+     ],
+     [
+      "#f8d3e9",
+      18
+     ],
+     [
+      "#a64c52",
+      18
+     ],
+     [
+      "#c6cbcc",
+      13
+     ],
+     [
+      "#352a2a",
+      12
+     ],
+     [
+      "#ffffff",
+      11
+     ],
+     [
+      "#2d2d2f",
+      11
+     ]
+    ],
+    "bgColorsByArea": [
+     [
+      "#ffffff",
+      10533
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.02)",
+      4858
+     ],
+     [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+      102
+     ],
+     [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+      48
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.04)",
+      34
+     ],
+     [
+      "#2d2a26",
+      29
+     ],
+     [
+      "#e8e5df",
+      25
+     ],
+     [
+      "#715d5e",
+      19
+     ],
+     [
+      "#f8d3e9",
+      18
+     ],
+     [
+      "#a64c52",
+      18
+     ],
+     [
+      "#c6cbcc",
+      13
+     ],
+     [
+      "#352a2a",
+      12
+     ]
+    ],
+    "textColors": [
+     [
+      "#2d2a26",
+      169
+     ],
+     [
+      "#986b58",
+      23
+     ],
+     [
+      "#ffffff",
+      6
+     ],
+     [
+      "#000000",
+      6
+     ],
+     [
+      "#787572",
+      1
+     ]
+    ],
+    "htmlBg": "#000000 a0",
+    "bodyBg": "#000000 a0",
+    "rootVarsSample": {
+     "--oke-widget-spaceAbove": "20px",
+     "--oke-widget-spaceBelow": "20px",
+     "--oke-starRating-spaceAbove": "0",
+     "--oke-starRating-spaceBelow": "0",
+     "--oke-button-backgroundColor": "#f7f7f8",
+     "--oke-button-backgroundColorHover": "#f4f4f6",
+     "--oke-button-backgroundColorActive": "#676986",
+     "--oke-button-textColor": "#272d45",
+     "--oke-button-textColorHover": "#272d45",
+     "--oke-button-textColorActive": "#fff",
+     "--oke-button-borderColor": "#dbdde4",
+     "--oke-button-borderColorHover": "#dbdde4",
+     "--oke-button-borderColorActive": "#676986",
+     "--oke-button-borderRadius": "4px",
+     "--oke-button-borderWidth": "1px",
+     "--oke-button-fontWeight": "700",
+     "--oke-button-fontSize": "var(--oke-text-regular,14px)",
+     "--oke-button-fontFamily": "inherit",
+     "--oke-border-color": "#e5e5eb",
+     "--oke-border-width": "1px",
+     "--oke-text-primaryColor": "#2d2a26",
+     "--oke-text-secondaryColor": "#676986",
+     "--oke-text-fontFamily": "inherit",
+     "--oke-avatar-backgroundColor": "#e5e5eb",
+     "--oke-avatar-placeholderTextColor": "#2c3e50",
+     "--oke-highlightColor": "#0e7a82",
+     "--oke-shadingColor": "#f7f7f8",
+     "--oke-attributeBar-shadingColor": "#9a9db1",
+     "--oke-attributeBar-borderColor": "undefined",
+     "--oke-attributeBar-backgroundColor": "#d3d4dd",
+     "--oke-attributeBar-markerColor": "#00caaa",
+     "--oke-filter-backgroundColor": "#fff",
+     "--oke-filter-backgroundColorActive": "#676986",
+     "--oke-filter-borderColor": "#dbdde4",
+     "--oke-filter-borderColorActive": "#676986",
+     "--oke-filter-textColor": "#2c3e50",
+     "--oke-filter-textColorActive": "#fff",
+     "--oke-filter-borderRadius": "100px",
+     "--oke-filter-searchHighlightColor": "#b2f9e9",
+     "--oke-mediaGrid-chevronColor": "#676986",
+     "--oke-stars-foregroundColor": "#2d2a26",
+     "--oke-stars-backgroundColor": "#e5e5e5",
+     "--oke-stars-borderWidth": "0"
+    },
+    "buttons": [
+     {
+      "text": "Sign Up for Email & SMS",
+      "h": 16,
+      "w": 138,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "USD",
+      "h": 18,
+      "w": 61,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 16px 400 none ls:normal"
+     },
+     {
+      "text": "Filter",
+      "h": 20,
+      "w": 55,
+      "padding": "0px",
+      "radius": "2px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 14px 700 none ls:normal"
+     },
+     {
+      "text": "Sort",
+      "h": 20,
+      "w": 47,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#000000",
+      "border": "0px solid rgb(0, 0, 0)",
+      "font": "Inter 16px 400 none ls:normal"
+     },
+     {
+      "text": "Live Chat",
+      "h": 28,
+      "w": 53,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "0 OF 3 PRODUCTS TO COMPARE",
+      "h": 20,
+      "w": 209,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#000000",
+      "border": "0px solid rgb(0, 0, 0)",
+      "font": "Inter 16px 400 none ls:normal"
+     },
+     {
+      "text": "COMPARE",
+      "h": 52,
+      "w": 98,
+      "padding": "16px 16px 14px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#787572",
+      "border": "1px solid rgb(120, 117, 114)",
+      "font": "T-Star 16px 900 uppercase ls:0.4px"
+     },
+     {
+      "text": "Close",
+      "h": 20,
+      "w": 67,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#000000",
+      "border": "0px solid rgb(0, 0, 0)",
+      "font": "Inter 16px 400 none ls:normal"
+     }
+    ],
+    "inputs": [
+     {
+      "type": "search",
+      "ph": "Search",
+      "h": 18,
+      "radius": "0px",
+      "border": "0px solid rgb(45, 42, 38)",
+      "bg": "#000000 a0",
+      "font": "Inter 16px"
+     },
+     {
+      "type": "email",
+      "ph": "your email",
+      "h": 18,
+      "radius": "0px",
+      "border": "0px solid rgb(45, 42, 38)",
+      "bg": "#000000 a0",
+      "font": "Inter 16px"
+     }
+    ],
+    "maxWidths": [
+     [
+      "1600px",
+      2
+     ],
+     [
+      "1440px",
+      1
+     ],
+     [
+      "684px",
+      1
+     ]
+    ],
+    "commonContentWidths": [
+     [
+      "1392 (left 24)",
+      13
+     ],
+     [
+      "1344 (left 48)",
+      4
+     ],
+     [
+      "1307 (left 24)",
+      3
+     ],
+     [
+      "962 (left 16)",
+      3
+     ],
+     [
+      "1216 (left 112)",
+      3
+     ],
+     [
+      "768 (left 336)",
+      3
+     ],
+     [
+      "684 (left 176)",
+      2
+     ],
+     [
+      "720 (left 360)",
+      1
+     ]
+    ],
+    "header": {
+     "tag": "HEADER",
+     "cls": "sticky top-0 z-50 w-full",
+     "h": 113,
+     "top": 0,
+     "position": "sticky",
+     "bg": "#000000 a0",
+     "positionChain": [
+      "HEADER.sticky top-0 z-50 w-full:sticky top=0px z=50"
+     ],
+     "children": [
+      {
+       "tag": "NAV",
+       "cls": "",
+       "h": 113,
+       "top": 0,
+       "bg": "#000000 a0",
+       "pos": "static",
+       "text": "Sign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nClothing\nBras\nUnderwear\nShapewear\nMens\nAccessories\nKids\nSale\nS"
+      }
+     ]
+    },
+    "fixedOrSticky": [
+     {
+      "tag": "HEADER",
+      "cls": "sticky top-0 z-50 w-full",
+      "pos": "sticky",
+      "top": 0,
+      "h": 113,
+      "w": 1440,
+      "bg": "#000000 a0",
+      "text": "Sign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nCl"
+     },
+     {
+      "tag": "DIV",
+      "cls": "sticky top-headerHeight z-10 flex w-full bg-white lg:top-hea",
+      "pos": "sticky",
+      "top": 522,
+      "h": 53,
+      "w": 1440,
+      "bg": "#ffffff",
+      "text": "Filter\nSort"
+     },
+     {
+      "tag": "DIV",
+      "cls": "pointer-events-auto fixed inset-x-0 z-45 bg-white shadow-bla",
+      "pos": "fixed",
+      "top": 900,
+      "h": 85,
+      "w": 768,
+      "bg": "#ffffff",
+      "text": "0 OF 3 PRODUCTS TO COMPARE\nCOMPARE"
+     },
+     {
+      "tag": "DIV",
+      "cls": "pointer-events-auto fixed inset-x-0 top-[calc(var(--spacing-",
+      "pos": "fixed",
+      "top": 900,
+      "h": 788,
+      "w": 1440,
+      "bg": "#ffffff",
+      "text": "Close\nHOW IT COMPARES"
+     }
+    ],
+    "topStrip": [
+     "Sign Up for Email & SMS"
+    ],
+    "sections": [
+     {
+      "tag": "DIV",
+      "cls": "mx-auto px-5 md:px-6",
+      "id": "",
+      "top": 113,
+      "h": 92,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#000000 a0",
+      "headings": [
+       "WOMEN'S CLOTHING"
+      ],
+      "imgs": 0,
+      "videos": 0,
+      "links": 0,
+      "text": "WOMEN'S CLOTHING Women's clothing at SKIMS is designed to fit, shape, & support. Shop bodysuits, loungewear, tops, dresses, & more."
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 205,
+      "h": 317,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [],
+      "imgs": 10,
+      "videos": 0,
+      "links": 11,
+      "text": "All Clothing Tees & Tanks Hoodies & Sweatshirts Pants Sweaters & Cardigans Tops Jackets Dresses Shorts Skirts Home Women's Clothing"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 522,
+      "h": 4487,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "COTTON JERSEY",
+       "Long Sleeve T-Shirt",
+       "COTTON JERSEY"
+      ],
+      "imgs": 53,
+      "videos": 0,
+      "links": 158,
+      "text": "Filter Sort New Color COTTON JERSEY Long Sleeve T-Shirt $58 New Color COTTON JERSEY Henley Long Sleeve $64 New Sequin Knit Long Sleeve Top $98 New Color COTTON JERSEY Long Sleeve Boatneck Top $58 New "
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 5009,
+      "h": 731,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "WE THINK YOU'D LIKE",
+       "COTTON FLEECE",
+       "Logo Zip Up Hoodie"
+      ],
+      "imgs": 10,
+      "videos": 0,
+      "links": 20,
+      "text": "WE THINK YOU'D LIKE New Color COTTON FLEECE Logo Zip Up Hoodie $98 COTTON JERSEY Cami $48 FITS EVERYBODY LACE String Thong $20 3 For $39 COTTON JERSEY Long Sleeve T-Shirt $58 LIGHTWEIGHT COTTON Pointe"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 5740,
+      "h": 724,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "LOOKING FOR MORE?",
+       "THE SOLUTIONS SHOP",
+       "BUNDLE AND SAVE"
+      ],
+      "imgs": 7,
+      "videos": 0,
+      "links": 7,
+      "text": "LOOKING FOR MORE? THE SOLUTIONS SHOP BUNDLE AND SAVE BRAS CLOTHING ESSENTIALS Fill your wardrobe with women’s outfits that have both comfort and style with the full line of SKIMS clothing. Our collect"
+     }
+    ],
+    "sectionGaps": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "footer": {
+     "bg": "#000000 a0",
+     "color": "#000000",
+     "h": 725,
+     "text": "HELP\nReturn Center\nOrder & Return Tracking\nSize Guides\nOrdering\nShipping\nFAQs\nContact Us\nLive Chat\nSTAY IN THE KNOW\nBe the first to discover new drops, special offers, and all things SKIMS\nBy submitting your email you agree to receive recurring automated marketing messages from SKIMS. View Terms & Privacy\nText SKIMS to 68805 to never miss a drop!\nBy texting SKIMS to 68805, you agree to receive recurring automated promotional and personalized marketing text messages (e.g. cart reminders) from SKIMS at the cell number used when signing up. Consent is not a condition of any purchase. Reply HELP for help and STOP to cancel. Msg frequency varies. Msg & data rates may apply. View Terms & Privacy.\nMORE\nAbout\nSKIMS Rewards\nE-Gift Card\nStore Locator\nEnvironmental and Social Partnerships\nCareers\nBlog\nSitemap\nCA Transparency Act\nAccessibility\nPrivacy\nTerms\nDo Not Sell or Share My Personal Information",
+     "groups": [
+      {
+       "heading": "HELP",
+       "links": [
+        "Return Center",
+        "Order & Return Tracking",
+        "Size Guides",
+        "Ordering",
+        "Shipping",
+        "FAQs",
+        "Contact Us"
+       ]
+      },
+      {
+       "heading": "MORE",
+       "links": [
+        "About",
+        "SKIMS Rewards",
+        "E-Gift Card",
+        "Store Locator",
+        "Environmental and Social Partnerships",
+        "Careers",
+        "Blog"
+       ]
+      },
+      {
+       "heading": "",
+       "links": [
+        "Return Center",
+        "Order & Return Tracking",
+        "Size Guides",
+        "Ordering",
+        "Shipping",
+        "FAQs",
+        "Contact Us"
+       ]
+      },
+      {
+       "heading": "",
+       "links": [
+        "About",
+        "SKIMS Rewards",
+        "E-Gift Card",
+        "Store Locator",
+        "Environmental and Social Partnerships",
+        "Careers",
+        "Blog"
+       ]
+      },
+      {
+       "heading": "HELP\nReturn Center\nOrder & Return Tracki",
+       "links": [
+        "Sitemap",
+        "CA Transparency Act",
+        "Accessibility",
+        "Privacy",
+        "Terms",
+        "Do Not Sell or Share My Personal Information"
+       ]
+      }
+     ]
+    },
+    "tech": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "lenis": false,
+     "swiper": true,
+     "splide": false,
+     "flickity": false,
+     "slick": false,
+     "emblaLike": false,
+     "keenSlider": false,
+     "framer": false,
+     "lottie": false,
+     "three": false,
+     "shopify": true,
+     "shopifyTheme": null,
+     "hydrogen": false,
+     "next": false,
+     "nextAppRouter": false,
+     "nuxt": false,
+     "react": true,
+     "vue": false,
+     "aos": false,
+     "tailwindish": 1528,
+     "scriptHosts": [
+      "analytics.tiktok.com",
+      "tagalys-assets.s3.ap-southeast-1.amazonaws.com",
+      "tr.snapchat.com",
+      "static.agentio.com",
+      "rules.quantcount.com",
+      "s.pinimg.com",
+      "www.googletagmanager.com",
+      "s.axon.ai",
+      "c.albss.com",
+      "sc-static.net",
+      "d34r8q7sht0t9k.cloudfront.net",
+      "c.hrzn-nxt.com",
+      "d.impactradius-event.com",
+      "js.appboycdn.com",
+      "tags.creativecdn.com",
+      "secure.quantserve.com",
+      "bat.bing.com",
+      "connect.facebook.net",
+      "cdn.quantummetric.com",
+      "9236cacba5af.cdn4.forter.com",
+      "web.global-e.com",
+      "cdn.dynamicyield.com",
+      "js.klarna.com",
+      "cdn.cookielaw.org",
+      "web-sdk-cdn.singular.net",
+      "st.dynamicyield.com",
+      "cdn-static.okendo.io",
+      "sierra.chat",
+      "cdn-us.algoliaradar.com",
+      "webservices.global-e.com",
+      "googleads.g.doubleclick.net",
+      "cdn.attn.tv",
+      "res4.applovin.com",
+      "static-tracking.klaviyo.com",
+      "static.klaviyo.com",
+      "cdn.shopify.com",
+      "crossborder-integration.global-e.com",
+      "b-code.liadm.com",
+      "dynamic.criteo.com",
+      "static.myshlf.us",
+      "sslwidget.criteo.com"
+     ],
+     "generator": null
+    },
+    "videos": [],
+    "marquee": [],
+    "runningAnimations": [],
+    "revealCandidates": [
+     "svg.[object SVGAnimatedString]",
+     "symbol.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "symbol.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "svg.[object SVGAnimatedString]",
+     "title.[object SVGAnimatedString]",
+     "g.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "svg.[object SVGAnimatedString]"
+    ],
+    "transitions": [
+     [
+      "color, background-color, border-color, o 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      53
+     ],
+     [
+      "all 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      49
+     ],
+     [
+      "opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+      25
+     ],
+     [
+      "transform, translate, scale, rotate 0.3s cubic-bezier(0, 0, 0.2, 1)",
+      25
+     ],
+     [
+      "color, background-color, border-color, o 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      4
+     ],
+     [
+      "outline-color 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      2
+     ],
+     [
+      "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "opacity 0.3s linear",
+      1
+     ],
+     [
+      "border-color, background-color, padding- 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "color, background-color, border-color, o 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ]
+    ],
+    "quickAdd": [
+     {
+      "text": "Quick add LONG SLEEVE T-SHIRT",
+      "visible": true
+     },
+     {
+      "text": "Quick add HENLEY LONG SLEEVE",
+      "visible": true
+     },
+     {
+      "text": "Quick add SEQUIN KNIT LONG SLEEVE TOP",
+      "visible": true
+     },
+     {
+      "text": "Quick add LONG SLEEVE BOATNECK TOP",
+      "visible": true
+     },
+     {
+      "text": "Quick add LOGO HOODIE",
+      "visible": true
+     },
+     {
+      "text": "Quick add LOGO ZIP UP HOODIE",
+      "visible": true
+     },
+     {
+      "text": "Quick add LONG SLEEVE T-SHIRT",
+      "visible": true
+     },
+     {
+      "text": "Quick add CAMI",
+      "visible": true
+     }
+    ],
+    "productCards": [
+     {
+      "w": 962,
+      "h": 64,
+      "imgW": 66,
+      "imgH": 10,
+      "ratio": "6.625",
+      "natural": "71x11",
+      "imgCount": 10,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New | Holiday Shop | Best Sellers | Clothing | Bras | Underwear | Shapewear | Mens | Accessories | Kids | Sale",
+      "swatchLike": 12,
+      "cls": "flex h-full w-max min-w-full items-center pr-6"
+     },
+     {
+      "w": 345,
+      "h": 498,
+      "imgW": 345,
+      "imgH": 498,
+      "ratio": "0.692",
+      "natural": "360x399",
+      "imgCount": 2,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "",
+      "swatchLike": 0,
+      "cls": "absolute inset-0 flex flex-col"
+     },
+     {
+      "w": 345,
+      "h": 498,
+      "imgW": 345,
+      "imgH": 498,
+      "ratio": "0.692",
+      "natural": "360x399",
+      "imgCount": 2,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "",
+      "swatchLike": 0,
+      "cls": "absolute inset-0 flex flex-col"
+     },
+     {
+      "w": 345,
+      "h": 498,
+      "imgW": 345,
+      "imgH": 498,
+      "ratio": "0.692",
+      "natural": "360x399",
+      "imgCount": 2,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "",
+      "swatchLike": 0,
+      "cls": "absolute inset-0 flex flex-col"
+     },
+     {
+      "w": 345,
+      "h": 498,
+      "imgW": 345,
+      "imgH": 498,
+      "ratio": "0.692",
+      "natural": "360x399",
+      "imgCount": 3,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "",
+      "swatchLike": 0,
+      "cls": "absolute inset-0 flex flex-col"
+     },
+     {
+      "w": 345,
+      "h": 498,
+      "imgW": 345,
+      "imgH": 498,
+      "ratio": "0.692",
+      "natural": "360x399",
+      "imgCount": 2,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "",
+      "swatchLike": 0,
+      "cls": "absolute inset-0 flex flex-col"
+     },
+     {
+      "w": 345,
+      "h": 498,
+      "imgW": 345,
+      "imgH": 498,
+      "ratio": "0.692",
+      "natural": "360x399",
+      "imgCount": 2,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "",
+      "swatchLike": 0,
+      "cls": "absolute inset-0 flex flex-col"
+     },
+     {
+      "w": 345,
+      "h": 498,
+      "imgW": 345,
+      "imgH": 498,
+      "ratio": "0.692",
+      "natural": "360x399",
+      "imgCount": 2,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "",
+      "swatchLike": 0,
+      "cls": "absolute inset-0 flex flex-col"
+     }
+    ],
+    "cardTextStyles": [
+     {
+      "text": "New",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "All New Arrivals",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Mens New Arrivals",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Back In Stock",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Trending",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Holiday Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Cotton Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Fleece Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     }
+    ],
+    "productGrid": {
+     "display": "flex",
+     "cols": "none",
+     "gap": "normal",
+     "colGap": "normal",
+     "rowGap": "normal",
+     "children": 4,
+     "w": 1440,
+     "padding": "0px 16px"
+    },
+    "radii": [
+     [
+      "SPAN:3.35544e+07px",
+      220
+     ],
+     [
+      "BUTTON:3.35544e+07px",
+      49
+     ],
+     [
+      "DIV:3.35544e+07px",
+      34
+     ],
+     [
+      "DIV:2px",
+      26
+     ],
+     [
+      "DIV:24px",
+      2
+     ],
+     [
+      "BUTTON:2px",
+      2
+     ],
+     [
+      "A:2px",
+      2
+     ],
+     [
+      "DIV:12px 12px 0px 0px",
+      1
+     ]
+    ],
+    "accordions": [
+     "Toggle New navigation",
+     "Toggle Holiday Shop navigation",
+     "Toggle navigation",
+     "Toggle Best Sellers navigation",
+     "Toggle Clothing navigation",
+     "Toggle Bras navigation",
+     "Toggle Underwear navigation",
+     "Toggle Shapewear navigation",
+     "Toggle Mens navigation",
+     "Toggle Accessories navigation",
+     "Toggle Kids navigation",
+     "Toggle Sale navigation",
+     "Filter",
+     "Sort"
+    ],
+    "h1all": [
+     "H1: WOMEN'S CLOTHING",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: DIAMOND JACQUARD",
+     "H2: COTTON FLEECE",
+     "H2: TEXTURED KNIT",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON JERSEY",
+     "H2: TEXTURED KNIT",
+     "H2: SWEATER KNIT",
+     "H2: TEXTURED KNIT",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: WE THINK YOU'D LIKE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON JERSEY",
+     "H2: FITS EVERYBODY LACE",
+     "H2: COTTON JERSEY",
+     "H2: LIGHTWEIGHT COTTON",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: SKIMS ULTIMATE",
+     "H2: FITS EVERYBODY LACE",
+     "H2: SOFT LOUNGE",
+     "H2: LOOKING FOR MORE?",
+     "H2: THE SOLUTIONS SHOP",
+     "H2: BUNDLE AND SAVE",
+     "H2: BRAS",
+     "H2: CLOTHING ESSENTIALS"
+    ],
+    "imageAlts": []
+   },
+   "headerAfterScroll": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "top": 0,
+    "h": 113,
+    "position": "sticky"
+   },
+   "hoverTest": {
+    "before": {
+     "imgs": [
+      "ction/e9bfe5165f58f2b9414d3e724ec4a2cb63d2fcb0-960x1200.webp op=1 vis=visible w=0"
+     ],
+     "buttons": [
+      "Toggle Bras navigation op=1 vis=visible disp=block"
+     ]
+    },
+    "after": {
+     "imgs": [
+      "ction/e9bfe5165f58f2b9414d3e724ec4a2cb63d2fcb0-960x1200.webp op=1 vis=visible w=0"
+     ],
+     "buttons": [
+      "Toggle Bras navigation op=1 vis=visible disp=block"
+     ]
+    }
+   },
+   "cardDetail": {
+    "cardW": 345,
+    "cardH": 684,
+    "img": {
+     "w": 345,
+     "h": 498,
+     "ratio": "0.692",
+     "bg": "#000000",
+     "radius": "0px",
+     "count": 2
+    },
+    "texts": [
+     {
+      "t": "New Color",
+      "f": "Inter 12px/16px 700 capitalize lsnormal",
+      "color": "#986b58"
+     },
+     {
+      "t": "COTTON JERSEY",
+      "f": "T-Star 12px/16px 700 uppercase ls0.3px",
+      "color": "#2d2a26"
+     },
+     {
+      "t": "Long Sleeve T-Shirt",
+      "f": "Inter 14px/20px 700 capitalize ls0.35px",
+      "color": "#2d2a26"
+     },
+     {
+      "t": "$58",
+      "f": "Inter 14px/20px 400 none ls0.35px",
+      "color": "#2d2a26"
+     }
+    ],
+    "swatches": [
+     "24px r=3.35544e+07px border=0px solid rgb(113, 93, 94) bg=#715d5e",
+     "24px r=3.35544e+07px border=0px solid rgb(240, 238, 233) bg=#f0eee9",
+     "24px r=3.35544e+07px border=0px solid rgb(198, 203, 204) bg=#c6cbcc",
+     "24px r=3.35544e+07px border=0px solid rgb(147, 152, 136) bg=#939888",
+     "24px r=3.35544e+07px border=0px solid rgb(128, 143, 150) bg=#808f96",
+     "24px r=3.35544e+07px border=0px solid rgb(33, 33, 31) bg=#21211f"
+    ],
+    "swatchCount": 14,
+    "buttons": [
+     "Add LONG SLEEVE T-SHIRT to wishlist",
+     "Quick add LONG SLEEVE T-SHIRT",
+     "Previous image",
+     "Next image"
+    ],
+    "grid": {
+     "display": "grid",
+     "cols": "345px 345px 345px 345px",
+     "gap": "24px 4px",
+     "w": 1392,
+     "pad": "0px"
+    },
+    "cardText": "New Color | COTTON JERSEY | Long Sleeve T-Shirt | $58",
+    "next3": [
+     "New Color | COTTON JERSEY | Henley Long Sleeve | $64",
+     "New | Sequin Knit Long Sleeve Top | $98",
+     "New Color | COTTON JERSEY | Long Sleeve Boatneck Top | $58",
+     "New Color | COTTON FLEECE | Logo Hoodie | $98",
+     "New Color | COTTON FLEECE | Logo Zip Up Hoodie | $98"
+    ],
+    "hover": {
+     "imgsBefore": [
+      "647-AME-IB-SKIMS-LOUNGEWEAR_0002-FR.webp op1 w345",
+      "SKIMS-LOUNGEWEAR-AP-TSH-0647-AME-FLT.jpg op1 w345"
+     ],
+     "imgsAfter": [
+      "647-AME-IB-SKIMS-LOUNGEWEAR_0002-FR.webp op1 w345",
+      "SKIMS-LOUNGEWEAR-AP-TSH-0647-AME-FLT.jpg op1 w345",
+      "647-AME-IB-SKIMS-LOUNGEWEAR_0013-SD.webp op1 w345"
+     ]
+    }
+   }
+  },
+  "product": {
+   "status": 200,
+   "finalUrl": "https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-amethyst",
+   "headerAtTop": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "bottom": 113,
+    "underTags": [
+     "DIV.flex h-full w-max min-w-full i",
+     "DIV.scrollbar-hidden h-full overfl",
+     "DIV.relative hidden min-w-0 flex-1",
+     "DIV.flex h-14 items-center justify",
+     "DIV.relative border-b border-grayL",
+     "NAV."
+    ]
+   },
+   "data": {
+    "url": "https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-amethyst",
+    "title": "COTTON JERSEY LONG SLEEVE T-SHIRT | AMETHYST | SKIMS",
+    "docHeight": 4560,
+    "typography": {
+     "h1": [
+      {
+       "text": "COTTON JERSEY\nLong Sleeve T-Shirt",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "900",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000",
+       "fontStyle": "normal"
+      }
+     ],
+     "h2": [
+      {
+       "text": "Limited Edition Amethyst",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "normal",
+       "textTransform": "capitalize",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Classic Shades",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "normal",
+       "textTransform": "capitalize",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "COMPLETE THE LOOK",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "20px",
+       "fontWeight": "900",
+       "lineHeight": "24px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h3": [
+      {
+       "text": "Long Sleeve T-Shirt",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "0.35px",
+       "textTransform": "capitalize",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Long Sleeve Boatneck Top",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "0.35px",
+       "textTransform": "capitalize",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Milky Sheer Mock Neck Long Sleeve Top",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "lineHeight": "20px",
+       "letterSpacing": "0.35px",
+       "textTransform": "capitalize",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h4": [],
+     "body": [
+      {
+       "text": "Skip to main content\nSign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nC",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000",
+       "fontStyle": "normal"
+      }
+     ],
+     "p": [
+      {
+       "text": "New Color",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "16px",
+       "letterSpacing": "normal",
+       "textTransform": "capitalize",
+       "color": "#986b58",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "$58",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "500",
+       "lineHeight": "24px",
+       "letterSpacing": "0.4px",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Returns are free for SKIMS rewards members\n\nClick here to download the SKIMS app",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "18px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "nav": [
+      {
+       "text": "New",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Holiday Shop",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Best Sellers",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "button": [
+      {
+       "text": "Sign Up for Email & SMS",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "USD",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "MODEL SIZING",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "16px",
+       "letterSpacing": "normal",
+       "textTransform": "uppercase",
+       "color": "#000000",
+       "fontStyle": "normal"
+      }
+     ],
+     "price": [],
+     "input": []
+    },
+    "fontFamilies": [
+     [
+      "Inter, sans-serif",
+      278
+     ],
+     [
+      "T-Star, sans-serif",
+      89
+     ]
+    ],
+    "fontSizeWeight": [
+     [
+      "12px/700",
+      102
+     ],
+     [
+      "14px/400",
+      81
+     ],
+     [
+      "14px/700",
+      73
+     ],
+     [
+      "12px/400",
+      66
+     ],
+     [
+      "16px/900",
+      11
+     ],
+     [
+      "14px/900",
+      10
+     ],
+     [
+      "20px/900",
+      5
+     ],
+     [
+      "10px/700",
+      5
+     ],
+     [
+      "10px/500",
+      5
+     ],
+     [
+      "16px/400",
+      4
+     ],
+     [
+      "16px/700",
+      2
+     ],
+     [
+      "24px/700",
+      1
+     ],
+     [
+      "16px/500",
+      1
+     ],
+     [
+      "24px/900",
+      1
+     ]
+    ],
+    "bgColors": [
+     [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+      63
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.02)",
+      62
+     ],
+     [
+      "#ffffff",
+      31
+     ],
+     [
+      "#2d2a26",
+      8
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.04)",
+      2
+     ],
+     [
+      "oklab(0.484038 0.00279145 0.00416082 / 0.25)",
+      1
+     ],
+     [
+      "#352a2a",
+      1
+     ],
+     [
+      "#f8d3e9",
+      1
+     ],
+     [
+      "#a64c52",
+      1
+     ],
+     [
+      "#715d5e",
+      1
+     ],
+     [
+      "#47192c",
+      1
+     ],
+     [
+      "#b6263d",
+      1
+     ]
+    ],
+    "bgColorsByArea": [
+     [
+      "#ffffff",
+      5164
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.02)",
+      4526
+     ],
+     [
+      "#faf8f5",
+      734
+     ],
+     [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+      190
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.04)",
+      34
+     ],
+     [
+      "#2d2a26",
+      9
+     ],
+     [
+      "oklab(0.484038 0.00279145 0.00416082 / 0.25)",
+      6
+     ],
+     [
+      "#352a2a",
+      1
+     ],
+     [
+      "#f8d3e9",
+      1
+     ],
+     [
+      "#a64c52",
+      1
+     ],
+     [
+      "#715d5e",
+      1
+     ],
+     [
+      "#47192c",
+      1
+     ]
+    ],
+    "textColors": [
+     [
+      "#2d2a26",
+      270
+     ],
+     [
+      "#787572",
+      27
+     ],
+     [
+      "#986b58",
+      24
+     ],
+     [
+      "#000000",
+      22
+     ],
+     [
+      "#b6263d",
+      18
+     ],
+     [
+      "#ffffff",
+      6
+     ]
+    ],
+    "htmlBg": "#000000 a0",
+    "bodyBg": "#000000 a0",
+    "rootVarsSample": {
+     "--oke-widget-spaceAbove": "20px",
+     "--oke-widget-spaceBelow": "20px",
+     "--oke-starRating-spaceAbove": "0",
+     "--oke-starRating-spaceBelow": "0",
+     "--oke-button-backgroundColor": "#f7f7f8",
+     "--oke-button-backgroundColorHover": "#f4f4f6",
+     "--oke-button-backgroundColorActive": "#676986",
+     "--oke-button-textColor": "#272d45",
+     "--oke-button-textColorHover": "#272d45",
+     "--oke-button-textColorActive": "#fff",
+     "--oke-button-borderColor": "#dbdde4",
+     "--oke-button-borderColorHover": "#dbdde4",
+     "--oke-button-borderColorActive": "#676986",
+     "--oke-button-borderRadius": "4px",
+     "--oke-button-borderWidth": "1px",
+     "--oke-button-fontWeight": "700",
+     "--oke-button-fontSize": "var(--oke-text-regular,14px)",
+     "--oke-button-fontFamily": "inherit",
+     "--oke-border-color": "#e5e5eb",
+     "--oke-border-width": "1px",
+     "--oke-text-primaryColor": "#2d2a26",
+     "--oke-text-secondaryColor": "#676986",
+     "--oke-text-fontFamily": "inherit",
+     "--oke-avatar-backgroundColor": "#e5e5eb",
+     "--oke-avatar-placeholderTextColor": "#2c3e50",
+     "--oke-highlightColor": "#0e7a82",
+     "--oke-shadingColor": "#f7f7f8",
+     "--oke-attributeBar-shadingColor": "#9a9db1",
+     "--oke-attributeBar-borderColor": "undefined",
+     "--oke-attributeBar-backgroundColor": "#d3d4dd",
+     "--oke-attributeBar-markerColor": "#00caaa",
+     "--oke-filter-backgroundColor": "#fff",
+     "--oke-filter-backgroundColorActive": "#676986",
+     "--oke-filter-borderColor": "#dbdde4",
+     "--oke-filter-borderColorActive": "#676986",
+     "--oke-filter-textColor": "#2c3e50",
+     "--oke-filter-textColorActive": "#fff",
+     "--oke-filter-borderRadius": "100px",
+     "--oke-filter-searchHighlightColor": "#b2f9e9",
+     "--oke-mediaGrid-chevronColor": "#676986",
+     "--oke-stars-foregroundColor": "#2d2a26",
+     "--oke-stars-backgroundColor": "#e5e5e5",
+     "--oke-stars-borderWidth": "0"
+    },
+    "buttons": [
+     {
+      "text": "Sign Up for Email & SMS",
+      "h": 16,
+      "w": 138,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "USD",
+      "h": 18,
+      "w": 61,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 16px 400 none ls:normal"
+     },
+     {
+      "text": "MODEL SIZING",
+      "h": 32,
+      "w": 133,
+      "padding": "8px 12px",
+      "radius": "0px",
+      "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+      "color": "#000000",
+      "border": "0px solid rgb(0, 0, 0)",
+      "font": "Inter 12px 700 uppercase ls:normal"
+     },
+     {
+      "text": "Size Guide",
+      "h": 16,
+      "w": 62,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 700 none ls:normal"
+     },
+     {
+      "text": "SELECT A SIZE",
+      "h": 52,
+      "w": 624,
+      "padding": "16px 16px 14px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#787572",
+      "border": "1px solid rgb(120, 117, 114)",
+      "font": "T-Star 16px 900 uppercase ls:0.4px"
+     },
+     {
+      "text": "Details",
+      "h": 57,
+      "w": 150,
+      "padding": "16px 48px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "",
+      "font": "Inter 16px 700 none ls:normal"
+     },
+     {
+      "text": "Fit & Fabric",
+      "h": 57,
+      "w": 181,
+      "padding": "16px 48px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "",
+      "font": "Inter 16px 400 none ls:normal"
+     },
+     {
+      "text": "Shipping & Returns",
+      "h": 57,
+      "w": 240,
+      "padding": "16px 48px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "",
+      "font": "Inter 16px 400 none ls:normal"
+     },
+     {
+      "text": "Select Size",
+      "h": 36,
+      "w": 258,
+      "padding": "8px 32px 8px 12px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#2d2a26",
+      "border": "1px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "ADD TO CART",
+      "h": 52,
+      "w": 258,
+      "padding": "16px 16px 14px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#787572",
+      "border": "1px solid rgb(120, 117, 114)",
+      "font": "T-Star 16px 900 uppercase ls:0.4px"
+     },
+     {
+      "text": "Select Size",
+      "h": 36,
+      "w": 258,
+      "padding": "8px 32px 8px 12px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#2d2a26",
+      "border": "1px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "ADD TO CART",
+      "h": 52,
+      "w": 258,
+      "padding": "16px 16px 14px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#787572",
+      "border": "1px solid rgb(120, 117, 114)",
+      "font": "T-Star 16px 900 uppercase ls:0.4px"
+     },
+     {
+      "text": "Select Size",
+      "h": 36,
+      "w": 258,
+      "padding": "8px 32px 8px 12px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#2d2a26",
+      "border": "1px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "ADD TO CART",
+      "h": 52,
+      "w": 258,
+      "padding": "16px 16px 14px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#787572",
+      "border": "1px solid rgb(120, 117, 114)",
+      "font": "T-Star 16px 900 uppercase ls:0.4px"
+     },
+     {
+      "text": "Select Size",
+      "h": 36,
+      "w": 258,
+      "padding": "8px 32px 8px 12px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#2d2a26",
+      "border": "1px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "ADD TO CART",
+      "h": 52,
+      "w": 258,
+      "padding": "16px 16px 14px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#787572",
+      "border": "1px solid rgb(120, 117, 114)",
+      "font": "T-Star 16px 900 uppercase ls:0.4px"
+     },
+     {
+      "text": "Select Size",
+      "h": 36,
+      "w": 258,
+      "padding": "8px 32px 8px 12px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#2d2a26",
+      "border": "1px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "ADD TO CART",
+      "h": 52,
+      "w": 258,
+      "padding": "16px 16px 14px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#787572",
+      "border": "1px solid rgb(120, 117, 114)",
+      "font": "T-Star 16px 900 uppercase ls:0.4px"
+     },
+     {
+      "text": "Live Chat",
+      "h": 28,
+      "w": 53,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "SELECT A SIZE",
+      "h": 52,
+      "w": 363,
+      "padding": "16px 16px 14px",
+      "radius": "2px",
+      "bg": "#ffffff",
+      "color": "#2d2a26",
+      "border": "1px solid rgb(45, 42, 38)",
+      "font": "T-Star 16px 900 uppercase ls:0.4px"
+     }
+    ],
+    "inputs": [
+     {
+      "type": "search",
+      "ph": "Search",
+      "h": 18,
+      "radius": "0px",
+      "border": "0px solid rgb(45, 42, 38)",
+      "bg": "#000000 a0",
+      "font": "Inter 16px"
+     },
+     {
+      "type": "email",
+      "ph": "your email",
+      "h": 18,
+      "radius": "0px",
+      "border": "0px solid rgb(45, 42, 38)",
+      "bg": "#000000 a0",
+      "font": "Inter 16px"
+     }
+    ],
+    "maxWidths": [
+     [
+      "800px",
+      2
+     ],
+     [
+      "1440px",
+      1
+     ],
+     [
+      "1600px",
+      1
+     ],
+     [
+      "1280px",
+      1
+     ]
+    ],
+    "commonContentWidths": [
+     [
+      "624 (left 768)",
+      37
+     ],
+     [
+      "1392 (left 24)",
+      21
+     ],
+     [
+      "720 (left 0)",
+      18
+     ],
+     [
+      "720 (left 744)",
+      8
+     ],
+     [
+      "720 (left 720)",
+      8
+     ],
+     [
+      "1344 (left 48)",
+      4
+     ],
+     [
+      "1307 (left 24)",
+      3
+     ],
+     [
+      "962 (left 16)",
+      3
+     ]
+    ],
+    "header": {
+     "tag": "HEADER",
+     "cls": "sticky top-0 z-50 w-full",
+     "h": 113,
+     "top": 0,
+     "position": "sticky",
+     "bg": "#000000 a0",
+     "positionChain": [
+      "HEADER.sticky top-0 z-50 w-full:sticky top=0px z=50"
+     ],
+     "children": [
+      {
+       "tag": "NAV",
+       "cls": "",
+       "h": 113,
+       "top": 0,
+       "bg": "#000000 a0",
+       "pos": "static",
+       "text": "Sign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nClothing\nBras\nUnderwear\nShapewear\nMens\nAccessories\nKids\nSale\nS"
+      }
+     ]
+    },
+    "fixedOrSticky": [
+     {
+      "tag": "HEADER",
+      "cls": "sticky top-0 z-50 w-full",
+      "pos": "sticky",
+      "top": 0,
+      "h": 113,
+      "w": 1440,
+      "bg": "#000000 a0",
+      "text": "Sign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nCl"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative z-0 overflow-hidden order-1 flex w-full lg:sticky l",
+      "pos": "sticky",
+      "top": 113,
+      "h": 787,
+      "w": 720,
+      "bg": "#000000 a0",
+      "text": "Skip past product gallery\nMODEL SIZING\nBruna is 5'11\" (180cm"
+     },
+     {
+      "tag": "DIV",
+      "cls": "flex items-center justify-between sticky left-0",
+      "pos": "sticky",
+      "top": 461,
+      "h": 16,
+      "w": 624,
+      "bg": "#000000 a0",
+      "text": "Size\nNo selected Option\nSize Guide"
+     },
+     {
+      "tag": "DIV",
+      "cls": "fixed inset-x-0 bottom-0 z-40 w-full border-t border-grayDar",
+      "pos": "fixed",
+      "top": 900,
+      "h": 101,
+      "w": 1440,
+      "bg": "#ffffff",
+      "text": "COTTON JERSEY\n\nLong Sleeve T-Shirt\n\nColor\nAmethyst\n$58\nSELEC"
+     }
+    ],
+    "topStrip": [
+     "Sign Up for Email & SMS"
+    ],
+    "sections": [
+     {
+      "tag": "DIV",
+      "cls": "relative mx-auto flex min-h-96 flex-col lg:mb-9 lg:flex-row lg:flex-nowrap lg:it",
+      "id": "",
+      "top": 113,
+      "h": 862,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "36px",
+      "bg": "#000000 a0",
+      "headings": [
+       "COTTON JERSEY\nLong Sleeve T-Shirt",
+       "Limited Edition Amethyst",
+       "Classic Shades"
+      ],
+      "imgs": 6,
+      "videos": 0,
+      "links": 19,
+      "text": "Skip past product gallery MODEL SIZING Bruna is 5'11\" (180cm), a size 4, wearing SKIMS S New Color COTTON JERSEY Long Sleeve T-Shirt $58 Limited Edition Amethyst Classic Shades Size No selected Option"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 1011,
+      "h": 586,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "COMPLETE THE LOOK",
+       "LOGO JOGGER",
+       "LOGO DOUBLE WAISTBAND PANT"
+      ],
+      "imgs": 5,
+      "videos": 0,
+      "links": 10,
+      "text": "COMPLETE THE LOOK 1 / 2 Styled With COTTON FLEECE LOGO JOGGER $88 Color Amethyst Select Size Select Size ADD TO CART New Color COTTON FLEECE LOGO DOUBLE WAISTBAND PANT $98 Color Amethyst Select Size S"
+     },
+     {
+      "tag": "DIV",
+      "cls": "relative my-0 grid w-full grid-cols-1 grid-rows-1 bg-white",
+      "id": "",
+      "top": 1597,
+      "h": 2202,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#ffffff",
+      "headings": [
+       "SIMILAR STYLES",
+       "FITS EVERYBODY",
+       "Long Sleeve T-Shirt"
+      ],
+      "imgs": 62,
+      "videos": 0,
+      "links": 124,
+      "text": "SIMILAR STYLES Best Seller FITS EVERYBODY Long Sleeve T-Shirt $58 New Color COTTON JERSEY Long Sleeve Boatneck Top $58 LUDOVIC DE SAINT SERNIN X SKIMS Milky Sheer Mock Neck Long Sleeve Top $128 $76 Ne"
+     },
+     {
+      "tag": "UL",
+      "cls": "m-0 flex list-none flex-wrap items-center p-0 mx-auto max-w-1440 px-5 text-left",
+      "id": "",
+      "top": 3799,
+      "h": 16,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#000000 a0",
+      "headings": [],
+      "imgs": 0,
+      "videos": 0,
+      "links": 3,
+      "text": "Home Clothing T-Shirts & Tank Tops"
+     }
+    ],
+    "sectionGaps": [
+     36,
+     0,
+     0
+    ],
+    "footer": {
+     "bg": "#000000 a0",
+     "color": "#000000",
+     "h": 725,
+     "text": "HELP\nReturn Center\nOrder & Return Tracking\nSize Guides\nOrdering\nShipping\nFAQs\nContact Us\nLive Chat\nSTAY IN THE KNOW\nBe the first to discover new drops, special offers, and all things SKIMS\nBy submitting your email you agree to receive recurring automated marketing messages from SKIMS. View Terms & Privacy\nText SKIMS to 68805 to never miss a drop!\nBy texting SKIMS to 68805, you agree to receive recurring automated promotional and personalized marketing text messages (e.g. cart reminders) from SKIMS at the cell number used when signing up. Consent is not a condition of any purchase. Reply HELP for help and STOP to cancel. Msg frequency varies. Msg & data rates may apply. View Terms & Privacy.\nMORE\nAbout\nSKIMS Rewards\nE-Gift Card\nStore Locator\nEnvironmental and Social Partnerships\nCareers\nBlog\nSitemap\nCA Transparency Act\nAccessibility\nPrivacy\nTerms\nDo Not Sell or Share My Personal Information",
+     "groups": [
+      {
+       "heading": "HELP",
+       "links": [
+        "Return Center",
+        "Order & Return Tracking",
+        "Size Guides",
+        "Ordering",
+        "Shipping",
+        "FAQs",
+        "Contact Us"
+       ]
+      },
+      {
+       "heading": "MORE",
+       "links": [
+        "About",
+        "SKIMS Rewards",
+        "E-Gift Card",
+        "Store Locator",
+        "Environmental and Social Partnerships",
+        "Careers",
+        "Blog"
+       ]
+      },
+      {
+       "heading": "",
+       "links": [
+        "Return Center",
+        "Order & Return Tracking",
+        "Size Guides",
+        "Ordering",
+        "Shipping",
+        "FAQs",
+        "Contact Us"
+       ]
+      },
+      {
+       "heading": "",
+       "links": [
+        "About",
+        "SKIMS Rewards",
+        "E-Gift Card",
+        "Store Locator",
+        "Environmental and Social Partnerships",
+        "Careers",
+        "Blog"
+       ]
+      },
+      {
+       "heading": "HELP\nReturn Center\nOrder & Return Tracki",
+       "links": [
+        "Sitemap",
+        "CA Transparency Act",
+        "Accessibility",
+        "Privacy",
+        "Terms",
+        "Do Not Sell or Share My Personal Information"
+       ]
+      }
+     ]
+    },
+    "tech": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "lenis": false,
+     "swiper": true,
+     "splide": false,
+     "flickity": false,
+     "slick": false,
+     "emblaLike": false,
+     "keenSlider": false,
+     "framer": false,
+     "lottie": false,
+     "three": false,
+     "shopify": true,
+     "shopifyTheme": null,
+     "hydrogen": false,
+     "next": false,
+     "nextAppRouter": false,
+     "nuxt": false,
+     "react": true,
+     "vue": false,
+     "aos": false,
+     "tailwindish": 1146,
+     "scriptHosts": [
+      "tagalys-assets.s3.ap-southeast-1.amazonaws.com",
+      "analytics.tiktok.com",
+      "tr.snapchat.com",
+      "rules.quantcount.com",
+      "s.pinimg.com",
+      "www.googletagmanager.com",
+      "static.agentio.com",
+      "s.axon.ai",
+      "c.albss.com",
+      "sc-static.net",
+      "d34r8q7sht0t9k.cloudfront.net",
+      "c.hrzn-nxt.com",
+      "d.impactradius-event.com",
+      "js.appboycdn.com",
+      "tags.creativecdn.com",
+      "secure.quantserve.com",
+      "bat.bing.com",
+      "connect.facebook.net",
+      "cdn.quantummetric.com",
+      "9236cacba5af.cdn4.forter.com",
+      "web.global-e.com",
+      "cdn.dynamicyield.com",
+      "js.klarna.com",
+      "cdn.cookielaw.org",
+      "web-sdk-cdn.singular.net",
+      "cdn-static.okendo.io",
+      "st.dynamicyield.com",
+      "cdn-us.algoliaradar.com",
+      "sierra.chat",
+      "cdn.attn.tv",
+      "static-tracking.klaviyo.com",
+      "static.klaviyo.com",
+      "googleads.g.doubleclick.net",
+      "res4.applovin.com",
+      "webservices.global-e.com",
+      "js.afterpay.com",
+      "cdn.shopify.com",
+      "crossborder-integration.global-e.com",
+      "b-code.liadm.com",
+      "dynamic.criteo.com",
+      "static.myshlf.us",
+      "sslwidget.criteo.com"
+     ],
+     "generator": null
+    },
+    "videos": [],
+    "marquee": [],
+    "runningAnimations": [
+     {
+      "name": "s-slide-out-down",
+      "target": "DIV.fixed inset-x-0 bottom-0 z-40 w-full border-t bord",
+      "dur": 400,
+      "iter": 1
+     }
+    ],
+    "revealCandidates": [
+     "svg.[object SVGAnimatedString]",
+     "symbol.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "symbol.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "svg.[object SVGAnimatedString]",
+     "title.[object SVGAnimatedString]",
+     "g.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "svg.[object SVGAnimatedString]"
+    ],
+    "transitions": [
+     [
+      "color, background-color, border-color, o 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      25
+     ],
+     [
+      "color, background-color, border-color, o 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      11
+     ],
+     [
+      "transform, translate, scale, rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      5
+     ],
+     [
+      "outline-color 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      2
+     ],
+     [
+      "opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      2
+     ],
+     [
+      "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "opacity 0.3s linear",
+      1
+     ],
+     [
+      "border-color, background-color, padding- 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "color, background-color, border-color, o 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "all 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ]
+    ],
+    "quickAdd": [
+     {
+      "text": "ADD TO CART",
+      "visible": true
+     },
+     {
+      "text": "ADD TO CART",
+      "visible": true
+     },
+     {
+      "text": "ADD TO CART",
+      "visible": true
+     },
+     {
+      "text": "ADD TO CART",
+      "visible": true
+     },
+     {
+      "text": "ADD TO CART",
+      "visible": true
+     },
+     {
+      "text": "Quick add LONG SLEEVE T-SHIRT",
+      "visible": true
+     },
+     {
+      "text": "Quick add LONG SLEEVE BOATNECK TOP",
+      "visible": true
+     },
+     {
+      "text": "Quick add MILKY SHEER MOCK NECK LONG SLE",
+      "visible": true
+     }
+    ],
+    "productCards": [
+     {
+      "w": 962,
+      "h": 64,
+      "imgW": 66,
+      "imgH": 10,
+      "ratio": "6.625",
+      "natural": "71x11",
+      "imgCount": 10,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New | Holiday Shop | Best Sellers | Clothing | Bras | Underwear | Shapewear | Mens | Accessories | Kids | Sale",
+      "swatchLike": 12,
+      "cls": "flex h-full w-max min-w-full items-center pr-6"
+     },
+     {
+      "w": 258,
+      "h": 438,
+      "imgW": 204,
+      "imgH": 204,
+      "ratio": "1.000",
+      "natural": "205x205",
+      "imgCount": 1,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "Styled With | COTTON FLEECE | LOGO JOGGER | $88 | Color | Amethyst | Select Size | Select Size | ADD TO CART",
+      "swatchLike": 0,
+      "cls": "relative flex size-full flex-1 flex-col select-none"
+     },
+     {
+      "w": 258,
+      "h": 438,
+      "imgW": 204,
+      "imgH": 204,
+      "ratio": "1.000",
+      "natural": "205x205",
+      "imgCount": 1,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New Color | COTTON FLEECE | LOGO DOUBLE WAISTBAND PANT | $98 | Color | Amethyst | Select Size | Select Size | ADD TO CART",
+      "swatchLike": 0,
+      "cls": "relative flex size-full flex-1 flex-col select-none"
+     },
+     {
+      "w": 258,
+      "h": 438,
+      "imgW": 204,
+      "imgH": 204,
+      "ratio": "1.000",
+      "natural": "205x205",
+      "imgCount": 1,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New Color | COTTON FLEECE | LOGO HOODIE | $98 | Color | Amethyst | Select Size | Select Size | ADD TO CART",
+      "swatchLike": 0,
+      "cls": "relative flex size-full flex-1 flex-col select-none"
+     },
+     {
+      "w": 258,
+      "h": 438,
+      "imgW": 204,
+      "imgH": 204,
+      "ratio": "1.000",
+      "natural": "205x205",
+      "imgCount": 1,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New Color | COTTON FLEECE | LOGO ZIP UP HOODIE | $98 | Color | Amethyst | Select Size | Select Size | ADD TO CART",
+      "swatchLike": 0,
+      "cls": "relative flex size-full flex-1 flex-col select-none"
+     },
+     {
+      "w": 258,
+      "h": 438,
+      "imgW": 204,
+      "imgH": 204,
+      "ratio": "1.000",
+      "natural": "205x205",
+      "imgCount": 1,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New Color | COTTON FLEECE | LOGO STRAIGHT LEG PANT | $88 | Color | Amethyst | Select Size | Select Size | ADD TO CART",
+      "swatchLike": 0,
+      "cls": "relative flex size-full flex-1 flex-col select-none"
+     },
+     {
+      "w": 225,
+      "h": 453,
+      "imgW": 225,
+      "imgH": 325,
+      "ratio": "0.692",
+      "natural": "360x360",
+      "imgCount": 1,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "Best Seller | FITS EVERYBODY | Long Sleeve T-Shirt | $58",
+      "swatchLike": 0,
+      "cls": "relative flex size-full flex-col justify-between select-none"
+     },
+     {
+      "w": 225,
+      "h": 453,
+      "imgW": 225,
+      "imgH": 325,
+      "ratio": "0.692",
+      "natural": "360x360",
+      "imgCount": 1,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New Color | COTTON JERSEY | Long Sleeve Boatneck Top | $58",
+      "swatchLike": 0,
+      "cls": "relative flex size-full flex-col justify-between select-none"
+     }
+    ],
+    "cardTextStyles": [
+     {
+      "text": "New",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "All New Arrivals",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Mens New Arrivals",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Back In Stock",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Trending",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Holiday Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Cotton Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Fleece Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     }
+    ],
+    "productGrid": {
+     "display": "flex",
+     "cols": "none",
+     "gap": "normal",
+     "colGap": "normal",
+     "rowGap": "normal",
+     "children": 4,
+     "w": 1440,
+     "padding": "0px 16px"
+    },
+    "radii": [
+     [
+      "DIV:3.35544e+07px",
+      62
+     ],
+     [
+      "DIV:2px",
+      30
+     ],
+     [
+      "SPAN:3.35544e+07px",
+      16
+     ],
+     [
+      "BUTTON:2px",
+      14
+     ],
+     [
+      "SPAN:2px",
+      9
+     ],
+     [
+      "DIV:24px",
+      2
+     ],
+     [
+      "BUTTON:3.35544e+07px",
+      1
+     ]
+    ],
+    "accordions": [
+     "Toggle New navigation",
+     "Toggle Holiday Shop navigation",
+     "Toggle navigation",
+     "Toggle Best Sellers navigation",
+     "Toggle Clothing navigation",
+     "Toggle Bras navigation",
+     "Toggle Underwear navigation",
+     "Toggle Shapewear navigation",
+     "Toggle Mens navigation",
+     "Toggle Accessories navigation",
+     "Toggle Kids navigation",
+     "Toggle Sale navigation",
+     "MODEL SIZING",
+     "Select Size",
+     "Select Size",
+     "Select Size",
+     "Select Size",
+     "Select Size"
+    ],
+    "h1all": [
+     "H1: COTTON JERSEY Long Sleeve T-Shirt",
+     "H2: Limited Edition Amethyst",
+     "H2: Classic Shades",
+     "H2: COMPLETE THE LOOK",
+     "H2: LOGO JOGGER",
+     "H2: LOGO DOUBLE WAISTBAND PANT",
+     "H2: LOGO HOODIE",
+     "H2: LOGO ZIP UP HOODIE",
+     "H2: LOGO STRAIGHT LEG PANT",
+     "H2: SIMILAR STYLES",
+     "H2: FITS EVERYBODY",
+     "H2: COTTON JERSEY",
+     "H2: LUDOVIC DE SAINT SERNIN X SKIMS",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: ESSENTIAL KNIT",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: SHEER MODAL",
+     "H2: SWEATER KNIT",
+     "H2: COTTON RIB",
+     "H2: FEATHERWEIGHT CASHMERE",
+     "H2: FITS EVERYBODY",
+     "H2: REFINED KNIT",
+     "H2: SHEER RIB",
+     "H2: MORE IN THIS COLOR",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON JERSEY",
+     "H2: COTTON JERSEY",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: COTTON FLEECE",
+     "H2: AIRY CASHMERE"
+    ],
+    "imageAlts": []
+   },
+   "headerAfterScroll": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "top": 0,
+    "h": 113,
+    "position": "sticky"
+   },
+   "pdp": {
+    "h1": {
+     "text": "COTTON JERSEY\nLong Sleeve T-Shirt",
+     "x": 768,
+     "y": 177,
+     "w": 624
+    },
+    "price": {
+     "text": "$58",
+     "x": 768,
+     "y": 235,
+     "font": "Inter 16px 500",
+     "color": "#2d2a26"
+    },
+    "galleryImgs": [
+     {
+      "x": -14,
+      "y": 97,
+      "w": 749,
+      "h": 818,
+      "ratio": "0.915"
+     },
+     {
+      "x": 0,
+      "y": 113,
+      "w": 720,
+      "h": 787,
+      "ratio": "0.915"
+     },
+     {
+      "x": 730,
+      "y": 97,
+      "w": 749,
+      "h": 818,
+      "ratio": "0.915"
+     },
+     {
+      "x": 744,
+      "y": 113,
+      "w": 720,
+      "h": 787,
+      "ratio": "0.915"
+     }
+    ],
+    "galleryContainer": {
+     "cls": "product-gallery-image",
+     "display": "block",
+     "cols": "none",
+     "gap": "normal",
+     "overflowX": "visible",
+     "w": 720,
+     "pos": "static"
+    },
+    "atc": {
+     "text": "SELECT A SIZE",
+     "x": 768,
+     "y": 557,
+     "w": 624,
+     "h": 52,
+     "bg": "#ffffff",
+     "color": "#787572",
+     "radius": "2px",
+     "padding": "16px 16px 14px",
+     "font": "T-Star 16px 900 uppercase ls 0.4px",
+     "border": "1px solid rgb(120, 117, 114)"
+    },
+    "sizes": [
+     {
+      "t": "XXS",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     },
+     {
+      "t": "XS",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     },
+     {
+      "t": "S",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     },
+     {
+      "t": "M",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     },
+     {
+      "t": "L",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     },
+     {
+      "t": "XL",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     },
+     {
+      "t": "2X",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     },
+     {
+      "t": "3X",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     },
+     {
+      "t": "4X",
+      "w": 56,
+      "h": 32,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)",
+      "bg": "#000000",
+      "font": "16px 400"
+     }
+    ],
+    "sizeGrid": {
+     "display": "flex",
+     "cols": "none",
+     "gap": "4px"
+    },
+    "swatches": [
+     {
+      "tag": "NAV",
+      "cls": "flex w-full flex-col gap-6",
+      "label": "Product color options",
+      "w": 624,
+      "h": 156,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)"
+     },
+     {
+      "tag": "SPAN",
+      "cls": "group relative inline-flex overflow-visible align-middle",
+      "label": "",
+      "w": 24,
+      "h": 24,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)"
+     },
+     {
+      "tag": "SPAN",
+      "cls": "group relative inline-flex overflow-visible align-middle",
+      "label": "",
+      "w": 24,
+      "h": 24,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)"
+     },
+     {
+      "tag": "SPAN",
+      "cls": "group relative inline-flex overflow-visible align-middle",
+      "label": "",
+      "w": 24,
+      "h": 24,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)"
+     },
+     {
+      "tag": "SPAN",
+      "cls": "group relative inline-flex overflow-visible align-middle",
+      "label": "",
+      "w": 24,
+      "h": 24,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)"
+     },
+     {
+      "tag": "SPAN",
+      "cls": "group relative inline-flex overflow-visible align-middle",
+      "label": "",
+      "w": 24,
+      "h": 24,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)"
+     },
+     {
+      "tag": "SPAN",
+      "cls": "group relative inline-flex overflow-visible align-middle",
+      "label": "",
+      "w": 24,
+      "h": 24,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)"
+     },
+     {
+      "tag": "SPAN",
+      "cls": "group relative inline-flex overflow-visible align-middle",
+      "label": "",
+      "w": 24,
+      "h": 24,
+      "radius": "0px",
+      "border": "0px solid rgb(0, 0, 0)"
+     }
+    ],
+    "swatchCount": 18,
+    "keywords": {
+     "sizeGuide": true,
+     "fit": "",
+     "reviews": "",
+     "delivery": "Join SKIMS Rewards for Free Returns",
+     "afterpay": false,
+     "recs": [
+      "COMPLETE THE LOOK",
+      "SIMILAR STYLES"
+     ]
+    },
+    "reviewWidgets": {
+     "yotpo": false,
+     "bazaar": false,
+     "okendo": false,
+     "powerReviews": false,
+     "stamped": false,
+     "junip": false
+    },
+    "infoColumn": {
+     "w": 720,
+     "x": 720,
+     "pos": "static",
+     "top": "auto",
+     "text": "New Color\nCOTTON JERSEY\nLong Sleeve T-Shirt\n$58\nLimited Edition Amethyst\nClassic Shades \nSize\nNo selected Option\nSize Guide\nXXS\nXS\nS\nM\nL\nXL\n2X\n3X\n4X\nSELECT A SIZE\nReturns are free for SKIMS rewards members\nClick here to download the SKIMS app and join today.\nDetails\nFit & Fabric\nShipping & Returns\nA form-fitting, ultra-flattering long sleeve tee that is perfect for everyday wear. Made of cool, comfortable stretch-cotton, this will be your new loungewear staple."
+    }
+   },
+   "stickyAfterScroll": [
+    "sticky HEADER.sticky top-0 z-50 w-full top=0 h=113 w=1440 :: Join SKIMS Rewards for Free Returns USD New Holiday Shop Best Sellers Clothing B",
+    "fixed DIV.fixed inset-x-0 bottom-0 z-40 w-full bor top=799 h=101 w=1440 :: COTTON JERSEY Long Sleeve T-Shirt Color Amethyst $58 SELECT A SIZE"
+   ],
+   "mobile": {
+    "header": 154,
+    "h1": "16px",
+    "docH": 4924
+   }
+  },
+  "about": {
+   "status": 200,
+   "finalUrl": "https://skims.com/pages/about",
+   "headerAtTop": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "bottom": 113,
+    "underTags": [
+     "DIV.flex h-full w-max min-w-full i",
+     "DIV.scrollbar-hidden h-full overfl",
+     "DIV.relative hidden min-w-0 flex-1",
+     "DIV.flex h-14 items-center justify",
+     "DIV.relative border-b border-grayL",
+     "NAV."
+    ]
+   },
+   "data": {
+    "url": "https://skims.com/pages/about",
+    "title": "About | SKIMS",
+    "docHeight": 1626,
+    "typography": {
+     "h1": [
+      {
+       "text": "SKIMS IS A SOLUTIONS-ORIENTED BRAND CREATING THE NEXT GENERATION OF UNDERWEAR, L",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "48px",
+       "fontWeight": "900",
+       "lineHeight": "56px",
+       "letterSpacing": "1.2px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h2": [
+      {
+       "text": "STAY IN THE KNOW",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "24px",
+       "fontWeight": "900",
+       "lineHeight": "30px",
+       "letterSpacing": "0.6px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h3": [
+      {
+       "text": "HELP",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "900",
+       "lineHeight": "20px",
+       "letterSpacing": "0.4px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "MORE",
+       "fontFamily": "T-Star, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "900",
+       "lineHeight": "20px",
+       "letterSpacing": "0.4px",
+       "textTransform": "uppercase",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "h4": [],
+     "body": [
+      {
+       "text": "Skip to main content\nSign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nC",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000",
+       "fontStyle": "normal"
+      }
+     ],
+     "p": [],
+     "nav": [
+      {
+       "text": "New",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Holiday Shop",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Best Sellers",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "button": [
+      {
+       "text": "Sign Up for Email & SMS",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "USD",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "24px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      },
+      {
+       "text": "Live Chat",
+       "fontFamily": "Inter, sans-serif",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "28px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#2d2a26",
+       "fontStyle": "normal"
+      }
+     ],
+     "price": [],
+     "input": []
+    },
+    "fontFamilies": [
+     [
+      "Inter, sans-serif",
+      45
+     ],
+     [
+      "T-Star, sans-serif",
+      6
+     ]
+    ],
+    "fontSizeWeight": [
+     [
+      "12px/400",
+      28
+     ],
+     [
+      "14px/700",
+      11
+     ],
+     [
+      "16px/900",
+      4
+     ],
+     [
+      "12px/700",
+      4
+     ],
+     [
+      "16px/400",
+      2
+     ],
+     [
+      "48px/900",
+      1
+     ],
+     [
+      "24px/900",
+      1
+     ]
+    ],
+    "bgColors": [
+     [
+      "#2d2a26",
+      2
+     ],
+     [
+      "#ffffff",
+      2
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.04)",
+      2
+     ]
+    ],
+    "bgColorsByArea": [
+     [
+      "#ffffff",
+      163
+     ],
+     [
+      "oklab(0.286779 0.00214896 0.00811736 / 0.04)",
+      34
+     ],
+     [
+      "#2d2a26",
+      2
+     ]
+    ],
+    "textColors": [
+     [
+      "#2d2a26",
+      44
+     ],
+     [
+      "#000000",
+      6
+     ],
+     [
+      "#ffffff",
+      1
+     ]
+    ],
+    "htmlBg": "#000000 a0",
+    "bodyBg": "#000000 a0",
+    "rootVarsSample": {
+     "--oke-widget-spaceAbove": "20px",
+     "--oke-widget-spaceBelow": "20px",
+     "--oke-starRating-spaceAbove": "0",
+     "--oke-starRating-spaceBelow": "0",
+     "--oke-button-backgroundColor": "#f7f7f8",
+     "--oke-button-backgroundColorHover": "#f4f4f6",
+     "--oke-button-backgroundColorActive": "#676986",
+     "--oke-button-textColor": "#272d45",
+     "--oke-button-textColorHover": "#272d45",
+     "--oke-button-textColorActive": "#fff",
+     "--oke-button-borderColor": "#dbdde4",
+     "--oke-button-borderColorHover": "#dbdde4",
+     "--oke-button-borderColorActive": "#676986",
+     "--oke-button-borderRadius": "4px",
+     "--oke-button-borderWidth": "1px",
+     "--oke-button-fontWeight": "700",
+     "--oke-button-fontSize": "var(--oke-text-regular,14px)",
+     "--oke-button-fontFamily": "inherit",
+     "--oke-border-color": "#e5e5eb",
+     "--oke-border-width": "1px",
+     "--oke-text-primaryColor": "#2d2a26",
+     "--oke-text-secondaryColor": "#676986",
+     "--oke-text-fontFamily": "inherit",
+     "--oke-avatar-backgroundColor": "#e5e5eb",
+     "--oke-avatar-placeholderTextColor": "#2c3e50",
+     "--oke-highlightColor": "#0e7a82",
+     "--oke-shadingColor": "#f7f7f8",
+     "--oke-attributeBar-shadingColor": "#9a9db1",
+     "--oke-attributeBar-borderColor": "undefined",
+     "--oke-attributeBar-backgroundColor": "#d3d4dd",
+     "--oke-attributeBar-markerColor": "#00caaa",
+     "--oke-filter-backgroundColor": "#fff",
+     "--oke-filter-backgroundColorActive": "#676986",
+     "--oke-filter-borderColor": "#dbdde4",
+     "--oke-filter-borderColorActive": "#676986",
+     "--oke-filter-textColor": "#2c3e50",
+     "--oke-filter-textColorActive": "#fff",
+     "--oke-filter-borderRadius": "100px",
+     "--oke-filter-searchHighlightColor": "#b2f9e9",
+     "--oke-mediaGrid-chevronColor": "#676986",
+     "--oke-stars-foregroundColor": "#2d2a26",
+     "--oke-stars-backgroundColor": "#e5e5e5",
+     "--oke-stars-borderWidth": "0"
+    },
+    "buttons": [
+     {
+      "text": "Sign Up for Email & SMS",
+      "h": 16,
+      "w": 138,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     },
+     {
+      "text": "USD",
+      "h": 18,
+      "w": 61,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 16px 400 none ls:normal"
+     },
+     {
+      "text": "Live Chat",
+      "h": 28,
+      "w": 53,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "#000000 a0",
+      "color": "#2d2a26",
+      "border": "0px solid rgb(45, 42, 38)",
+      "font": "Inter 12px 400 none ls:normal"
+     }
+    ],
+    "inputs": [
+     {
+      "type": "search",
+      "ph": "Search",
+      "h": 18,
+      "radius": "0px",
+      "border": "0px solid rgb(45, 42, 38)",
+      "bg": "#000000 a0",
+      "font": "Inter 16px"
+     },
+     {
+      "type": "email",
+      "ph": "your email",
+      "h": 18,
+      "radius": "0px",
+      "border": "0px solid rgb(45, 42, 38)",
+      "bg": "#000000 a0",
+      "font": "Inter 16px"
+     }
+    ],
+    "maxWidths": [
+     [
+      "768px",
+      1
+     ],
+     [
+      "740px",
+      1
+     ],
+     [
+      "1600px",
+      1
+     ]
+    ],
+    "commonContentWidths": [
+     [
+      "740 (left 588)",
+      4
+     ],
+     [
+      "1344 (left 48)",
+      4
+     ],
+     [
+      "1307 (left 24)",
+      3
+     ],
+     [
+      "962 (left 16)",
+      3
+     ],
+     [
+      "1392 (left 24)",
+      1
+     ],
+     [
+      "768 (left 574)",
+      1
+     ]
+    ],
+    "header": {
+     "tag": "HEADER",
+     "cls": "sticky top-0 z-50 w-full",
+     "h": 113,
+     "top": 0,
+     "position": "sticky",
+     "bg": "#000000 a0",
+     "positionChain": [
+      "HEADER.sticky top-0 z-50 w-full:sticky top=0px z=50"
+     ],
+     "children": [
+      {
+       "tag": "NAV",
+       "cls": "",
+       "h": 113,
+       "top": 0,
+       "bg": "#000000 a0",
+       "pos": "static",
+       "text": "Sign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nClothing\nBras\nUnderwear\nShapewear\nMens\nAccessories\nKids\nSale\nS"
+      }
+     ]
+    },
+    "fixedOrSticky": [
+     {
+      "tag": "HEADER",
+      "cls": "sticky top-0 z-50 w-full",
+      "pos": "sticky",
+      "top": 0,
+      "h": 113,
+      "w": 1440,
+      "bg": "#000000 a0",
+      "text": "Sign Up for Email & SMS\nUSD\nNew\nHoliday Shop\nBest Sellers\nCl"
+     }
+    ],
+    "topStrip": [
+     "Sign Up for Email & SMS"
+    ],
+    "sections": [
+     {
+      "tag": "DIV",
+      "cls": "w-full lg:mx-7 lg:max-w-3xl",
+      "id": "",
+      "top": 260,
+      "h": 494,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#000000 a0",
+      "headings": [],
+      "imgs": 2,
+      "videos": 0,
+      "links": 0,
+      "text": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "mt-10 p-6 text-center md:max-w-118 lg:-order-1 lg:mx-7 lg:my-14 lg:max-w-105 lg:",
+      "id": "",
+      "top": 189,
+      "h": 636,
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px",
+      "marB": "0px",
+      "bg": "#000000 a0",
+      "headings": [
+       "SKIMS IS A SOLUTIONS-ORIENTED BRAND CREATING THE NEXT GENERA"
+      ],
+      "imgs": 0,
+      "videos": 0,
+      "links": 0,
+      "text": "SKIMS IS A SOLUTIONS-ORIENTED BRAND CREATING THE NEXT GENERATION OF UNDERWEAR, LOUNGEWEAR AND SHAPEWEAR. We are setting new standards by providing solutions for every body. From technically constructe"
+     }
+    ],
+    "sectionGaps": [
+     -565
+    ],
+    "footer": {
+     "bg": "#000000 a0",
+     "color": "#000000",
+     "h": 725,
+     "text": "HELP\nReturn Center\nOrder & Return Tracking\nSize Guides\nOrdering\nShipping\nFAQs\nContact Us\nLive Chat\nSTAY IN THE KNOW\nBe the first to discover new drops, special offers, and all things SKIMS\nBy submitting your email you agree to receive recurring automated marketing messages from SKIMS. View Terms & Privacy\nText SKIMS to 68805 to never miss a drop!\nBy texting SKIMS to 68805, you agree to receive recurring automated promotional and personalized marketing text messages (e.g. cart reminders) from SKIMS at the cell number used when signing up. Consent is not a condition of any purchase. Reply HELP for help and STOP to cancel. Msg frequency varies. Msg & data rates may apply. View Terms & Privacy.\nMORE\nAbout\nSKIMS Rewards\nE-Gift Card\nStore Locator\nEnvironmental and Social Partnerships\nCareers\nBlog\nSitemap\nCA Transparency Act\nAccessibility\nPrivacy\nTerms\nDo Not Sell or Share My Personal Information",
+     "groups": [
+      {
+       "heading": "HELP",
+       "links": [
+        "Return Center",
+        "Order & Return Tracking",
+        "Size Guides",
+        "Ordering",
+        "Shipping",
+        "FAQs",
+        "Contact Us"
+       ]
+      },
+      {
+       "heading": "MORE",
+       "links": [
+        "About",
+        "SKIMS Rewards",
+        "E-Gift Card",
+        "Store Locator",
+        "Environmental and Social Partnerships",
+        "Careers",
+        "Blog"
+       ]
+      },
+      {
+       "heading": "",
+       "links": [
+        "Return Center",
+        "Order & Return Tracking",
+        "Size Guides",
+        "Ordering",
+        "Shipping",
+        "FAQs",
+        "Contact Us"
+       ]
+      },
+      {
+       "heading": "",
+       "links": [
+        "About",
+        "SKIMS Rewards",
+        "E-Gift Card",
+        "Store Locator",
+        "Environmental and Social Partnerships",
+        "Careers",
+        "Blog"
+       ]
+      },
+      {
+       "heading": "HELP\nReturn Center\nOrder & Return Tracki",
+       "links": [
+        "Sitemap",
+        "CA Transparency Act",
+        "Accessibility",
+        "Privacy",
+        "Terms",
+        "Do Not Sell or Share My Personal Information"
+       ]
+      }
+     ]
+    },
+    "tech": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "lenis": false,
+     "swiper": true,
+     "splide": false,
+     "flickity": false,
+     "slick": false,
+     "emblaLike": false,
+     "keenSlider": false,
+     "framer": false,
+     "lottie": false,
+     "three": false,
+     "shopify": true,
+     "shopifyTheme": null,
+     "hydrogen": false,
+     "next": false,
+     "nextAppRouter": false,
+     "nuxt": false,
+     "react": true,
+     "vue": false,
+     "aos": false,
+     "tailwindish": 383,
+     "scriptHosts": [
+      "analytics.tiktok.com",
+      "tr.snapchat.com",
+      "rules.quantcount.com",
+      "s.pinimg.com",
+      "www.googletagmanager.com",
+      "static.agentio.com",
+      "s.axon.ai",
+      "c.albss.com",
+      "sc-static.net",
+      "d34r8q7sht0t9k.cloudfront.net",
+      "c.hrzn-nxt.com",
+      "d.impactradius-event.com",
+      "js.appboycdn.com",
+      "tags.creativecdn.com",
+      "secure.quantserve.com",
+      "bat.bing.com",
+      "connect.facebook.net",
+      "9236cacba5af.cdn4.forter.com",
+      "cdn.quantummetric.com",
+      "web.global-e.com",
+      "cdn.dynamicyield.com",
+      "js.klarna.com",
+      "cdn.cookielaw.org",
+      "web-sdk-cdn.singular.net",
+      "cdn-static.okendo.io",
+      "st.dynamicyield.com",
+      "sierra.chat",
+      "cdn-us.algoliaradar.com",
+      "webservices.global-e.com",
+      "cdn.attn.tv",
+      "static-tracking.klaviyo.com",
+      "static.klaviyo.com",
+      "googleads.g.doubleclick.net",
+      "res4.applovin.com",
+      "cdn.shopify.com",
+      "crossborder-integration.global-e.com",
+      "b-code.liadm.com",
+      "dynamic.criteo.com",
+      "static.myshlf.us",
+      "sslwidget.criteo.com"
+     ],
+     "generator": null
+    },
+    "videos": [],
+    "marquee": [],
+    "runningAnimations": [],
+    "revealCandidates": [
+     "svg.[object SVGAnimatedString]",
+     "symbol.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "symbol.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "svg.[object SVGAnimatedString]",
+     "title.[object SVGAnimatedString]",
+     "g.[object SVGAnimatedString]",
+     "path.[object SVGAnimatedString]",
+     "svg.[object SVGAnimatedString]"
+    ],
+    "transitions": [
+     [
+      "outline-color 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      2
+     ],
+     [
+      "color, background-color, border-color, o 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "opacity 0.3s linear",
+      1
+     ],
+     [
+      "border-color, background-color, padding- 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "color, background-color, border-color, o 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "all 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "opacity, visibility 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ],
+     [
+      "color, background-color, border-color, o 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      1
+     ]
+    ],
+    "quickAdd": [
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     },
+     {
+      "text": "Add to Bag",
+      "visible": false
+     }
+    ],
+    "productCards": [
+     {
+      "w": 962,
+      "h": 64,
+      "imgW": 66,
+      "imgH": 10,
+      "ratio": "6.625",
+      "natural": "71x11",
+      "imgCount": 10,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "New | Holiday Shop | Best Sellers | Clothing | Bras | Underwear | Shapewear | Mens | Accessories | Kids | Sale",
+      "swatchLike": 12,
+      "cls": "flex h-full w-max min-w-full items-center pr-6"
+     },
+     {
+      "w": 0,
+      "h": 0,
+      "imgW": 0,
+      "imgH": 0,
+      "ratio": null,
+      "natural": "0x0",
+      "imgCount": 10,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "FITS EVERYBODY LACEBOY SHORT$20Colorbubble gum tonalSelect SizeSelect SizeAdd to BagFITS EVERYBODYT-SHIRT BRA$54ColoronyxSelect Band SizeSelect Band SizeSelect Cup SizeSelect Cup SizeAdd to BagCOTTON ",
+      "swatchLike": 0,
+      "cls": "swiper-wrapper"
+     },
+     {
+      "w": 1440,
+      "h": 1626,
+      "imgW": 16,
+      "imgH": 16,
+      "ratio": "1.000",
+      "natural": "48x48",
+      "imgCount": 31,
+      "imgRadius": "0px",
+      "cardRadius": "0px",
+      "cardBg": "#000000 a0",
+      "text": "Skip to main content | Sign Up for Email & SMS | USD | New | Holiday Shop | Best Sellers | Clothing | Bras | Underwear | Shapewear | Mens | Accessories | Kids | Sale | Search closed | SKIMS IS A SOLUT",
+      "swatchLike": 17,
+      "cls": ""
+     }
+    ],
+    "cardTextStyles": [
+     {
+      "text": "New",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "All New Arrivals",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Mens New Arrivals",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Back In Stock",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "Trending",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Holiday Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Cotton Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     },
+     {
+      "text": "The Fleece Shop",
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#2d2a26",
+      "fontStyle": "normal"
+     }
+    ],
+    "productGrid": {
+     "display": "flex",
+     "cols": "none",
+     "gap": "normal",
+     "colGap": "normal",
+     "rowGap": "normal",
+     "children": 4,
+     "w": 1440,
+     "padding": "0px 16px"
+    },
+    "radii": [
+     [
+      "DIV:24px",
+      2
+     ],
+     [
+      "SPAN:3.35544e+07px",
+      1
+     ],
+     [
+      "BUTTON:3.35544e+07px",
+      1
+     ]
+    ],
+    "accordions": [
+     "Toggle New navigation",
+     "Toggle Holiday Shop navigation",
+     "Toggle navigation",
+     "Toggle Best Sellers navigation",
+     "Toggle Clothing navigation",
+     "Toggle Bras navigation",
+     "Toggle Underwear navigation",
+     "Toggle Shapewear navigation",
+     "Toggle Mens navigation",
+     "Toggle Accessories navigation",
+     "Toggle Kids navigation",
+     "Toggle Sale navigation"
+    ],
+    "h1all": [
+     "H1: SKIMS IS A SOLUTIONS-ORIENTED BRAND CREATING THE NEXT GENERATION OF UNDERWEAR, L",
+     "H2: STAY IN THE KNOW"
+    ],
+    "imageAlts": []
+   },
+   "headerAfterScroll": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "top": 0,
+    "h": 113,
+    "position": "sticky"
+   }
+  }
+ }
+}

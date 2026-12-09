@@ -1,0 +1,866 @@
+{
+ "key": "temu",
+ "robotsGroup": "claude-user",
+ "when": "2026-12-06T15:01:28.299Z",
+ "homeAllowed": {
+  "ok": true,
+  "rule": null
+ },
+ "desktop": {
+  "label": "home-desktop",
+  "url": "https://www.temu.com/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "alt-svc": "h3=\":443\"; ma=604800",
+   "cache-control": "no-cache, must-revalidate, proxy-revalidate, max-age=0",
+   "content-encoding": "br",
+   "content-security-policy": "default-src temu: *.temu.com *.kwcdn.com *.temucdn.com wss://*.temu.com *.paypal.com *.googleapis.com *.gstatic.com *.go",
+   "server": "Server",
+   "set-cookie": "region,language,currency,api_uid",
+   "strict-transport-security": "max-age=31536000",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 762,
+  "finalUrl": "https://www.temu.com/login.html?from=https%3A%2F%2Fwww.temu.com%2F&login_scene=2&refer_page_name=home&refer_page_id=10005_1796569289834_4i80be9oy1&refer_page_sn=10005&_x_sessn_id=6t4ev6roi1",
+  "perf": {
+   "ttfb": 100,
+   "dcl": 508,
+   "load": 508,
+   "fcp": 528,
+   "lcp": 1680,
+   "lcpEl": "DIV.bg-3BpOC",
+   "cls": 0.004,
+   "htmlTransfer": 226976,
+   "htmlDecoded": 840015,
+   "resByInitiator": {
+    "xmlhttprequest": 58,
+    "script": 18,
+    "link": 8,
+    "beacon": 19,
+    "img": 11,
+    "css": 1,
+    "fetch": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 233,
+   "kb": 3631
+  },
+  "shot": "temu-home-desktop.png",
+  "aboveFold": "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ All data will be encrypted Sign in / Register All data is safeguarded Price adjustment Within 30 da",
+  "analysis": {
+   "title": "Temu | Login",
+   "url": "https://www.temu.com/login.html?from=https%3A%2F%2Fwww.temu.com%2F&login_scene=2&refer_page_name=home&refer_page_id=10005_1796569289834_4i80be9oy1&refer_page_sn=10005&_x_sessn_id=6t4ev6roi1",
+   "lang": "en",
+   "dir": "",
+   "tech": [
+    "React",
+    "SSR state blob",
+    "Webpack",
+    "Service worker",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "static.kwcdn.com",
+     9
+    ],
+    [
+     "connect.facebook.net",
+     1
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width,initial-scale=1.0"
+   },
+   "ldjson": [],
+   "preconnect": [],
+   "preload": [],
+   "fonts": [
+    [
+     "miui",
+     1585
+    ]
+   ],
+   "loadedFonts": [],
+   "textColors": [
+    [
+     "rgb(34, 34, 34)",
+     456
+    ],
+    [
+     "rgb(187, 187, 187)",
+     364
+    ],
+    [
+     "rgb(255, 255, 255)",
+     323
+    ],
+    [
+     "rgb(11, 128, 0)",
+     164
+    ],
+    [
+     "rgb(170, 170, 170)",
+     139
+    ],
+    [
+     "rgb(51, 51, 51)",
+     35
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(30, 30, 30)",
+     979
+    ],
+    [
+     "rgb(255, 255, 255)",
+     175
+    ],
+    [
+     "rgb(248, 254, 248)",
+     48
+    ],
+    [
+     "rgb(251, 119, 1)",
+     24
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Continue",
+     "bg": "rgb(251, 119, 1)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "26px",
+     "h": 48,
+     "fw": "600",
+     "border": ""
+    },
+    {
+     "t": "Continue with Google Continue ",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(34, 34, 34)",
+     "radius": "42px",
+     "h": 44,
+     "fw": "400",
+     "border": "1px rgb(117, 117, 117)"
+    },
+    {
+     "t": "Continue with Google Continue ",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(34, 34, 34)",
+     "radius": "42px",
+     "h": 44,
+     "fw": "400",
+     "border": "1px rgb(117, 117, 117)"
+    },
+    {
+     "t": "Continue with Google Continue ",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(34, 34, 34)",
+     "radius": "42px",
+     "h": 44,
+     "fw": "400",
+     "border": "1px rgb(117, 117, 117)"
+    },
+    {
+     "t": "Continue with Google Continue ",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(34, 34, 34)",
+     "radius": "42px",
+     "h": 44,
+     "fw": "400",
+     "border": "1px rgb(117, 117, 117)"
+    }
+   ],
+   "search": [],
+   "navLinks": [],
+   "sections": [
+    {
+     "top": 0,
+     "h": 1411,
+     "tag": "div",
+     "cls": "layout-2v8in hidden-3ugBb scale_layout none_sidebar_layout main_scale_",
+     "title": "Sign in / Register",
+     "imgs": 43,
+     "links": 35
+    },
+    {
+     "top": 731,
+     "h": 680,
+     "tag": "footer",
+     "cls": "footer-3zr8S",
+     "title": "Company info",
+     "imgs": 38,
+     "links": 33
+    }
+   ],
+   "docHeight": 1411,
+   "domNodes": 381,
+   "imgCount": 43,
+   "lazyImgs": 0,
+   "bodyTextSample": "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ All data will be encrypted Sign in / Register All data is safeguarded Price adjustment Within 30 days Free shipping Excludes items shipped from sellers Free returns Up to 90 days Delivery guarantee Refund for any issue Please enter your email address Continue OR Continue with Google Continue with F"
+  },
+  "netTotal": {
+   "reqs": 266,
+   "kb": 3702,
+   "byType": {
+    "Document": 2,
+    "Stylesheet": 10,
+    "XHR": 99,
+    "Script": 39,
+    "Other": 12,
+    "Image": 58,
+    "Ping": 23,
+    "Fetch": 1
+   },
+   "kbByType": {
+    "Document": 303,
+    "Stylesheet": 122,
+    "XHR": 77,
+    "Script": 2967,
+    "Other": 69,
+    "Image": 156,
+    "Ping": 4,
+    "Fetch": 4
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "static.kwcdn.com",
+     60
+    ],
+    [
+     "aimg.kwcdn.com",
+     51
+    ],
+    [
+     "",
+     4
+    ],
+    [
+     "connect.facebook.net",
+     3
+    ],
+    [
+     "commimg.kwcdn.com",
+     2
+    ],
+    [
+     "accounts.google.com",
+     1
+    ],
+    [
+     "appleid.cdn-apple.com",
+     1
+    ]
+   ]
+  }
+ },
+ "mobile": {
+  "label": "home-mobile",
+  "url": "https://www.temu.com/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "alt-svc": "h3=\":443\"; ma=604800",
+   "cache-control": "no-cache, must-revalidate, proxy-revalidate, max-age=0",
+   "content-encoding": "br",
+   "content-security-policy": "default-src temu: *.temu.com *.kwcdn.com *.temucdn.com wss://*.temu.com *.paypal.com *.googleapis.com *.gstatic.com *.go",
+   "server": "Server",
+   "set-cookie": "region,language,currency,api_uid",
+   "strict-transport-security": "max-age=31536000",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 428,
+  "finalUrl": "https://www.temu.com/",
+  "perf": {
+   "ttfb": 113,
+   "dcl": 422,
+   "load": 425,
+   "fcp": 232,
+   "lcp": 2568,
+   "lcpEl": "IMG.new-cui-img-3czqs turnableDiskBg-3_yzS",
+   "cls": 0,
+   "htmlTransfer": 95412,
+   "htmlDecoded": 383635,
+   "resByInitiator": {
+    "xmlhttprequest": 70,
+    "link": 33,
+    "script": 34,
+    "beacon": 31,
+    "img": 28
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 208,
+   "kb": 3185
+  },
+  "shot": "temu-home-mobile.png",
+  "aboveFold": "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ Temu: Shop Like a Billionaire Shop incredible deals on Temu! GET Search Temu Search Temu All Women ",
+  "analysis": {
+   "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More",
+   "url": "https://www.temu.com/",
+   "lang": "en",
+   "dir": "",
+   "tech": [
+    "React",
+    "SSR state blob",
+    "Webpack",
+    "Loadable components",
+    "Service worker"
+   ],
+   "scriptHosts": [
+    [
+     "static.kwcdn.com",
+     14
+    ]
+   ],
+   "meta": {
+    "description": "Make Temu your one-stop destination for the latest fashion products, cosmetics & more. Free shipping on items shipped from Temu. Free returns within 90 days. Sh",
+    "og:site_name": "temu",
+    "viewport": "width=device-width,initial-scale=1.0,viewport-fit=cover"
+   },
+   "ldjson": [
+    "Organization",
+    "WebSite",
+    "FAQPage"
+   ],
+   "preconnect": [
+    "img.kwcdn.com",
+    "aimg.kwcdn.com",
+    "static.kwcdn.com",
+    "static.kwcdn.com",
+    "img.kwcdn.com",
+    "aimg.kwcdn.com",
+    "static.kwcdn.com"
+   ],
+   "preload": [
+    "script:react_webpack_runtime_55d5eda8dd29b91dfc",
+    "script:vendors_7c1f022b4f3a2a1ce083.js",
+    "script:7583_26997fef9d8079827b69.js",
+    "script:index_5dd4b800bd9cdc135211.js",
+    "script:index_fed_temp_7e7883a6b6e22ebcbccf.js",
+    "script:2.2.20.js",
+    "script:0.89.0.js"
+   ],
+   "fonts": [
+    [
+     "miui",
+     4893
+    ]
+   ],
+   "loadedFonts": [],
+   "textColors": [
+    [
+     "rgb(85, 85, 85)",
+     3958
+    ],
+    [
+     "rgb(0, 0, 0)",
+     299
+    ],
+    [
+     "rgb(117, 117, 117)",
+     151
+    ],
+    [
+     "rgb(75, 71, 67)",
+     123
+    ],
+    [
+     "rgb(192, 192, 192)",
+     121
+    ],
+    [
+     "rgb(255, 255, 255)",
+     105
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     3831
+    ],
+    [
+     "rgb(246, 246, 246)",
+     388
+    ],
+    [
+     "rgba(0, 0, 0, 0.5)",
+     329
+    ],
+    [
+     "rgb(247, 247, 247)",
+     278
+    ],
+    [
+     "rgb(254, 239, 225)",
+     78
+    ],
+    [
+     "rgba(0, 0, 0, 0.8)",
+     21
+    ],
+    [
+     "rgb(255, 119, 1)",
+     11
+    ],
+    [
+     "rgb(11, 128, 0)",
+     10
+    ],
+    [
+     "rgb(0, 0, 0)",
+     6
+    ],
+    [
+     "rgb(251, 119, 1)",
+     2
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "GET",
+     "bg": "rgb(0, 134, 255)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "16px",
+     "h": 27,
+     "fw": "700",
+     "border": ""
+    },
+    {
+     "t": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "c": "rgb(102, 102, 102)",
+     "radius": "14px",
+     "h": 26,
+     "fw": "400",
+     "border": "1px rgb(0, 0, 0)"
+    },
+    {
+     "t": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "c": "rgb(102, 102, 102)",
+     "radius": "14px",
+     "h": 26,
+     "fw": "400",
+     "border": "1px rgb(0, 0, 0)"
+    },
+    {
+     "t": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "c": "rgb(102, 102, 102)",
+     "radius": "14px",
+     "h": 26,
+     "fw": "400",
+     "border": "1px rgb(0, 0, 0)"
+    },
+    {
+     "t": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "c": "rgb(102, 102, 102)",
+     "radius": "14px",
+     "h": 26,
+     "fw": "400",
+     "border": "1px rgb(0, 0, 0)"
+    },
+    {
+     "t": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "c": "rgb(102, 102, 102)",
+     "radius": "14px",
+     "h": 26,
+     "fw": "400",
+     "border": "1px rgb(0, 0, 0)"
+    },
+    {
+     "t": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "c": "rgb(102, 102, 102)",
+     "radius": "14px",
+     "h": 26,
+     "fw": "400",
+     "border": "1px rgb(0, 0, 0)"
+    },
+    {
+     "t": "Sign in",
+     "bg": "rgb(251, 119, 1)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "15px",
+     "h": 31,
+     "fw": "500",
+     "border": ""
+    },
+    {
+     "t": "Stop",
+     "bg": "rgb(255, 119, 1)",
+     "c": "rgb(102, 102, 102)",
+     "radius": "22px",
+     "h": 43,
+     "fw": "400",
+     "border": ""
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "",
+     "name": "",
+     "w": 287,
+     "h": 37,
+     "top": -924,
+     "hasForm": true,
+     "selects": [],
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "rgb(0, 0, 0)",
+     "autocomplete": null,
+     "camera": false
+    }
+   ],
+   "navLinks": [],
+   "sections": [
+    {
+     "top": 0,
+     "h": 3601,
+     "tag": "div",
+     "cls": "loadable-container",
+     "title": "Temu: Shop Like a Billionaire",
+     "imgs": 24,
+     "links": 84
+    },
+    {
+     "top": 147,
+     "h": 90,
+     "tag": "div",
+     "cls": "moduleContainer-3zkKH",
+     "title": "Free shipping",
+     "imgs": 1,
+     "links": 1
+    }
+   ],
+   "docHeight": 3601,
+   "domNodes": 1647,
+   "imgCount": 27,
+   "lazyImgs": 0,
+   "bodyTextSample": "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ Temu: Shop Like a Billionaire Shop incredible deals on Temu! GET Search Temu Search Temu All Women Home Men Sports Crafts Toy Jewelry Industrial Electronics Office Kids Beauty Household Bags Garden Health Pets Automotive Baby Musical Appliances Food Books Free shipping Excludes items shipped from s"
+  },
+  "netTotal": {
+   "reqs": 243,
+   "kb": 3464,
+   "byType": {
+    "Image": 48,
+    "Document": 1,
+    "Script": 41,
+    "Stylesheet": 20,
+    "XHR": 82,
+    "Ping": 43,
+    "Other": 6
+   },
+   "kbByType": {
+    "Image": 998,
+    "Document": 96,
+    "Script": 1787,
+    "Stylesheet": 285,
+    "XHR": 49,
+    "Ping": 14,
+    "Other": 235
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "static.kwcdn.com",
+     67
+    ],
+    [
+     "img.kwcdn.com",
+     20
+    ],
+    [
+     "aimg.kwcdn.com",
+     19
+    ],
+    [
+     "",
+     2
+    ]
+   ]
+  }
+ },
+ "candidates": {
+  "cat": [
+   "https://www.temu.com/jewelry-accessories-o3-352.html",
+   "https://www.temu.com/womens-clothing-o3-28.html",
+   "https://www.temu.com/home-kitchen-o3-36.html",
+   "https://www.temu.com/kids-fashion-o3-218.html",
+   "https://www.temu.com/mens-clothing-o3-67.html",
+   "https://www.temu.com/sports-outdoors-o3-178.html",
+   "https://www.temu.com/bags-luggage-o3-731.html",
+   "https://www.temu.com/beauty-personal-care-o3-25.html"
+  ],
+  "prod": []
+ },
+ "category": {
+  "label": "category",
+  "url": "https://www.temu.com/jewelry-accessories-o3-352.html",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "alt-svc": "h3=\":443\"; ma=604800",
+   "cache-control": "no-cache, must-revalidate, proxy-revalidate, max-age=0",
+   "content-encoding": "br",
+   "content-security-policy": "default-src temu: *.temu.com *.kwcdn.com *.temucdn.com wss://*.temu.com *.paypal.com *.googleapis.com *.gstatic.com *.go",
+   "server": "Server",
+   "set-cookie": "region,language,currency,api_uid",
+   "strict-transport-security": "max-age=31536000",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 515,
+  "finalUrl": "https://www.temu.com/login.html?from=https%3A%2F%2Fwww.temu.com%2Fjewelry-accessories-o3-352.html&login_scene=2&refer_page_name=category&refer_page_id=10012_1796569309555_xjpcjfy47p&refer_page_sn=10012&_x_sessn_id=aluc4ydy4o",
+  "perf": {
+   "ttfb": 108,
+   "dcl": 256,
+   "load": 256,
+   "fcp": 268,
+   "lcp": 1660,
+   "lcpEl": "DIV.bg-3BpOC",
+   "cls": 0.004,
+   "htmlTransfer": 227073,
+   "htmlDecoded": 840112,
+   "resByInitiator": {
+    "xmlhttprequest": 59,
+    "script": 18,
+    "link": 8,
+    "beacon": 19,
+    "img": 11,
+    "css": 1,
+    "fetch": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 226,
+   "kb": 3813
+  },
+  "shot": "temu-category-desktop.png",
+  "aboveFold": "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ All data will be encrypted Sign in / Register All data is safeguarded Price adjustment Within 30 da",
+  "analysis": {
+   "title": "Temu | Login",
+   "url": "https://www.temu.com/login.html?from=https%3A%2F%2Fwww.temu.com%2Fjewelry-accessories-o3-352.html&login_scene=2&refer_page_name=category&refer_page_id=10012_1796569309555_xjpcjfy47p&refer_page_sn=10012&_x_sessn_id=aluc4ydy4o",
+   "lang": "en",
+   "dir": "",
+   "tech": [
+    "React",
+    "SSR state blob",
+    "Webpack",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "static.kwcdn.com",
+     9
+    ],
+    [
+     "connect.facebook.net",
+     1
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width,initial-scale=1.0"
+   },
+   "ldjson": [],
+   "preconnect": [],
+   "preload": [],
+   "fonts": [
+    [
+     "miui",
+     1585
+    ]
+   ],
+   "loadedFonts": [],
+   "textColors": [
+    [
+     "rgb(34, 34, 34)",
+     456
+    ],
+    [
+     "rgb(187, 187, 187)",
+     364
+    ],
+    [
+     "rgb(255, 255, 255)",
+     323
+    ],
+    [
+     "rgb(11, 128, 0)",
+     164
+    ],
+    [
+     "rgb(170, 170, 170)",
+     139
+    ],
+    [
+     "rgb(51, 51, 51)",
+     35
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(30, 30, 30)",
+     924
+    ],
+    [
+     "rgb(255, 255, 255)",
+     175
+    ],
+    [
+     "rgb(248, 254, 248)",
+     48
+    ],
+    [
+     "rgb(251, 119, 1)",
+     24
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Continue",
+     "bg": "rgb(251, 119, 1)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "26px",
+     "h": 48,
+     "fw": "600",
+     "border": ""
+    },
+    {
+     "t": "Continue with Google Continue ",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(34, 34, 34)",
+     "radius": "42px",
+     "h": 44,
+     "fw": "400",
+     "border": "1px rgb(117, 117, 117)"
+    },
+    {
+     "t": "Continue with Google Continue ",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(34, 34, 34)",
+     "radius": "42px",
+     "h": 44,
+     "fw": "400",
+     "border": "1px rgb(117, 117, 117)"
+    },
+    {
+     "t": "Continue with Google Continue ",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(34, 34, 34)",
+     "radius": "42px",
+     "h": 44,
+     "fw": "400",
+     "border": "1px rgb(117, 117, 117)"
+    },
+    {
+     "t": "Continue with Google Continue ",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(34, 34, 34)",
+     "radius": "42px",
+     "h": 44,
+     "fw": "400",
+     "border": "1px rgb(117, 117, 117)"
+    }
+   ],
+   "search": [],
+   "navLinks": [],
+   "sections": [
+    {
+     "top": 0,
+     "h": 1373,
+     "tag": "div",
+     "cls": "layout-2v8in hidden-3ugBb scale_layout none_sidebar_layout main_scale_",
+     "title": "Sign in / Register",
+     "imgs": 43,
+     "links": 35
+    },
+    {
+     "top": 731,
+     "h": 642,
+     "tag": "footer",
+     "cls": "footer-3zr8S",
+     "title": "Company info",
+     "imgs": 38,
+     "links": 33
+    }
+   ],
+   "docHeight": 1373,
+   "domNodes": 381,
+   "imgCount": 43,
+   "lazyImgs": 0,
+   "bodyTextSample": "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ All data will be encrypted Sign in / Register All data is safeguarded Price adjustment Within 30 days Free shipping Excludes items shipped from sellers Free returns Up to 90 days Delivery guarantee Refund for any issue Please enter your email address Continue OR Continue with Google Continue with F"
+  },
+  "netTotal": {
+   "reqs": 226,
+   "kb": 3813,
+   "byType": {
+    "Document": 2,
+    "Stylesheet": 12,
+    "XHR": 97,
+    "Script": 40,
+    "Image": 21,
+    "Other": 12,
+    "Ping": 22,
+    "Fetch": 1
+   },
+   "kbByType": {
+    "Document": 299,
+    "Stylesheet": 132,
+    "XHR": 83,
+    "Script": 3131,
+    "Image": 82,
+    "Other": 68,
+    "Ping": 13,
+    "Fetch": 4
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "static.kwcdn.com",
+     60
+    ],
+    [
+     "aimg.kwcdn.com",
+     11
+    ],
+    [
+     "",
+     4
+    ],
+    [
+     "connect.facebook.net",
+     3
+    ],
+    [
+     "accounts.google.com",
+     1
+    ],
+    [
+     "appleid.cdn-apple.com",
+     1
+    ],
+    [
+     "commimg.kwcdn.com",
+     1
+    ]
+   ]
+  }
+ },
+ "product": {
+  "skipped": "no robots-allowed product link found on homepage"
+ }
+}

@@ -1,0 +1,22 @@
+21:39:49 visit home https://www.on.com/en-us/
+21:40:07 scroll
+21:40:10 dismiss
+21:40:21 extract
+21:40:25 full
+21:40:36 visit category https://www.on.com/en-us/shop/womens/shoes
+21:40:53 scroll
+21:41:01 dismiss
+21:41:12 extract
+21:41:16 full
+21:41:20 product https://www.on.com/en-us/products/cloudnova-2-3we3022/womens/biscuit-desert-shoes-3WE30226014
+21:41:20 visit product https://www.on.com/en-us/products/cloudnova-2-3we3022/womens/biscuit-desert-shoes-3WE30226014
+21:41:37 scroll
+21:41:40 dismiss
+21:41:51 extract
+21:41:55 full
+21:41:57 visit about https://www.on.com/en-us/explore/about-on
+21:42:15 scroll
+21:42:20 dismiss
+21:42:31 extract
+21:42:34 full
+21:43:12 done

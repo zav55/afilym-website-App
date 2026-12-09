@@ -1,0 +1,44 @@
+{
+ "fog-home-desktop": [
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JB-DESKTOP_BANNER_1.jpg?v=1793651234&width=1600",
+   "alt": "Jon Bernthal faces the camera in a gray wool overcoat against a textured stone wall while adjusting his collar beneath white Eternal Order text",
+   "w": 1440,
+   "h": 865
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/Desktop_Winter26_Banner.jpg?v=1794860687&width=1600",
+   "alt": "Fear of God stylized pale blue wordmark over a blurred dark background with Winter 26 text centered below as a graphic image",
+   "w": 1440,
+   "h": 900
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/NBA_DESKTOP_BANNER_0cdbc57f-6790-4c37-96f9-89d168483c7a_x1800.jpg?v=1792439800",
+   "alt": "Black and white street portrait of a person wearing a head covering and Knicks Essentials sweatshirt with Fear of God Fall 2026 text overlay Tops",
+   "w": 1440,
+   "h": 900
+  }
+ ],
+ "fog-home-mobile": [
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JB-Mobile_BANNER-v2.jpg?v=1796235174&width=416",
+   "alt": "Jon Bernthal faces the camera in a gray wool overcoat against a textured stone wall while adjusting his collar beneath white Eternal Order text",
+   "w": 390,
+   "h": 799
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/Mobile_Winter_26_Banner.jpg?v=1794860686&width=416",
+   "alt": "Fear of God stylized pale blue wordmark over a blurred dark background with Winter 26 text centered below as a graphic image",
+   "w": 390,
+   "h": 844
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/NBA_MOBILE_BANNERv2_x600@2x.jpg?v=1792445305",
+   "alt": "Black and white street portrait of a person wearing a head covering and Knicks Essentials sweatshirt with Fear of God Fall 2026 text overlay Tops",
+   "w": 390,
+   "h": 844
+  }
+ ],
+ "stussy-home-desktop": [],
+ "stussy-home-mobile": []
+}

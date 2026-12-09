@@ -1,0 +1,442 @@
+{
+ "url": "https://www.glossier.com/",
+ "status": 200,
+ "imgs": [
+  {
+   "src": "https://www.glossier.com/cdn/shop/files/gift-guide-header.png?v=1791292013&width=300",
+   "srcset": "//www.glossier.com/cdn/shop/files/gift-guide-header.png?v=1791292013&width=300 300w",
+   "w": 1185,
+   "h": 220,
+   "alt": ""
+  },
+  {
+   "src": "https://www.glossier.com/cdn/shop/t/1494/assets/search-icon.svg?v=17597307012293460771796136194",
+   "srcset": "",
+   "w": 16,
+   "h": 16,
+   "alt": "Search"
+  },
+  {
+   "src": "https://www.glossier.com/cdn/shop/files/gift-guide-header.png?v=1791292013&width=300",
+   "srcset": "//www.glossier.com/cdn/shop/files/gift-guide-header.png?v=1791292013&width=300 300w",
+   "w": 1185,
+   "h": 220,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-hero-desktop.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 3840,
+   "h": 2134,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-hero-tablet.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 3072,
+   "h": 4398,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-hero-mobile.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 2502,
+   "h": 4536,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/Cropped_logo_white.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 4096,
+   "h": 877,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/gl",
+   "w": 340,
+   "h": 425,
+   "alt": "you 100 ml"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-fragrance-you-xl-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/gl",
+   "w": 340,
+   "h": 425,
+   "alt": "you 100 ml"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-you-edp-100ml-carousel-2.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-you-edp-100ml-carousel-2.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-you-edp-100ml-carousel-2.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-you-edp-100ml-carousel-2.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-you-edp-100ml-carousel-2.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-you-edp-100ml-carousel-2.png?auto=compress,format&cs=srgb&w=900 900w, https://glossie",
+   "w": 340,
+   "h": 425,
+   "alt": "glossier you 100 ml"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carouse",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carousel-01.jpg?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-1008-glossier-you-duo-pdp-carouse",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-you-duo-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-you-duo-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-you-duo-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-you-duo-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-you-duo-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-you-duo-pdp-carousel-2.png?auto=compre",
+   "w": 340,
+   "h": 425,
+   "alt": "Sarah wears The Glossier You Duo."
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-1008-holi",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-1008-holiday-26-wardrobe-kit-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-1008-holi",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1007-glossier-you-duo-pdp-carousel-02.jpg?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-1007-glossier-you-duo-pdp-carousel-02.jpg?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-1007-glossier-you-duo-pdp-carousel-02.jpg?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-1007-glossier-you-duo-pdp-carousel-02.jpg?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-1007-glossier-you-duo-pdp-carousel-02.jpg?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-1007-glossier-you-duo-pdp-carouse",
+   "w": 340,
+   "h": 425,
+   "alt": "Now mini!"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/gl",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/gl",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-carousel-doux-xl-02.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/gl",
+   "w": 340,
+   "h": 425,
+   "alt": "doux collection"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=1080 1080w",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/fragrance-duo-01.png?auto=compress,format&cs=srgb&w=1080 1080w",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/fragrance-duo-02.gif?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/fragrance-duo-02.gif?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/fragrance-duo-02.gif?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/fragrance-duo-02.gif?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/fragrance-duo-02.gif?auto=compress,format&cs=srgb&w=720 720w",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/gl",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/gl",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/gl",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glosser-holidaycollection-homepage-CCmodule_01.png?auto=compress,format&cs=srgb&w=720",
+   "srcset": "https://glossier-prod.imgix.net/files/glosser-holidaycollection-homepage-CCmodule_01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glosser-holidaycollection-homepage-CCmodule_01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glosser-holidaycollection-homepage-CCmodule_01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glosser-holidaycollection-homepage-CCmodule_01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glosser-holidaycollection-homepage-CCmodul",
+   "w": 696,
+   "h": 539,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-dec-evergreen-fixed-category-desktop-04.png?auto=compress,format&cs=srgb&w=720",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-dec-evergreen-fixed-category-desktop-04.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-dec-evergreen-fixed-category-desktop-04.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-dec-evergreen-fixed-category-desktop-04.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-dec-evergreen-fixed-category-desktop-04.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-dec-evergreen-fixed-categ",
+   "w": 696,
+   "h": 539,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-01.png?a",
+   "w": 269,
+   "h": 341,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-2.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-2.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-2.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-2.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-2.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-me",
+   "w": 269,
+   "h": 341,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-03.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-03.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-03.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-03.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-03.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-11-18-bfcm-homepage-vis-category-03.png?a",
+   "w": 269,
+   "h": 341,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-4.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-4.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-4.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-4.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-category-tout-4.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-me",
+   "w": 269,
+   "h": 341,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-vis-category.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-vis-category.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-vis-category.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-vis-category.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-vis-category.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-gift-guide-homepage-vis-category.png?auto=compress,fo",
+   "w": 269,
+   "h": 341,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/visual_banner_d.png?auto=compress,format&cs=srgb&w=1512",
+   "srcset": "https://glossier-prod.imgix.net/files/visual_banner_d.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/visual_banner_d.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/visual_banner_d.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/visual_banner_d.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/visual_banner_d.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/visual_banner_d.png?auto=compress,format&cs=srgb&w=1080 1080w, http",
+   "w": 1408,
+   "h": 160,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/visual_banner_logo.png?auto=compress,format&cs=srgb&w=60",
+   "srcset": "https://glossier-prod.imgix.net/files/visual_banner_logo.png?auto=compress,format&cs=srgb&w=60 60w",
+   "w": 28,
+   "h": 40,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-1.png?auto=compress,format&cs=srgb&w=540",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-laun",
+   "w": 421,
+   "h": 547,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-4.png?auto=compress,format&cs=srgb&w=540",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-4.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-4.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-4.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-4.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-4.png?auto=compress,fo",
+   "w": 421,
+   "h": 547,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-7.png?auto=compress,format&cs=srgb&w=540",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-7.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-7.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-7.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-7.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-7.png?auto=compress,fo",
+   "w": 421,
+   "h": 547,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-3.png?auto=compress,format&cs=srgb&w=540",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-3.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-3.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-3.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-3.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-hp-ugc-3.png?auto=compress,fo",
+   "w": 421,
+   "h": 547,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-2.png?auto=compress,format&cs=srgb&w=540",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-2.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-2.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-2.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-launch-tumbler-hp-ugc-2.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-merch-laun",
+   "w": 421,
+   "h": 547,
+   "alt": ""
+  },
+  {
+   "src": "https://www.glossier.com/cdn/shop/t/1494/assets/privacyoptions.svg?v=171470633322278385451796136194",
+   "srcset": "",
+   "w": 300,
+   "h": 140,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=540",
+   "srcset": "https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&",
+   "w": 454,
+   "h": 242,
+   "alt": ""
+  },
+  {
+   "src": "https://tvspix.com/t.png?&t=1796837697619&l=tvscientific-pix-o-d35d1aa9-c24f-4495-a391-24166740d2a6&u3=https%3A%2F%2Fwww.glossier.com%2F",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": ""
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/501b1e1c-3afa-46a5-9532-37d720241ba6/651014cc-5f74-4b84-85c3-23c8e9a9ccf5/42fac2f7-17bf-4cb9-a209-77a2395067e4/Frame_1-2.png",
+   "srcset": "",
+   "w": 316,
+   "h": 84,
+   "alt": "Glossier"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+   "srcset": "",
+   "w": 568,
+   "h": 53,
+   "alt": "Powered by Onetrust"
+  },
+  {
+   "src": "https://www.ojrq.net/p/?return=&cid=7573&tpsync=no&auth=",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": ""
+  },
+  {
+   "src": "https://bat.bing.com/action/0?ti=5525025&tm=gtm002&Ver=2&mid=6368e276-68bc-4eb9-9fe8-9eb555e61cc4&bo=1&sid=dffa6ed0f3f611f1923b99cb56576418&vid=dffe5ee0f3f611f19b3007f24c74c490&vids=1&msclkid=N&uach=pv%3D10.0&pi=0&lg=en-US&sw=1440&sh=900&sc=24&nwd=1&tl=Glossier&p=https%3A%2F%2Fwww.glossier.com%2F&r=&lt=17503&evt=pageLoad&sv=2&cdb=AQET&rn=450183",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/onetrust-close-icon.svg?v=1679946715",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/onetrust-close-icon.svg?v=1679946715",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  }
+ ],
+ "links": [
+  "https://www.glossier.com/#main",
+  "https://www.glossier.com/pages/holiday-gift-guide",
+  "https://www.glossier.com/pages/international",
+  "https://www.glossier.com/collections/fragrance",
+  "https://www.glossier.com/collections/makeup",
+  "https://www.glossier.com/collections/skincare",
+  "https://www.glossier.com/collections/balms",
+  "https://www.glossier.com/collections/body",
+  "https://www.glossier.com/collections/glossiwear",
+  "https://www.glossier.com/collections/sets",
+  "https://www.glossier.com/collections/all",
+  "https://www.glossier.com/pages/locations",
+  "https://www.glossier.com/account/login",
+  "https://www.glossier.com/collections/best-sellers",
+  "https://www.glossier.com/products/gift-card",
+  "https://www.glossier.com/products/glossier-you",
+  "https://www.glossier.com/products/glossier-you-doux",
+  "https://www.glossier.com/products/glossier-you-soie",
+  "https://www.glossier.com/products/glossier-you-reve",
+  "https://www.glossier.com/products/glossier-you-fleur",
+  "https://www.glossier.com/collections/fragrance-sets",
+  "https://www.glossier.com/collections/face",
+  "https://www.glossier.com/collections/lip",
+  "https://www.glossier.com/collections/brow",
+  "https://www.glossier.com/collections/eye",
+  "https://www.glossier.com/collections/cheek",
+  "https://www.glossier.com/collections/makeup-sets",
+  "https://www.glossier.com/collections/moisturizers",
+  "https://www.glossier.com/collections/cleansers",
+  "https://www.glossier.com/collections/treatments",
+  "https://www.glossier.com/products/invisible-shield-spf50",
+  "https://www.glossier.com/collections/skincare-sets",
+  "https://www.glossier.com/products/glossier-you?parent_collection=fragrance",
+  "https://www.glossier.com/products/glossier-you-doux?parent_collection=fragrance",
+  "https://www.glossier.com/products/glossier-you-soie?parent_collection=fragrance",
+  "https://www.glossier.com/products/glossier-you-reve?parent_collection=fragrance",
+  "https://www.glossier.com/products/glossier-you-fleur?parent_collection=fragrance",
+  "https://www.glossier.com/collections/fragrance-sets?parent_collection=fragrance",
+  "https://www.glossier.com/collections/fragrance?parent_collection=fragrance",
+  "https://www.glossier.com/collections/face?parent_collection=makeup",
+  "https://www.glossier.com/collections/lip?parent_collection=makeup",
+  "https://www.glossier.com/collections/brow?parent_collection=makeup",
+  "https://www.glossier.com/collections/eye?parent_collection=makeup",
+  "https://www.glossier.com/collections/cheek?parent_collection=makeup",
+  "https://www.glossier.com/collections/makeup-sets?parent_collection=makeup",
+  "https://www.glossier.com/collections/makeup?parent_collection=makeup",
+  "https://www.glossier.com/collections/moisturizers?parent_collection=skincare",
+  "https://www.glossier.com/collections/cleansers?parent_collection=skincare",
+  "https://www.glossier.com/collections/treatments?parent_collection=skincare",
+  "https://www.glossier.com/products/invisible-shield-spf50?parent_collection=skincare",
+  "https://www.glossier.com/collections/skincare-sets?parent_collection=skincare",
+  "https://www.glossier.com/collections/skincare?parent_collection=skincare",
+  "https://www.glossier.com/a/pages/custom-skincare-set",
+  "https://www.glossier.com/products/boy-brow",
+  "https://www.glossier.com/products/creme-de-you",
+  "https://www.glossier.com/products/cloud-paint-plush-blush",
+  "https://www.glossier.com/products/glossier-you?variant=44056890573045",
+  "https://www.glossier.com/products/glossier-holiday-you-duo?variant=48774147571957",
+  "https://www.glossier.com/products/mini-you-wardrobe-set?variant=48774149112053",
+  "https://www.glossier.com/products/glossier-you-doux?variant=46964207026421",
+  "https://www.glossier.com/products/fragrance-duo?variant=48145894605045",
+  "https://www.glossier.com/products/fragrance-duo",
+  "https://www.glossier.com/products/balm-dotcom-trio?variant=48333216153845",
+  "https://www.glossier.com/products/boy-brow?variant=43886803190005",
+  "https://www.glossier.com/products/lash-slick?variant=43781982519541",
+  "https://www.glossier.com/products/hot-take-tumbler",
+  "https://www.glossier.com/products/balm-dotcom",
+  "https://www.glossier.com/products/mini-you-wardrobe-set",
+  "https://www.glossier.com/products/deal-with-it-playing-cards",
+  "https://www.glossier.com/products/black-cherry-lip-line-balm-duo",
+  "https://www.glossier.com/policies/privacy-policy",
+  "https://www.glossier.com/pages/contact-us",
+  "https://www.glossier.com/pages/tracking",
+  "https://help.glossier.com/en-US#category-135527",
+  "https://help.glossier.com/",
+  "https://www.glossier.com/pages/student-discount",
+  "https://help.glossier.com/en-US#category-135529",
+  "https://www.glossier.com/pages/responsible-disclosure",
+  "https://www.glossier.com/pages/authorized-retailers",
+  "https://www.glossier.com/pages/about",
+  "https://life.glossier.com/",
+  "https://intothegloss.com/",
+  "https://www.glossier.com/pages/glossier-events",
+  "https://www.glossier.com/pages/glossier-for-good",
+  "https://www.glossier.com/pages/membership",
+  "https://www.instagram.com/glossier/",
+  "https://www.pinterest.com/glossiernyc/",
+  "https://www.facebook.com/glossier",
+  "https://www.youtube.com/glossierTV",
+  "https://www.tiktok.com/@glossier",
+  "https://www.glossier.com/pages/glossier-us-state-privacy-notice",
+  "https://www.glossier.com/policies/terms-of-service",
+  "https://www.glossier.com/pages/accessibility",
+  "https://www.glossier.com/pages/supply-chain-transparency",
+  "https://glossier.com/",
+  "https://www.glossier.com/checkout?locale=en-US",
+  "https://privacyportal.onetrust.com/webform/501b1e1c-3afa-46a5-9532-37d720241ba6/0e365884-8958-44a2-b7b7-68fb6fa78e7e",
+  "https://intothegloss.com/pages/ccpa",
+  "https://www.glossier.com/privacy-policy",
+  "https://www.onetrust.com/products/cookie-consent/"
+ ]
+}

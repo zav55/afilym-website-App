@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EFILYM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE everyday brand store, calm and light, a website not an app
+   IDEA EFILYM's own shop: soft warm white rooms, a single orange brand mark, lots of air
+   PICTURE a slow 3D EFILYM tile on the home page; product photos on sand cards in the shop
+   COLOUR warm white #fbfaf8, sand #f5efe8, peach #fbece1, ink #27231f, muted orange #d9783f for the mark only
+   TYPE Archivo 600 headings + Inter text
+   LAYOUT classic header with text menu and mega menu, wide sections with big gaps, full footer; phone stacks */
+:root{color-scheme:light;--bg:#fbfaf8;--paper:#ffffff;--ink:#27231f;--mut:#6c665f;--line:#e9e3dc;--sand:#f5efe8;--peach:#fbece1;--or:#d9783f;--ord:#a9521f;--sale:#b4553d;--ok:#3f7a52}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;font-weight:600;letter-spacing:-.015em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.4vw,66px)}
+h2{font-size:clamp(30px,3.4vw,44px)}
+h3{font-size:20px;line-height:1.25}
+p{margin:0 0 14px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mut);max-width:58ch}
+.eyebrow{color:var(--ord);font-weight:600;font-size:15px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 30px;border-radius:3px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:#45403a}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.full{width:100%}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.note{font-size:14px;color:var(--mut)}
+.tlink{background:none;border:0;padding:0;font:inherit;color:var(--ink);text-decoration:underline;cursor:pointer}
+
+/* announcement + header */
+.ann{background:var(--peach);color:#5b4636;font-size:14px;text-align:center;padding:9px 16px}
+header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.hbar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:32px;height:78px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 21px Archivo,sans-serif;letter-spacing:.06em}
+.mark{width:34px;height:34px;border-radius:8px;background:linear-gradient(140deg,#eba57a,var(--or));display:grid;place-items:center;color:#fff;font-size:18px;letter-spacing:0}
+nav.main{display:flex;justify-content:center;gap:34px}
+nav.main>a,nav.main>div>button{font:500 15px Inter,sans-serif;text-decoration:none;background:none;border:0;color:var(--ink);cursor:pointer;padding:28px 0;border-bottom:2px solid transparent}
+nav.main>a:hover,nav.main>div>button:hover,nav.main a.on{border-bottom-color:var(--or)}
+.tools{display:flex;gap:22px;align-items:center;font-size:15px}
+.tools a,.tools button{background:none;border:0;font:500 15px Inter,sans-serif;color:var(--ink);cursor:pointer;text-decoration:none;padding:6px 0;display:inline-flex;align-items:center;gap:6px}
+.tools svg{width:22px;height:22px;flex:none}
+.tools a,.tools button{min-height:44px}
+.count{font-size:12px;background:var(--peach);border-radius:9px;padding:0 7px;line-height:18px}
+.mega{position:absolute;left:0;right:0;top:78px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px -24px rgba(40,30,20,.25);display:none}
+.shopnav:hover .mega,.shopnav:focus-within .mega,.mega.open{display:block}
+.mega .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.1fr);gap:40px;padding-top:40px;padding-bottom:48px}
+.mega h4{font-size:14px;color:var(--mut);font-family:Inter,sans-serif;font-weight:500;margin-bottom:14px}
+.mega a{display:block;text-decoration:none;padding:6px 0}
+.mega a:hover{color:var(--ord)}
+.mega .feat{background:var(--sand);border-radius:4px;padding:28px}
+.tools .menu-btn{display:none}
+.searchbar{border-top:1px solid var(--line);background:#fff;display:none}
+.searchbar.open{display:block}
+.searchbar form{display:flex;gap:12px;padding:18px 0}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#fff;border:1px solid #d9d2ca;border-radius:3px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+label{display:block;font-size:14px;font-weight:500;margin:0 0 6px}
+.field{margin-bottom:18px}
+.mob{display:none}
+
+/* home */
+.hero{background:linear-gradient(180deg,#fdf3ec 0%,#fbfaf8 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;min-height:min(84vh,760px);padding-top:40px;padding-bottom:40px}
+.hero p.lead{margin:22px 0 34px}
+.stage{position:relative;aspect-ratio:1/1;max-height:620px;width:100%}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.stage .fallback{position:absolute;inset:18%;border-radius:22%;background:linear-gradient(140deg,#f2b48d,var(--or));display:grid;place-items:center;color:#fff;font:600 clamp(80px,14vw,180px) Archivo,sans-serif;box-shadow:0 40px 60px -30px rgba(169,82,31,.45)}
+.promise{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.promise .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;padding-top:34px;padding-bottom:34px}
+.pi{display:flex;gap:14px;align-items:flex-start}
+.pi svg{width:28px;height:28px;flex:none;color:var(--or)}
+.pi b{display:block;font-weight:600}
+.pi span{font-size:14px;color:var(--mut)}
+.story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.word{font:600 clamp(56px,9vw,130px)/1 Archivo,sans-serif;letter-spacing:.04em;color:#e9c2a6}
+.word b{color:var(--ink);font-weight:600}
+.camp{background:var(--sand)}
+.camp .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,100px);align-items:center}
+.art{aspect-ratio:5/4;border-radius:4px;background:#f0e4d8;position:relative;overflow:hidden}
+.art i{position:absolute;border-radius:50%}
+.art i:nth-child(1){width:62%;aspect-ratio:1;left:-8%;bottom:-22%;background:#f4c9a9}
+.art i:nth-child(2){width:38%;aspect-ratio:1;right:10%;top:12%;background:#fbe6d6}
+.art i:nth-child(3){width:20%;aspect-ratio:1;right:34%;bottom:16%;background:var(--or);opacity:.75}
+.art em{position:absolute;left:8%;top:10%;font:600 clamp(28px,4vw,52px) Archivo,sans-serif;font-style:normal;color:#8a4a24;opacity:.85}
+.talk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:48px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:4px;padding:34px}
+.tcard h3{margin-bottom:10px}
+.tcard .big{font:600 22px Archivo,sans-serif;margin:6px 0 16px;white-space:nowrap}
+.jgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px}
+.jcard{text-decoration:none;display:block}
+.jcard .jimg{aspect-ratio:4/3;border-radius:4px;margin-bottom:20px;display:grid;place-items:center;font:600 64px Archivo,sans-serif;color:rgba(255,255,255,.9)}
+.jcard h3{margin-bottom:8px}
+.jcard:hover h3{text-decoration:underline}
+.news{background:var(--peach)}
+.news .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.news form{display:flex;gap:12px}
+
+/* shop */
+.pagehead{padding:clamp(48px,7vw,88px) 0 clamp(32px,4vw,48px)}
+.crumbs{font-size:14px;color:var(--mut);margin-bottom:18px}
+.crumbs a{color:var(--mut)}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px}
+.ctile{text-decoration:none;display:block}
+.ctile .ci{aspect-ratio:1;background:var(--sand);border-radius:4px;padding:16%;margin-bottom:14px;transition:background .25s}
+.ctile .ci img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.ctile:hover .ci{background:#efe5da}
+.ctile b{font-weight:500}
+.toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:40px}
+.toolbar select{width:auto;min-width:0;max-width:100%}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 32px}
+.card{position:relative}
+.card a.pi-link{text-decoration:none;display:block}
+.card .im{aspect-ratio:4/5;background:var(--sand);border-radius:4px;padding:14%;margin-bottom:16px;transition:background .25s}
+.card .im img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .4s}
+.card:hover .im{background:#efe5da}
+.card:hover .im img{transform:scale(1.04)}
+.card .nm{font-weight:500;margin-bottom:2px}
+.card .br{font-size:14px;color:var(--mut)}
+.price{font-weight:600;margin-top:6px;white-space:nowrap}
+.price s{color:var(--mut);font-weight:400;margin-left:8px;display:inline-block}
+.card .price{white-space:normal}
+.card .price s{margin-left:0;margin-right:8px;display:block;font-size:14px}
+.off{color:var(--sale);font-size:14px;font-weight:600;margin-left:8px}
+.heart{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.85);cursor:pointer;display:grid;place-items:center}
+.heart svg{width:18px;height:18px}
+.heart.on svg{fill:var(--or);stroke:var(--or)}
+.sample{background:var(--peach);border-radius:3px;padding:12px 16px;font-size:14px;color:#5b4636;margin-bottom:32px}
+
+/* product */
+.pdp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:start}
+.pimg{background:var(--sand);border-radius:4px;aspect-ratio:1;padding:12%;position:sticky;top:120px}
+.pimg img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.pdp h1{font-size:clamp(30px,3.4vw,42px);margin:6px 0 14px}
+.pdp .price{font-size:22px;margin-bottom:24px}
+.sizes{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.sizes button{min-width:56px;min-height:46px;border:1px solid #d9d2ca;background:#fff;border-radius:3px;font:500 15px Inter,sans-serif;cursor:pointer}
+.sizes button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.qty{display:inline-flex;border:1px solid #d9d2ca;border-radius:3px;align-items:center}
+.qty button{width:46px;height:48px;border:0;background:none;font-size:20px;cursor:pointer}
+.qty span{min-width:36px;text-align:center}
+.buy{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;margin:8px 0 18px}
+.facts{border-top:1px solid var(--line);margin-top:30px}
+details.acc{border-bottom:1px solid var(--line)}
+details.acc summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:500;display:flex;justify-content:space-between}
+details.acc summary::after{content:"+";font-size:20px;color:var(--mut)}
+details.acc[open] summary::after{content:"–"}
+details.acc>div{padding:0 0 22px;color:var(--mut)}
+.deliv{background:var(--sand);border-radius:3px;padding:16px 18px;font-size:15px}
+
+/* bag drawer */
+.scrim{position:fixed;inset:0;background:rgba(39,35,31,.32);opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:#fff;z-index:41;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:24px 28px;border-bottom:1px solid var(--line)}
+.db{flex:1;overflow:auto;padding:8px 28px}
+.df{border-top:1px solid var(--line);padding:22px 28px}
+.line{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.line .li{background:var(--sand);border-radius:3px;aspect-ratio:1;padding:10px}
+.line .li img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.line .qty button{width:36px;height:36px}
+.bar{height:6px;background:var(--sand);border-radius:3px;overflow:hidden;margin:8px 0 18px}
+.bar i{display:block;height:100%;background:var(--or)}
+.sum{display:flex;justify-content:space-between;margin:6px 0}
+.sum.t{font-weight:600;font-size:18px;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+
+/* forms + content pages */
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:start}
+.box{background:#fff;border:1px solid var(--line);border-radius:4px;padding:clamp(24px,3vw,36px)}
+.radio{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:3px;padding:16px;margin-bottom:10px;cursor:pointer;font-weight:400}
+.radio input{width:20px;min-height:20px;margin-top:3px;accent-color:var(--ink)}
+.msg{background:#eef5ef;border:1px solid #cfe2d3;border-radius:3px;padding:18px;margin-top:18px}
+.msg.hide{display:none}
+.prose{max-width:720px}
+.prose h2{font-size:clamp(24px,2.4vw,30px);margin:48px 0 14px}
+.prose ul,.prose ol{padding-left:22px;margin:0 0 16px}
+.prose li{margin:6px 0}
+.draft{border-left:3px solid var(--or);background:var(--peach);padding:12px 16px;font-size:14px;margin:0 0 32px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--sand)}
+.tbl{overflow-x:auto;margin:12px 0 24px}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:28px}
+.team .box b{display:block;font:600 20px Archivo,sans-serif}
+.smap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px}
+.smap a{display:block;padding:5px 0}
+
+/* footer */
+footer.site{background:#2b2724;color:#ddd5cd;margin-top:0}
+footer .top{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr));gap:48px;padding:80px 0 56px}
+footer h4{color:#fff;font:600 15px Inter,sans-serif;margin-bottom:18px}
+footer a{color:#ddd5cd;text-decoration:none;display:block;padding:4px 0}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .logo{color:#fff;margin-bottom:18px}
+footer form{display:flex;gap:10px;margin:16px 0 8px}
+footer input{background:#36312d;border-color:#4a443f;color:#fff}
+footer .btn{background:#fff;color:var(--ink);border-color:#fff}
+footer .btn:hover{background:var(--peach)}
+footer .base{border-top:1px solid #45403b;padding:24px 0 34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:#b5aca3}
+footer .base a{display:inline;padding:0}
+.foot-note{color:#b5aca3;font-size:14px}
+
+main{min-height:60vh}
+.view{animation:fade .35s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+
+@media(max-width:1020px){
+  nav.main{display:none}.tools .menu-btn{display:inline-flex}
+  .hbar{grid-template-columns:auto 1fr auto}
+  .mob.open{display:block;border-top:1px solid var(--line);background:#fff}
+  .mob a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+  .mob .sub{padding-left:16px;font-size:15px;color:var(--mut)}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+  footer .top{grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer .top>div:first-child{grid-column:1/-1}
+  .promise .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .smap{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .hero .wrap,.story,.camp .wrap,.news .wrap,.pdp,.two{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap{min-height:0;gap:8px;padding-top:28px}
+  .stage{max-width:420px;margin:0 auto}
+  .talk,.jgrid,.team{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 18px}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .pimg{position:static}
+  .tools .lbl{display:none}
+  .hbar{gap:14px}
+  .news form,footer form{flex-direction:column}
+}
+@media(max-width:480px){.promise .wrap{grid-template-columns:minmax(0,1fr)}.smap{grid-template-columns:minmax(0,1fr)}footer .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="ann">Cash on delivery across Pakistan · 7-day easy returns · Help on WhatsApp</div>
+<header class="site">
+  <div class="wrap hbar">
+    <a class="logo" href="#home" aria-label="EFILYM home"><span class="mark">E</span>EFILYM</a>
+    <nav class="main" aria-label="Main">
+      <div class="shopnav"><button type="button" id="shopBtn" aria-haspopup="true">Shop</button>
+        <div class="mega" id="mega"><div class="wrap" id="megaIn"></div></div></div>
+      <a href="#new-in" data-nav="new-in">New in</a>
+      <a href="#sale" data-nav="sale">Sale</a>
+      <a href="#story" data-nav="story">Our story</a>
+      <a href="#journal" data-nav="journal">Journal</a>
+      <a href="#help" data-nav="help">Help</a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="lbl">Search</span></button>
+      <a href="#account" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="lbl">Account</span></a>
+      <a href="#wishlist" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="count" id="wc">0</span></a>
+      <button type="button" id="bagBtn" aria-label="Bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="lbl">Bag</span><span class="count" id="bc">0</span></button>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+    </div>
+  </div>
+  <div class="mob" id="mob"><div class="wrap" id="mobIn"></div></div>
+  <div class="searchbar" id="searchbar"><div class="wrap"><form id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Search products</label><input id="q" type="search" placeholder="Search for products, brands or collections"><button class="btn" type="submit">Search</button></form></div></div>
+</header>
+
+<main id="app"><div class="wrap sec"><p>Loading EFILYM…</p></div></main>
+
+<footer class="site">
+  <div class="wrap top">
+    <div>
+      <a class="logo" href="#home"><span class="mark">E</span>EFILYM</a>
+      <p>Get new drops and offers first.</p>
+      <form id="ff"><label for="fe" style="position:absolute;left:-9999px">Email</label><input id="fe" type="email" placeholder="Email address" autocomplete="email" required><button class="btn" type="submit">Join</button></form>
+      <p class="foot-note" id="ffm" aria-live="polite">No spam. Unsubscribe any time.</p>
+    </div>
+    <div><h4>Shop</h4><a href="#new-in">New in</a><a href="#shop">All collections</a><a href="#sale">Sale</a><a href="#gift-cards">Gift cards</a><a href="#wishlist">Wishlist</a></div>
+    <div><h4>Help</h4><a href="#track">Track my order</a><a href="#shipping">Shipping &amp; delivery</a><a href="#returns">Returns &amp; exchanges</a><a href="#payments">Payment methods</a><a href="#size-guide">Size guide</a><a href="#help">FAQ</a></div>
+    <div><h4>EFILYM</h4><a href="#story">Our story</a><a href="#promise">Authenticity promise</a><a href="#journal">Journal</a><a href="#corporate">Corporate &amp; bulk orders</a><a href="#careers">Careers</a></div>
+    <div><h4>Contact</h4><a href="#meeting">Book a meeting</a><a href="https://wa.me/923268639654" target="_blank" rel="noopener">WhatsApp 0326 8639654</a><a href="tel:+923226388281">Call 0322 6388281</a><a href="mailto:khanefilym@gmail.com">khanefilym@gmail.com</a><span style="display:block;padding:4px 0">Shahpur Sadar, District Sargodha, Punjab</span></div>
+  </div>
+  <div class="wrap base">
+    <span>© 2026 EFILYM · CEO Ali Raza Jon · Website by Zaviyar Asghar</span>
+    <span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#accessibility">Accessibility</a> · <a href="#sitemap">Sitemap</a> · We accept cash on delivery, JazzCash, Easypaisa and bank transfer</span>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag" aria-hidden="true">
+  <div class="dh"><h3>Your bag</h3><button type="button" class="tlink" id="closeBag">Close</button></div>
+  <div class="db" id="bagBody"></div>
+  <div class="df" id="bagFoot"></div>
+</aside>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const WA = '923268639654';
+const FREE = 5000, FEE = 250;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rs = n => 'Rs ' + Math.round(n).toLocaleString('en-PK');
+const $ = id => document.getElementById(id);
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+let groups = [], all = [], byId = {};
+let bag = store.get('efilym-bag', []);
+let wish = store.get('efilym-wish', []);
+const SIZED = ['women', 'men'];
+const ICON = {
+ cod:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>',
+ van:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>',
+ ret:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/></svg>',
+ ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>',
+ heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>'
+};
+const wa = text => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+const DRAFT = '<p class="draft">Draft rules for the preview. EFILYM will confirm the final terms before launch.</p>';
+
+/* ---------- static pages ---------- */
+const JOURNAL = [
+ { id: 'j-name', t: 'Why we called it EFILYM', c: '#e7b493', d: 'Read it backwards and it says MYLIFE.', body: '<p>Read EFILYM backwards and you get MYLIFE. That is the idea behind everything we make: things that fit into your everyday life and make it a little easier.</p><p>We started in Shahpur Sadar, District Sargodha, with a simple promise. Show real prices, deliver what we show, and make it easy to talk to a person when something goes wrong.</p><h2>What that means in practice</h2><ul><li>Cash on delivery, so you only pay when the parcel is in your hands.</li><li>A real person on WhatsApp and phone.</li><li>Easy returns within 7 days.</li></ul>' },
+ { id: 'j-cod', t: 'How cash on delivery works with us', c: '#cfc1ad', d: 'Order, confirm on WhatsApp, pay at the door.', body: '<p>Most of our customers pay in cash when the parcel arrives. Here is exactly what happens.</p><ol><li><b>Place your order</b> on the website or on WhatsApp.</li><li><b>We confirm it</b> with a quick WhatsApp message or call, so no one orders in your name.</li><li><b>We pack and send it</b> with a trusted courier. You get the tracking number.</li><li><b>You pay the rider</b> in cash when it arrives. Check the parcel before you pay.</li></ol><p>Prefer not to handle cash? Pay with JazzCash, Easypaisa or bank transfer instead.</p>' },
+ { id: 'j-size', t: 'Buying the right size online', c: '#e9cdb8', d: 'Three measurements that save a return.', body: '<p>Most returns happen because of size. Take these three measurements with a soft tape and compare them with our size guide.</p><ul><li><b>Chest:</b> around the fullest part, tape level.</li><li><b>Waist:</b> around your natural waistline.</li><li><b>Length:</b> from the top of the shoulder down to where you want the hem.</li></ul><p>Between two sizes? Choose the larger one for a relaxed fit. Still unsure? Send us a WhatsApp message and we will help.</p>' },
+];
+const FAQ = [
+ ['How do I place an order?', 'Add items to your bag and go to checkout, or send us the product names on WhatsApp. We confirm every order before it ships.'],
+ ['Can I pay cash on delivery?', 'Yes. Cash on delivery is available across Pakistan. You can also pay with JazzCash, Easypaisa or bank transfer.'],
+ ['How long does delivery take?', 'Usually 2–5 working days in big cities and 4–7 working days elsewhere.'],
+ ['How much is delivery?', rs(FEE) + ' per order, and free on orders over ' + rs(FREE) + '.'],
+ ['Can I return an item?', 'Yes, within 7 days of delivery if it is unused and in its original packing. See Returns & exchanges.'],
+ ['When do I get my refund?', 'Within 3 working days after we receive the return, to the way you paid (cash refunds go to your JazzCash, Easypaisa or bank account).'],
+ ['Are your products original?', 'Yes. Every product is covered by our Authenticity promise. If anything is not genuine, we refund you in full.'],
+ ['How do I track my order?', 'Use Track my order with your order number and phone number, or ask us on WhatsApp.'],
+ ['Can I order in bulk for my company or event?', 'Yes. Visit Corporate & bulk orders or book a meeting with us.'],
+];
+const PAGES = {
+ shipping: { t: 'Shipping & delivery', lead: 'Where we deliver, how long it takes and what it costs.', body: DRAFT + '<h2>Delivery times</h2><ul><li>Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, Sargodha and other big cities: 2–5 working days.</li><li>Other cities and towns: 4–7 working days.</li></ul><h2>Delivery charges</h2><ul><li>' + rs(FEE) + ' per order.</li><li>Free delivery on orders over ' + rs(FREE) + '.</li></ul><h2>Before we ship</h2><p>We confirm every order on WhatsApp or by phone. Once it ships, you receive the courier name and tracking number.</p>' },
+ returns: { t: 'Returns & exchanges', lead: 'Changed your mind or the size is wrong? Send it back within 7 days.', body: DRAFT + '<h2>What you can return</h2><ul><li>Items returned within 7 days of delivery.</li><li>Unused, with tags and original packing.</li><li>Not returnable for hygiene reasons: opened beauty products and food.</li></ul><h2>How to return</h2><ol><li>Message us on WhatsApp with your order number and photos if the item is faulty.</li><li>We arrange a pickup or tell you where to send it.</li><li>Your refund or exchange is processed within 3 working days after we receive it.</li></ol><h2>Faulty or wrong item</h2><p>If we sent the wrong item or it arrived damaged, the return is free and we cover delivery both ways.</p>' },
+ payments: { t: 'Payment methods', lead: 'Pay the way that suits you.', body: DRAFT + '<h2>Cash on delivery</h2><p>Pay the rider in cash when your parcel arrives.</p><h2>JazzCash and Easypaisa</h2><p>Send the amount to our wallet after we confirm your order. We share the account details on WhatsApp.</p><h2>Bank transfer</h2><p>Transfer to our bank account and share the receipt on WhatsApp.</p><h2>Cards</h2><p>Online card payments are coming soon.</p>' },
+ 'how-to-buy': { t: 'How to buy', lead: 'New to shopping online? It takes four steps.', body: '<ol><li><b>Find a product</b> in the Shop or with Search.</li><li><b>Add it to your bag</b>, choosing a size where needed.</li><li><b>Check out</b> with your name, phone and address, and choose cash on delivery or another payment method.</li><li><b>We confirm on WhatsApp</b>, ship your order and send you the tracking number.</li></ol><p>Prefer to talk? Send us a message on WhatsApp at 0326 8639654 and we will place the order for you.</p>' },
+ 'size-guide': { t: 'Size guide', lead: 'Measurements in inches. Measure yourself and compare.', body: '<p class="draft">Sample measurements for the preview. Each EFILYM product page will show its own size chart.</p><h2>Women</h2><div class="tbl"><table><thead><tr><th>Size</th><th>Chest</th><th>Waist</th><th>Shirt length</th></tr></thead><tbody><tr><td>S</td><td>38</td><td>32</td><td>40</td></tr><tr><td>M</td><td>40</td><td>34</td><td>41</td></tr><tr><td>L</td><td>43</td><td>37</td><td>42</td></tr><tr><td>XL</td><td>46</td><td>40</td><td>43</td></tr></tbody></table></div><h2>Men</h2><div class="tbl"><table><thead><tr><th>Size</th><th>Chest</th><th>Waist</th><th>Shirt length</th></tr></thead><tbody><tr><td>S</td><td>40</td><td>34</td><td>28</td></tr><tr><td>M</td><td>42</td><td>36</td><td>29</td></tr><tr><td>L</td><td>44</td><td>38</td><td>30</td></tr><tr><td>XL</td><td>47</td><td>41</td><td>31</td></tr></tbody></table></div><p>Between sizes? Choose the larger one, or <a href="#j-size">read our sizing tips</a>.</p>' },
+ care: { t: 'Care guide', lead: 'Help your things last longer.', body: '<h2>Clothes</h2><ul><li>Wash dark colours separately in cold water for the first few washes.</li><li>Dry in the shade to keep colours bright.</li><li>Iron embroidery from the back.</li></ul><h2>Watches and accessories</h2><ul><li>Keep away from water unless marked water resistant.</li><li>Wipe with a soft dry cloth.</li></ul><h2>Beauty</h2><ul><li>Close lids tightly and store away from sunlight.</li><li>Check the expiry date on the pack.</li></ul>' },
+ 'gift-cards': { t: 'Gift cards', lead: 'Let them choose.', body: '<p>EFILYM gift cards are coming soon, in values from Rs 1,000 to Rs 20,000. Join the list in the footer and we will tell you when they launch.</p><p>Need a gift now? Message us on WhatsApp and we will help you choose and gift-wrap it.</p>' },
+ careers: { t: 'Careers', lead: 'Help us build EFILYM.', body: '<p>We have no open roles right now, but we are always happy to hear from people who care about good service, design, delivery and technology.</p><p>Send your CV to <a href="mailto:khanefilym@gmail.com">khanefilym@gmail.com</a> (khanefilym@gmail.com) with the role you are interested in.</p>' },
+ privacy: { t: 'Privacy policy', lead: 'What we collect and why.', body: DRAFT + '<h2>What we collect</h2><ul><li>Your name, phone number and address to deliver your order.</li><li>Your email, only if you join our list.</li><li>Basic site usage to improve the website.</li></ul><h2>What we never do</h2><ul><li>Sell your details.</li><li>Store card numbers on this website.</li></ul><h2>Your choices</h2><p>Ask us at any time to see, correct or delete your details: <a href="mailto:khanefilym@gmail.com">khanefilym@gmail.com</a> (khanefilym@gmail.com).</p>' },
+ terms: { t: 'Terms & conditions', lead: 'The rules of buying from EFILYM.', body: DRAFT + '<ul><li>Prices are in Pakistani rupees and include taxes unless stated.</li><li>An order is accepted once we confirm it on WhatsApp or by phone.</li><li>We may cancel an order if a product is out of stock, and refund any payment in full.</li><li>Returns follow our Returns & exchanges policy.</li><li>Product photos are as accurate as possible; small colour differences can happen between screens.</li></ul>' },
+ accessibility: { t: 'Accessibility', lead: 'EFILYM should work for everyone.', body: '<p>We aim to meet WCAG 2.1 AA: readable text, keyboard access, clear focus and descriptions for images.</p><p>If anything on this website is hard to use, tell us on WhatsApp at 0326 8639654 or by email at khanefilym@gmail.com and we will fix it and help you place your order.</p>' },
+};
+
+/* ---------- 3D hero ---------- */
+let three = null;
+function startHero() {
+  const stage = $('stage'); if (!stage) return;
+  if (three) { three.stop(); three = null; }
+  if (!window.THREE) { stage.innerHTML = '<div class="fallback">E</div>'; return; }
+  try {
+    const T = window.THREE, W = () => stage.clientWidth, H = () => stage.clientHeight;
+    const r = new T.WebGLRenderer({ antialias: true, alpha: true });
+    r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1)); r.setSize(W(), H());
+    stage.appendChild(r.domElement);
+    const scene = new T.Scene(), cam = new T.PerspectiveCamera(32, W() / H(), .1, 100); cam.position.set(0, 0, 22);
+    scene.add(new T.HemisphereLight(0xfff7f0, 0xe9d6c6, .5));
+    const key = new T.DirectionalLight(0xffffff, .45); key.position.set(6, 9, 10); scene.add(key);
+    const rim = new T.DirectionalLight(0xffd7bd, .2); rim.position.set(-8, -4, 6); scene.add(rim);
+    const rr = (s, w, h, rad) => { s.moveTo(-w/2 + rad, -h/2); s.lineTo(w/2 - rad, -h/2); s.quadraticCurveTo(w/2, -h/2, w/2, -h/2 + rad); s.lineTo(w/2, h/2 - rad); s.quadraticCurveTo(w/2, h/2, w/2 - rad, h/2); s.lineTo(-w/2 + rad, h/2); s.quadraticCurveTo(-w/2, h/2, -w/2, h/2 - rad); s.lineTo(-w/2, -h/2 + rad); s.quadraticCurveTo(-w/2, -h/2, -w/2 + rad, -h/2); };
+    const tileS = new T.Shape(); rr(tileS, 7, 7, 1.6);
+    const tile = new T.Mesh(new T.ExtrudeGeometry(tileS, { depth: .9, bevelEnabled: true, bevelThickness: .3, bevelSize: .3, bevelSegments: 6, curveSegments: 18 }), new T.MeshStandardMaterial({ color: 0xe3925f, roughness: .5, metalness: .05 }));
+    tile.geometry.center();
+    const e = new T.Shape(); [[0,0],[3.2,0],[3.2,.85],[1,.85],[1,1.9],[2.8,1.9],[2.8,2.75],[1,2.75],[1,3.8],[3.2,3.8],[3.2,4.65],[0,4.65]].forEach((p, i) => i ? e.lineTo(p[0], p[1]) : e.moveTo(p[0], p[1]));
+    const eg = new T.ExtrudeGeometry(e, { depth: .7, bevelEnabled: true, bevelThickness: .12, bevelSize: .1, bevelSegments: 3 }); eg.center();
+    const em = new T.Mesh(eg, new T.MeshStandardMaterial({ color: 0xfffaf6, roughness: .35 })); em.position.z = .75;
+    const g = new T.Group(); g.add(tile); g.add(em); scene.add(g);
+    const dots = [[-5.4, 3.6, -2, .55, 0xf6d3bb], [5.2, -3.2, -1, .8, 0xf1bf9c], [4.6, 4.4, -4, .4, 0xe8a77e]].map(([x, y, z, s, c]) => { const m = new T.Mesh(new T.SphereGeometry(s, 32, 32), new T.MeshStandardMaterial({ color: c, roughness: .6 })); m.position.set(x, y, z); scene.add(m); return m; });
+    const shadow = new T.Mesh(new T.CircleGeometry(4.2, 48), new T.MeshBasicMaterial({ color: 0xd9b49a, transparent: true, opacity: .22 }));
+    shadow.rotation.x = -Math.PI / 2.2; shadow.position.set(0, -5.4, -2); scene.add(shadow);
+    let mx = 0, my = 0, raf = 0, t0 = performance.now();
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const onMove = ev => { const b = stage.getBoundingClientRect(); mx = ((ev.clientX - b.left) / b.width - .5); my = ((ev.clientY - b.top) / b.height - .5); };
+    window.addEventListener('pointermove', onMove);
+    const ro = new ResizeObserver(() => { r.setSize(W(), H()); cam.aspect = W() / H(); cam.updateProjectionMatrix(); if (still) r.render(scene, cam); });
+    ro.observe(stage);
+    const frame = now => {
+      const t = (now - t0) / 1000;
+      g.rotation.y += ((Math.sin(t * .45) * .45 + mx * .6) - g.rotation.y) * .05;
+      g.rotation.x += ((Math.sin(t * .3) * .12 + my * .4 - .08) - g.rotation.x) * .05;
+      g.position.y = Math.sin(t * .9) * .25;
+      dots.forEach((d, i) => { d.position.y += Math.sin(t * (.6 + i * .2) + i) * .004; });
+      r.render(scene, cam); raf = requestAnimationFrame(frame);
+    };
+    if (still) { g.rotation.set(-.08, -.35, 0); r.render(scene, cam); } else raf = requestAnimationFrame(frame);
+    three = { stop() { cancelAnimationFrame(raf); ro.disconnect(); window.removeEventListener('pointermove', onMove); r.dispose(); } };
+  } catch (err) { stage.innerHTML = '<div class="fallback">E</div>'; }
+}
+
+/* ---------- views ---------- */
+const head = (title, lead, crumbs) => `<section class="pagehead"><div class="wrap">${crumbs ? `<div class="crumbs">${crumbs}</div>` : ''}<h1>${title}</h1>${lead ? `<p class="lead" style="margin-top:16px">${lead}</p>` : ''}</div></section>`;
+const crumb = (...parts) => ['<a href="#home">Home</a>', ...parts].join(' / ');
+
+function home() {
+  return `<section class="hero"><div class="wrap">
+    <div><div class="eyebrow">EFILYM, read backwards, is MYLIFE</div><h1>Everyday things, chosen with care.</h1>
+      <p class="lead">Honest prices, cash on delivery and a real person to help you on WhatsApp. Made in Shahpur Sadar, delivered across Pakistan.</p>
+      <div class="row"><a class="btn" href="#shop">Explore the shop</a><a class="btn ghost" href="#story">Our story</a></div></div>
+    <div class="stage" id="stage" aria-hidden="true"></div>
+  </div></section>
+  <section class="promise"><div class="wrap">
+    <div class="pi">${ICON.cod}<div><b>Cash on delivery</b><span>Pay when it arrives</span></div></div>
+    <div class="pi">${ICON.van}<div><b>2–5 day delivery</b><span>Across Pakistan</span></div></div>
+    <div class="pi">${ICON.ret}<div><b>7-day returns</b><span>Simple and fair</span></div></div>
+    <div class="pi">${ICON.ok}<div><b>Authentic, promised</b><span>Or your money back</span></div></div>
+  </div></section>
+  <section class="sec"><div class="wrap story">
+    <div class="word" aria-hidden="true">EFILYM<br><b>MYLIFE</b></div>
+    <div><div class="eyebrow">Our story</div><h2>A small promise, kept every day.</h2>
+      <p class="lead" style="margin:20px 0 28px">We started EFILYM to make online shopping in Pakistan feel safe again: real prices, real products and a person who answers. Everything we sell has to fit into everyday life.</p>
+      <a class="btn ghost" href="#story">Read our story</a></div>
+  </div></section>
+  <section class="sec camp"><div class="wrap">
+    <div class="art" aria-hidden="true"><i></i><i></i><i></i><em>Drop 01</em></div>
+    <div><div class="eyebrow">Coming soon</div><h2>The first EFILYM collection.</h2>
+      <p class="lead" style="margin:20px 0 28px">Our own products, designed for daily life and priced fairly. Join the list to see it first, or browse what is in the shop today.</p>
+      <div class="row"><a class="btn" href="#newsletter">Be the first to know</a><a class="btn ghost" href="#new-in">See what's new</a></div></div>
+  </div></section>
+  <section class="sec"><div class="wrap">
+    <div class="eyebrow">Talk to us</div><h2>Real people, real answers.</h2>
+    <div class="talk">
+      <div class="tcard"><h3>WhatsApp</h3><p class="note">Questions, orders and returns.</p><div class="big">0326 8639654</div><a class="btn ghost" href="https://wa.me/${WA}" target="_blank" rel="noopener">Message us</a></div>
+      <div class="tcard"><h3>Call</h3><p class="note">Speak to the team.</p><div class="big">0322 6388281</div><a class="btn ghost" href="tel:+923226388281">Call now</a></div>
+      <div class="tcard"><h3>Book a meeting</h3><p class="note">Bulk orders, partnerships or a product question.</p><div class="big">Pick a time</div><a class="btn ghost" href="#meeting">Book a meeting</a></div>
+    </div>
+  </div></section>
+  <section class="sec" style="padding-top:0"><div class="wrap">
+    <div class="row" style="justify-content:space-between"><div><div class="eyebrow">Journal</div><h2>Notes from EFILYM</h2></div><a class="tlink" href="#journal">All articles</a></div>
+    <div class="jgrid">${JOURNAL.map(jcard).join('')}</div>
+  </div></section>
+  <section class="sec news" id="newsletter"><div class="wrap">
+    <div><h2>Hear about new drops first.</h2><p class="lead" style="margin-top:16px">One short email when something new arrives. Nothing more.</p></div>
+    <div><form id="hf"><label for="he" style="position:absolute;left:-9999px">Email</label><input id="he" type="email" placeholder="Email address" autocomplete="email" required><button class="btn" type="submit">Join the list</button></form><p class="note" id="hfm" style="margin-top:12px" aria-live="polite">You can also join on WhatsApp: 0326 8639654.</p></div>
+  </div></section>`;
+}
+const jcard = j => `<a class="jcard" href="#${j.id}"><div class="jimg" style="background:${j.c}">${esc(j.t[0])}</div><h3>${esc(j.t)}</h3><p class="note">${esc(j.d)}</p></a>`;
+
+function card(p) {
+  const on = wish.includes(p.id);
+  const old = p.d >= 10 ? `<s>${rs(p.p / (1 - p.d / 100))}</s>` : '';
+  return `<div class="card"><a class="pi-link" href="#p-${p.id}"><div class="im"><img src="${esc(p.img)}" alt="${esc(p.t)}" loading="lazy"></div><div class="nm">${esc(p.t)}</div><div class="br">${esc(p.b || p.gname)}</div><div class="price">${rs(p.p)}${old}</div></a><button type="button" class="heart${on ? ' on' : ''}" data-wish="${p.id}" aria-label="${on ? 'Remove from' : 'Add to'} wishlist" aria-pressed="${on}">${ICON.heart}</button></div>`;
+}
+const SAMPLE = '<p class="sample">Sample products for the preview. Real EFILYM products and photos are coming soon.</p>';
+let sortBy = 'featured';
+function sorted(list) {
+  const l = [...list];
+  if (sortBy === 'low') l.sort((a, b) => a.p - b.p);
+  if (sortBy === 'high') l.sort((a, b) => b.p - a.p);
+  if (sortBy === 'name') l.sort((a, b) => a.t.localeCompare(b.t));
+  return l;
+}
+const sortSel = n => `<div class="toolbar"><span class="note">${n} products</span><div class="row"><label for="sort" style="margin:0">Sort by</label><select id="sort"><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="name">Name, A–Z</option></select></div></div>`;
+const gridOf = list => list.length ? `<div class="grid">${sorted(list).map(card).join('')}</div>` : '<p class="lead">Nothing here yet.</p>';
+
+function shop() {
+  return head('Shop', 'Browse every collection, or see everything at once below.', crumb('Shop')) +
+  `<section class="wrap" style="padding-bottom:80px"><div class="cols">${groups.map(g => `<a class="ctile" href="#c-${esc(g.slug)}"><div class="ci"><img src="${esc(g.items[0].img)}" alt="" loading="lazy"></div><b>${esc(g.name)}</b><div class="note">${g.items.length} products</div></a>`).join('')}</div></section>
+  <section class="wrap" style="padding-bottom:120px"><h2 style="margin-bottom:28px">All products</h2>${SAMPLE}${sortSel(all.length)}<div id="gridBox">${gridOf(all)}</div></section>`;
+}
+function listPage(title, lead, list, crumbName) {
+  return head(title, lead, crumb('<a href="#shop">Shop</a>', esc(crumbName))) + `<section class="wrap" style="padding-bottom:120px">${SAMPLE}${sortSel(list.length)}<div id="gridBox">${gridOf(list)}</div></section>`;
+}
+function product(p) {
+  const g = groups.find(x => x.slug === p.g);
+  const sized = SIZED.includes(p.g);
+  const old = p.d >= 10 ? `<s>${rs(p.p / (1 - p.d / 100))}</s><span class="off">${p.d}% off</span>` : '';
+  const more = g.items.filter(x => x.id !== p.id).slice(0, 4);
+  return `<section class="wrap" style="padding-top:40px"><div class="crumbs">${crumb('<a href="#shop">Shop</a>', `<a href="#c-${esc(g.slug)}">${esc(g.name)}</a>`, esc(p.t))}</div></section>
+  <section class="wrap pdp" style="padding-bottom:96px">
+    <div class="pimg"><img src="${esc(p.img)}" alt="${esc(p.t)}"></div>
+    <div>
+      <div class="note">${esc(p.b || g.name)}</div>
+      <h1>${esc(p.t)}</h1>
+      <div class="price">${rs(p.p)}${old}</div>
+      <p>${esc(p.desc)}</p>
+      ${sized ? `<div style="margin:26px 0 10px" class="row"><b style="font-weight:500">Size</b><a href="#size-guide" class="note">Size guide</a></div><div class="sizes" id="sizes">${['S', 'M', 'L', 'XL'].map((s, i) => `<button type="button" data-size="${s}" aria-pressed="${i === 1}">${s}</button>`).join('')}</div>` : '<div style="height:18px"></div>'}
+      <div class="buy"><div class="qty"><button type="button" id="qm" aria-label="Less">−</button><span id="qv">1</span><button type="button" id="qp" aria-label="More">+</button></div><button class="btn" type="button" id="add" data-id="${p.id}">Add to bag</button></div>
+      <div class="row" style="margin-bottom:24px"><button type="button" class="tlink" data-wish="${p.id}">${wish.includes(p.id) ? 'Saved to wishlist' : 'Add to wishlist'}</button><a class="tlink" href="${wa('Hi EFILYM, I have a question about: ' + p.t)}" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+      <div class="deliv">Usually delivered in <b>2–5 working days</b>. Cash on delivery available. ${p.p >= FREE ? 'Free delivery on this item.' : 'Free delivery over ' + rs(FREE) + '.'}</div>
+      <div class="facts">
+        <details class="acc" open><summary>Details</summary><div>${esc(p.desc)}</div></details>
+        <details class="acc"><summary>Delivery &amp; returns</summary><div>${rs(FEE)} delivery, free over ${rs(FREE)}. Return within 7 days if unused. <a href="#returns">Full policy</a></div></details>
+        <details class="acc"><summary>Payment</summary><div>Cash on delivery, JazzCash, Easypaisa or bank transfer.</div></details>
+        <details class="acc"><summary>Authenticity promise</summary><div>Genuine, or your money back. <a href="#promise">Read the promise</a></div></details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap" style="padding-bottom:64px"><h2 style="margin-bottom:12px">Reviews</h2><p class="lead">No reviews yet. After launch, only customers who bought this product can review it.</p></section>
+  <section class="wrap" style="padding-bottom:120px"><h2 style="margin-bottom:36px">You may also like</h2><div class="grid">${more.map(card).join('')}</div></section>`;
+}
+function textPage(key) {
+  const p = PAGES[key];
+  return head(p.t, p.lead, crumb(esc(p.t))) + `<section class="wrap" style="padding-bottom:120px"><div class="prose">${p.body}</div></section>`;
+}
+function helpPage() {
+  return head('Help & FAQ', 'Quick answers. Still stuck? We are on WhatsApp.', crumb('Help')) +
+  `<section class="wrap two" style="padding-bottom:120px"><div>${FAQ.map(([q, a]) => `<details class="acc"><summary>${esc(q)}</summary><div>${esc(a)}</div></details>`).join('')}</div>
+   <div class="box"><h3 style="margin-bottom:16px">Help topics</h3>${[['track','Track my order'],['shipping','Shipping & delivery'],['returns','Returns & exchanges'],['payments','Payment methods'],['how-to-buy','How to buy'],['size-guide','Size guide'],['care','Care guide'],['contact','Contact us']].map(([h, t]) => `<a href="#${h}" style="display:block;padding:8px 0">${t}</a>`).join('')}</div></section>`;
+}
+function storyPage() {
+  return head('Our story', 'EFILYM, read backwards, is MYLIFE.', crumb('Our story')) +
+  `<section class="wrap" style="padding-bottom:120px"><div class="prose">
+   <p>EFILYM began in Shahpur Sadar, District Sargodha, with one question: why does shopping online in Pakistan still feel risky? Fake products, refunds that never arrive and nobody to call.</p>
+   <p>So we made a simple promise. Show real prices. Deliver what we show. Answer when you call. Everything we sell has to earn a place in everyday life, which is why we read our name backwards: MYLIFE.</p>
+   <h2>What we stand for</h2><ul><li><b>Honest prices</b>, with no fake "was" prices.</li><li><b>Cash on delivery</b> everywhere we deliver.</li><li><b>Real help</b> on WhatsApp and phone.</li><li><b>Genuine products</b>, backed by our <a href="#promise">Authenticity promise</a>.</li></ul>
+   <h2>The team</h2></div>
+   <div class="team"><div class="box"><b>Ali Raza Jon</b><p class="note" style="margin-top:6px">Chief Executive Officer</p></div><div class="box"><b>Zaviyar Asghar</b><p class="note" style="margin-top:6px">Website &amp; technology</p></div></div>
+   <div class="prose"><h2>Where we are</h2><p>Shahpur Sadar, District Sargodha, Punjab, Pakistan. Phone 0322 6388281, WhatsApp 0326 8639654, email khanefilym@gmail.com.</p></div></section>`;
+}
+function promisePage() {
+  return head('Authenticity promise', 'Genuine, or your money back.', crumb('Authenticity promise')) +
+  `<section class="wrap two" style="padding-bottom:120px"><div class="prose">${DRAFT}<p>Every product we sell is genuine. If you believe something you bought from EFILYM is not, tell us. We will check it, and if we cannot prove it is genuine, we refund you in full, including delivery.</p>
+  <h2>Seen a fake using our name?</h2><p>Sellers sometimes copy brands. EFILYM only sells on this website and through our own WhatsApp number, 0326 8639654. Report anything else using the form.</p></div>
+  <div class="box"><h3 style="margin-bottom:18px">Report a fake</h3><form id="fakeF" data-wa="Report a fake"><div class="field"><label for="fk1">Where did you see it?</label><input id="fk1" required placeholder="Website, page or shop name"></div><div class="field"><label for="fk2">What happened?</label><textarea id="fk2" required></textarea></div><button class="btn full" type="submit">Prepare report</button></form><div class="msg hide" id="fakeM"></div></div></section>`;
+}
+function journalPage() {
+  return head('Journal', 'Guides and notes from the EFILYM team.', crumb('Journal')) + `<section class="wrap" style="padding-bottom:120px"><div class="jgrid" style="margin-top:0">${JOURNAL.map(jcard).join('')}</div></section>`;
+}
+function articlePage(j) {
+  return head(esc(j.t), esc(j.d), crumb('<a href="#journal">Journal</a>', esc(j.t))) + `<section class="wrap" style="padding-bottom:120px"><div class="prose">${j.body}<p style="margin-top:40px"><a class="btn ghost" href="#journal">Back to the journal</a></p></div></section>`;
+}
+const contactCards = `<div class="talk" style="margin-top:0">
+  <div class="tcard"><h3>WhatsApp</h3><div class="big">0326 8639654</div><a class="btn ghost" href="https://wa.me/${WA}" target="_blank" rel="noopener">Message us</a></div>
+  <div class="tcard"><h3>Phone</h3><div class="big">0322 6388281</div><a class="btn ghost" href="tel:+923226388281">Call now</a></div>
+  <div class="tcard"><h3>Email</h3><div class="big" style="font-size:18px">khanefilym@gmail.com</div><a class="btn ghost" href="mailto:khanefilym@gmail.com">Write to us</a></div></div>`;
+function contactPage() {
+  return head('Contact us', 'We usually reply within a few hours, Monday to Saturday.', crumb('Contact')) +
+  `<section class="wrap" style="padding-bottom:72px">${contactCards}</section>
+  <section class="wrap two" style="padding-bottom:120px"><div><h2 style="margin-bottom:16px">Visit or write</h2><p class="lead">Shahpur Sadar, District Sargodha, Punjab, Pakistan.</p><p class="note">Hours: Monday to Saturday, 10am–7pm (draft, to be confirmed).</p><p style="margin-top:24px"><a class="btn ghost" href="#meeting">Book a meeting instead</a></p></div>
+  <div class="box"><form id="contactF" data-wa="Message"><div class="field"><label for="c1">Your name</label><input id="c1" required autocomplete="name"></div><div class="field"><label for="c2">Phone</label><input id="c2" required inputmode="tel" autocomplete="tel" placeholder="03xx xxxxxxx"></div><div class="field"><label for="c3">Message</label><textarea id="c3" required></textarea></div><button class="btn full" type="submit">Prepare message</button></form><div class="msg hide" id="contactM"></div></div></section>`;
+}
+function meetingPage() {
+  return head('Book a meeting', 'Talk to the EFILYM team about bulk orders, partnerships or a product.', crumb('Book a meeting')) +
+  `<section class="wrap two" style="padding-bottom:120px"><div class="box"><form id="meetF" data-wa="Meeting request">
+    <div class="field"><label for="m1">Your name</label><input id="m1" required autocomplete="name"></div>
+    <div class="field"><label for="m2">Phone or WhatsApp</label><input id="m2" required inputmode="tel" placeholder="03xx xxxxxxx"></div>
+    <div class="field"><label for="m3">Topic</label><select id="m3"><option>Bulk or corporate order</option><option>Product question</option><option>Partnership</option><option>Something else</option></select></div>
+    <div class="field"><label for="m4">Preferred date</label><input id="m4" type="date" required></div>
+    <div class="field"><label for="m5">Preferred time</label><select id="m5"><option>Morning, 10am–12pm</option><option>Afternoon, 12pm–4pm</option><option>Evening, 4pm–7pm</option></select></div>
+    <div class="field"><label for="m6">How should we meet?</label><select id="m6"><option>WhatsApp video call</option><option>Phone call</option><option>In person, Shahpur Sadar</option></select></div>
+    <button class="btn full" type="submit">Prepare request</button></form><div class="msg hide" id="meetM"></div></div>
+  <div class="prose"><h2 style="margin-top:0">What happens next</h2><ol><li>Send us your request on WhatsApp.</li><li>We confirm a time within one working day.</li><li>We meet on the call, or at our office in Shahpur Sadar.</li></ol><p class="note">Prefer to call? 0322 6388281.</p></div></section>`;
+}
+function corporatePage() {
+  return head('Corporate & bulk orders', 'Gifts for staff, events and weddings, with bulk prices.', crumb('Corporate & bulk orders')) +
+  `<section class="wrap two" style="padding-bottom:120px"><div class="prose"><h2 style="margin-top:0">What we offer</h2><ul><li>Bulk prices from 20 items.</li><li>Gift wrapping and personal notes.</li><li>Delivery to one address or many.</li><li>Invoices for your company.</li></ul><p>Tell us what you need and we will reply with a quote.</p></div>
+  <div class="box"><form id="corpF" data-wa="Bulk order enquiry"><div class="field"><label for="k1">Company or name</label><input id="k1" required></div><div class="field"><label for="k2">Phone</label><input id="k2" required inputmode="tel"></div><div class="field"><label for="k3">What do you need, and how many?</label><textarea id="k3" required></textarea></div><button class="btn full" type="submit">Prepare enquiry</button></form><div class="msg hide" id="corpM"></div></div></section>`;
+}
+function trackPage() {
+  return head('Track my order', 'Enter your order number and phone number.', crumb('Track my order')) +
+  `<section class="wrap two" style="padding-bottom:120px"><div class="box"><form id="trackF" data-wa="Order status"><div class="field"><label for="t1">Order number</label><input id="t1" required placeholder="For example EF-10234"></div><div class="field"><label for="t2">Phone number</label><input id="t2" required inputmode="tel"></div><button class="btn full" type="submit">Track order</button></form><div class="msg hide" id="trackM"></div></div>
+  <div class="prose"><h2 style="margin-top:0">Order stages</h2><ol><li>Confirmed on WhatsApp</li><li>Packed</li><li>With the courier (you get the tracking number)</li><li>Delivered</li></ol></div></section>`;
+}
+function accountPage() {
+  return head('Account', 'Sign in with your phone number. No password needed.', crumb('Account')) +
+  `<section class="wrap two" style="padding-bottom:120px"><div class="box"><form id="accF"><div class="field"><label for="a1">Phone number</label><input id="a1" required inputmode="tel" placeholder="03xx xxxxxxx" autocomplete="tel"></div><button class="btn full" type="submit">Send code</button></form><div class="msg hide" id="accM"></div></div>
+  <div class="prose"><h2 style="margin-top:0">With an account you can</h2><ul><li>See your orders and reorder in one tap</li><li>Save addresses</li><li>Keep a <a href="#wishlist">wishlist</a></li><li>Delete your account and data at any time</li></ul></div></section>`;
+}
+function wishPage() {
+  const list = wish.map(id => byId[id]).filter(Boolean);
+  return head('Wishlist', list.length ? 'Saved on this device.' : 'Tap the heart on any product to save it here.', crumb('Wishlist')) +
+  `<section class="wrap" style="padding-bottom:120px">${list.length ? `<div class="grid">${list.map(card).join('')}</div>` : '<a class="btn" href="#shop">Start shopping</a>'}</section>`;
+}
+function searchPage(q) {
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = words.length ? all.filter(p => words.every(w => (p.t + ' ' + p.b + ' ' + p.gname).toLowerCase().includes(w))) : [];
+  return head(q ? `Results for “${esc(q)}”` : 'Search', q ? '' : 'Type in the search bar above.', crumb('Search')) + `<section class="wrap" style="padding-bottom:120px">${q ? sortSel(list.length) + `<div id="gridBox">${list.length ? gridOf(list) : `<p class="lead">Nothing found. Try another word, or <a href="#shop">browse the shop</a>.</p>`}</div>` : ''}</section>`;
+}
+function checkoutPage() {
+  if (!bag.length) return head('Checkout', 'Your bag is empty.', crumb('Checkout')) + '<section class="wrap" style="padding-bottom:120px"><a class="btn" href="#shop">Go to the shop</a></section>';
+  const cities = ['Shahpur Sadar', 'Sargodha', 'Lahore', 'Karachi', 'Islamabad', 'Rawalpindi', 'Faisalabad', 'Multan', 'Gujranwala', 'Sialkot', 'Peshawar', 'Quetta', 'Hyderabad', 'Bahawalpur', 'Other'];
+  return head('Checkout', 'We confirm every order on WhatsApp before it ships.', crumb('<a href="#shop">Shop</a>', 'Checkout')) +
+  `<section class="wrap two" style="padding-bottom:120px"><div class="box"><form id="coF">
+    <h3 style="margin-bottom:20px">Contact</h3>
+    <div class="field"><label for="o1">Full name</label><input id="o1" required autocomplete="name"></div>
+    <div class="field"><label for="o2">Phone (WhatsApp)</label><input id="o2" required inputmode="tel" autocomplete="tel" placeholder="03xx xxxxxxx"></div>
+    <h3 style="margin:32px 0 20px">Delivery</h3>
+    <div class="field"><label for="o3">City</label><select id="o3">${cities.map(c => `<option>${c}</option>`).join('')}</select></div>
+    <div class="field"><label for="o4">Full address</label><textarea id="o4" required autocomplete="street-address"></textarea></div>
+    <h3 style="margin:32px 0 20px">Payment</h3>
+    ${[['Cash on delivery', 'Pay the rider when your parcel arrives.'], ['JazzCash', 'We send our wallet number after confirming.'], ['Easypaisa', 'We send our wallet number after confirming.'], ['Bank transfer', 'We share bank details after confirming.']].map(([m, d], i) => `<label class="radio"><input type="radio" name="pay" value="${m}" ${i ? '' : 'checked'}><span><b style="font-weight:600">${m}</b><br><span class="note">${d}</span></span></label>`).join('')}
+    <button class="btn full" type="submit" style="margin-top:20px">Place order</button></form><div class="msg hide" id="coM"></div></div>
+    <div class="box" id="coSum"></div></section>`;
+}
+function sitemapPage() {
+  const cols = [['Shop', [['shop', 'All collections'], ['new-in', 'New in'], ['sale', 'Sale'], ['search', 'Search'], ['wishlist', 'Wishlist'], ['checkout', 'Checkout'], ...groups.map(g => ['c-' + g.slug, g.name])]],
+   ['Help', [['help', 'Help & FAQ'], ['track', 'Track my order'], ['shipping', 'Shipping & delivery'], ['returns', 'Returns & exchanges'], ['payments', 'Payment methods'], ['how-to-buy', 'How to buy'], ['size-guide', 'Size guide'], ['care', 'Care guide'], ['contact', 'Contact us'], ['meeting', 'Book a meeting']]],
+   ['EFILYM', [['home', 'Home'], ['story', 'Our story'], ['promise', 'Authenticity promise'], ['journal', 'Journal'], ...JOURNAL.map(j => [j.id, j.t]), ['corporate', 'Corporate & bulk orders'], ['gift-cards', 'Gift cards'], ['careers', 'Careers']]],
+   ['Account & legal', [['account', 'Account'], ['privacy', 'Privacy policy'], ['terms', 'Terms & conditions'], ['accessibility', 'Accessibility'], ['sitemap', 'Sitemap']]]];
+  return head('Sitemap', 'Every page on EFILYM.', crumb('Sitemap')) + `<section class="wrap smap" style="padding-bottom:120px">${cols.map(([h, ls]) => `<div><h3 style="margin-bottom:14px">${h}</h3>${ls.map(([k, t]) => `<a href="#${esc(k)}">${esc(t)}</a>`).join('')}</div>`).join('')}</section>`;
+}
+const notFound = () => head('Page not found', 'This page does not exist, or it has moved.', crumb('Not found')) + '<section class="wrap" style="padding-bottom:120px"><div class="row"><a class="btn" href="#home">Go home</a><a class="btn ghost" href="#sitemap">See all pages</a></div></section>';
+
+/* ---------- router ---------- */
+let lastQ = '';
+function route() {
+  const h = (location.hash || '#home').slice(1) || 'home';
+  let html, title = 'EFILYM';
+  if (h === 'home') html = home();
+  else if (h === 'shop') { html = shop(); title = 'Shop'; }
+  else if (h === 'new-in') { html = listPage('New in', 'The latest arrivals.', groups.map(g => g.items[0]).concat(groups.map(g => g.items[1]).filter(Boolean)), 'New in'); title = 'New in'; }
+  else if (h === 'sale') { html = listPage('Sale', 'Honest discounts on selected products.', all.filter(p => p.d >= 10), 'Sale'); title = 'Sale'; }
+  else if (h.startsWith('c-') && groups.find(g => g.slug === h.slice(2))) { const g = groups.find(x => x.slug === h.slice(2)); html = listPage(esc(g.name), '', g.items, g.name); title = g.name; }
+  else if (h.startsWith('p-') && byId[+h.slice(2)]) { const p = byId[+h.slice(2)]; html = product(p); title = p.t; }
+  else if (h.startsWith('j-') && JOURNAL.find(j => j.id === h)) { const j = JOURNAL.find(x => x.id === h); html = articlePage(j); title = j.t; }
+  else if (PAGES[h]) { html = textPage(h); title = PAGES[h].t; }
+  else html = ({ help: helpPage, story: storyPage, promise: promisePage, journal: journalPage, contact: contactPage, meeting: meetingPage, corporate: corporatePage, track: trackPage, account: accountPage, wishlist: wishPage, checkout: checkoutPage, sitemap: sitemapPage, search: () => searchPage(lastQ), newsletter: home }[h] || notFound)();
+  if (three) { three.stop(); three = null; }
+  const app = $('app');
+  app.innerHTML = `<div class="view">${html}</div>`;
+  document.title = title === 'EFILYM' ? 'EFILYM' : title + ' · EFILYM';
+  document.querySelectorAll('nav.main a').forEach(a => a.classList.toggle('on', a.dataset.nav === h));
+  $('mob').classList.remove('open'); $('menuBtn').setAttribute('aria-expanded', 'false');
+  if (h === 'newsletter') { const n = $('newsletter'); if (n) n.scrollIntoView(); } else window.scrollTo(0, 0);
+  if ($('stage')) startHero();
+  if ($('coSum')) drawSummary();
+  if ($('sort')) $('sort').value = sortBy;
+}
+
+/* ---------- bag ---------- */
+const save = () => { store.set('efilym-bag', bag); store.set('efilym-wish', wish); counts(); };
+function counts() { $('bc').textContent = bag.reduce((s, l) => s + l.q, 0); $('wc').textContent = wish.length; }
+const subtotal = () => bag.reduce((s, l) => s + (byId[l.id] ? byId[l.id].p * l.q : 0), 0);
+function drawBag() {
+  const lines = bag.filter(l => byId[l.id]);
+  $('bagBody').innerHTML = lines.length ? lines.map((l, i) => { const p = byId[l.id]; return `<div class="line"><div class="li"><img src="${esc(p.img)}" alt=""></div><div><a href="#p-${p.id}" style="text-decoration:none;font-weight:500">${esc(p.t)}</a>${l.s ? `<div class="note">Size ${esc(l.s)}</div>` : ''}<div class="price" style="margin:4px 0 10px">${rs(p.p * l.q)}</div><div class="row" style="gap:14px"><div class="qty"><button type="button" data-q="${i}" data-d="-1" aria-label="Less">−</button><span>${l.q}</span><button type="button" data-q="${i}" data-d="1" aria-label="More">+</button></div><button type="button" class="tlink note" data-rm="${i}">Remove</button></div></div></div>`; }).join('') : '<p class="lead" style="padding:28px 0">Your bag is empty.</p>';
+  const st = subtotal(), left = Math.max(0, FREE - st);
+  $('bagFoot').innerHTML = lines.length ? `<p class="note" style="margin:0">${left ? `Add ${rs(left)} more for free delivery.` : 'You have free delivery.'}</p><div class="bar"><i style="width:${Math.min(100, st / FREE * 100)}%"></i></div><div class="sum t" style="border:0;margin-top:0;padding-top:0"><span>Subtotal</span><span>${rs(st)}</span></div><a class="btn full" href="#checkout" id="toCo" style="margin-top:14px">Checkout</a><p class="note" style="margin:12px 0 0;text-align:center">Cash on delivery available</p>` : '<a class="btn full" href="#shop">Start shopping</a>';
+}
+function openBag(open) { drawBag(); $('drawer').classList.toggle('open', open); $('scrim').classList.toggle('open', open); $('drawer').setAttribute('aria-hidden', String(!open)); if (open) $('closeBag').focus(); }
+function addToBag(id, q, s) { const l = bag.find(x => x.id === id && x.s === s); if (l) l.q += q; else bag.push({ id, q, s }); save(); openBag(true); }
+function drawSummary() {
+  const st = subtotal(), fee = st >= FREE ? 0 : FEE;
+  $('coSum').innerHTML = `<h3 style="margin-bottom:12px">Order summary</h3>${bag.filter(l => byId[l.id]).map(l => `<div class="sum"><span>${esc(byId[l.id].t)} × ${l.q}${l.s ? ' (' + esc(l.s) + ')' : ''}</span><span style="white-space:nowrap">${rs(byId[l.id].p * l.q)}</span></div>`).join('')}<div class="sum" style="margin-top:14px"><span>Subtotal</span><span>${rs(st)}</span></div><div class="sum"><span>Delivery</span><span>${fee ? rs(fee) : 'Free'}</span></div><div class="sum t"><span>Total</span><span>${rs(st + fee)}</span></div>`;
+}
+function orderText() {
+  const st = subtotal(), fee = st >= FREE ? 0 : FEE;
+  const pay = (document.querySelector('input[name=pay]:checked') || {}).value || 'Cash on delivery';
+  return ['New EFILYM order', ...bag.filter(l => byId[l.id]).map(l => `- ${byId[l.id].t} x${l.q}${l.s ? ' (' + l.s + ')' : ''}: ${rs(byId[l.id].p * l.q)}`), `Total: ${rs(st + fee)} (delivery ${fee ? rs(fee) : 'free'})`, `Name: ${$('o1').value}`, `Phone: ${$('o2').value}`, `City: ${$('o3').value}`, `Address: ${$('o4').value}`, `Payment: ${pay}`].join('\n');
+}
+
+/* ---------- menus ---------- */
+function buildMenus() {
+  const third = Math.ceil(groups.length / 3);
+  $('megaIn').innerHTML = [0, 1, 2].map(c => `<div><h4>${c ? '&nbsp;' : 'Collections'}</h4>${groups.slice(c * third, (c + 1) * third).map(g => `<a href="#c-${esc(g.slug)}">${esc(g.name)}</a>`).join('')}</div>`).join('') +
+   `<div class="feat"><h3 style="margin-bottom:8px">New this week</h3><p class="note">Fresh arrivals across the shop.</p><a class="btn ghost" href="#new-in" style="margin-top:8px">Shop new in</a><p style="margin:18px 0 0"><a href="#shop" style="display:inline">See all collections</a></p></div>`;
+  $('mobIn').innerHTML = `<a href="#shop">Shop all</a>${groups.map(g => `<a class="sub" href="#c-${esc(g.slug)}">${esc(g.name)}</a>`).join('')}<a href="#new-in">New in</a><a href="#sale">Sale</a><a href="#story">Our story</a><a href="#journal">Journal</a><a href="#help">Help</a><a href="#contact">Contact</a>`;
+}
+
+/* ---------- events ---------- */
+function formPrep(form, msgId, lines, intro) {
+  const text = intro + '\n' + lines.join('\n');
+  const m = $(msgId); m.classList.remove('hide');
+  m.innerHTML = `<p><b>Ready to send.</b> This preview cannot send messages itself, so send it on WhatsApp:</p><div class="row"><a class="btn" href="${wa(text)}" target="_blank" rel="noopener">Send on WhatsApp</a><button type="button" class="tlink" data-copy="${esc(text)}">Copy text</button></div>`;
+}
+document.addEventListener('submit', e => {
+  const f = e.target; e.preventDefault();
+  const v = id => ($(id) ? $(id).value.trim() : '');
+  if (f.id === 'sf') { lastQ = v('q'); $('searchbar').classList.remove('open'); if (location.hash === '#search') route(); else location.hash = 'search'; return; }
+  if (f.id === 'ff' || f.id === 'hf') { const m = $(f.id === 'ff' ? 'ffm' : 'hfm'); m.textContent = 'Thanks! In this preview nothing is sent; the real list opens at launch.'; f.reset(); return; }
+  if (f.id === 'coF') { const m = $('coM'); m.classList.remove('hide'); const t = orderText(); m.innerHTML = `<p><b>Almost done.</b> Online ordering opens at launch, so this preview has not placed the order. Send it to us on WhatsApp and we will confirm it:</p><div class="row"><a class="btn" href="${wa(t)}" target="_blank" rel="noopener">Send order on WhatsApp</a><button type="button" class="tlink" data-copy="${esc(t)}">Copy order</button></div><p class="note" style="margin:12px 0 0">Or call 0322 6388281.</p>`; m.scrollIntoView({ block: 'nearest' }); return; }
+  if (f.id === 'accF') { const m = $('accM'); m.classList.remove('hide'); m.innerHTML = '<p style="margin:0">Accounts open at launch. Until then, we keep your orders on WhatsApp: 0326 8639654.</p>'; return; }
+  const map = { fakeF: ['fakeM', ['fk1', 'fk2']], contactF: ['contactM', ['c1', 'c2', 'c3']], meetF: ['meetM', ['m1', 'm2', 'm3', 'm4', 'm5', 'm6']], corpF: ['corpM', ['k1', 'k2', 'k3']], trackF: ['trackM', ['t1', 't2']] };
+  if (map[f.id]) { const [mid, ids] = map[f.id]; formPrep(f, mid, ids.map(i => `${document.querySelector(`label[for=${i}]`).textContent}: ${v(i)}`), 'EFILYM · ' + f.dataset.wa); }
+});
+document.addEventListener('click', e => {
+  const t = e.target.closest('button,a'); if (!t) return;
+  if (t.dataset.wish) { const id = +t.dataset.wish; wish = wish.includes(id) ? wish.filter(x => x !== id) : [...wish, id]; save(); if (t.classList.contains('heart')) { const on = wish.includes(id); t.classList.toggle('on', on); t.setAttribute('aria-pressed', on); t.setAttribute('aria-label', (on ? 'Remove from' : 'Add to') + ' wishlist'); } else t.textContent = wish.includes(id) ? 'Saved to wishlist' : 'Add to wishlist'; if (location.hash === '#wishlist') route(); return; }
+  if (t.dataset.size) { document.querySelectorAll('#sizes button').forEach(b => b.setAttribute('aria-pressed', String(b === t))); return; }
+  if (t.id === 'qm' || t.id === 'qp') { const q = $('qv'); q.textContent = Math.max(1, Math.min(9, +q.textContent + (t.id === 'qp' ? 1 : -1))); return; }
+  if (t.id === 'add') { const s = document.querySelector('#sizes [aria-pressed=true]'); addToBag(+t.dataset.id, +$('qv').textContent, s ? s.dataset.size : ''); return; }
+  if (t.dataset.q !== undefined) { const l = bag[+t.dataset.q]; l.q += +t.dataset.d; if (l.q < 1) bag.splice(+t.dataset.q, 1); save(); drawBag(); if ($('coSum')) drawSummary(); return; }
+  if (t.dataset.rm !== undefined) { bag.splice(+t.dataset.rm, 1); save(); drawBag(); if ($('coSum')) { if (bag.length) drawSummary(); else route(); } return; }
+  if (t.dataset.copy) { const txt = t.dataset.copy; navigator.clipboard && navigator.clipboard.writeText(txt).then(() => { t.textContent = 'Copied'; }, () => { t.textContent = 'Copy not allowed here'; }); return; }
+  if (t.id === 'bagBtn') { openBag(true); return; }
+  if (t.id === 'closeBag' || t.id === 'toCo') { openBag(false); return; }
+  if (t.id === 'searchBtn') { const s = $('searchbar'); s.classList.toggle('open'); if (s.classList.contains('open')) $('q').focus(); return; }
+  if (t.id === 'menuBtn') { const o = $('mob').classList.toggle('open'); t.setAttribute('aria-expanded', String(o)); return; }
+  if (t.id === 'shopBtn') { if (matchMedia('(max-width:1020px)').matches) return; location.hash = 'shop'; return; }
+  if (t.closest('#mega') && t.tagName === 'A') { $('shopBtn').blur(); t.blur(); }
+});
+document.addEventListener('change', e => { if (e.target.id === 'sort') { sortBy = e.target.value; route(); } });
+$('scrim').addEventListener('click', () => openBag(false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { openBag(false); $('searchbar').classList.remove('open'); } });
+window.addEventListener('hashchange', route);
+
+fetch('products.json').then(r => r.json()).then(d => {
+  groups = d; groups.forEach(g => g.items.forEach(p => { p.g = g.slug; p.gname = g.name; all.push(p); byId[p.id] = p; }));
+  bag = bag.filter(l => byId[l.id]); counts(); buildMenus(); route();
+}).catch(() => { $('app').innerHTML = '<div class="wrap sec"><p>The shop could not load. Please refresh the page.</p></div>'; });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6785 @@
+{
+ "site": "rarebeauty",
+ "pages": {
+  "home": {
+   "url": "https://www.rarebeauty.com/",
+   "status": 200,
+   "finalUrl": "https://www.rarebeauty.com/",
+   "title": "Rare Beauty by Selena Gomez | Vegan & Cruelty Free Makeup",
+   "megaMenu": [],
+   "navPositions": [
+    {
+     "t": "SHOP",
+     "x": 81.171875,
+     "y": 35.296875
+    },
+    {
+     "t": "⌃\nShop menu",
+     "x": 115.59375,
+     "y": 33.4921875
+    },
+    {
+     "t": "SHADE FINDER",
+     "x": 201.859375,
+     "y": 34.296875
+    },
+    {
+     "t": "RARE IMPACT",
+     "x": 355.015625,
+     "y": 34.296875
+    },
+    {
+     "t": "Search",
+     "x": 1267.5625,
+     "y": 38.0625
+    },
+    {
+     "t": "Account",
+     "x": 1312,
+     "y": 37.3046875
+    }
+   ],
+   "headerScrolled": {
+    "top": 0,
+    "h": 62,
+    "bg": "rgb(253, 251, 248)",
+    "pos": "fixed",
+    "cls": "header",
+    "color": "rgb(0, 9, 20)"
+   },
+   "headerTop": {
+    "top": 0,
+    "h": 62,
+    "bg": "rgb(253, 251, 248)",
+    "pos": "fixed",
+    "cls": "header",
+    "color": "rgb(0, 9, 20)"
+   },
+   "fixedAfterScroll": [
+    {
+     "tag": "HEADER",
+     "cls": "header",
+     "pos": "fixed",
+     "top": 0,
+     "h": 62,
+     "w": 1440,
+     "text": "SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare Beauty Search Account Items in cart: 0. Toggle Cart 0"
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "scroll-to-top js-scroll-to-top",
+     "pos": "fixed",
+     "top": 804,
+     "h": 44,
+     "w": 1440,
+     "text": "SCROLL TO TOP"
+    },
+    {
+     "tag": "DIV",
+     "cls": "banner js-global-promo-banner not-visible",
+     "pos": "fixed",
+     "top": 0,
+     "h": 47,
+     "w": 1440,
+     "text": "SHOP NOW CLOSE BANNER"
+    },
+    {
+     "tag": "SECTION",
+     "cls": "bag bag--mini is-empty",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 375,
+     "text": "CONTINUE SHOPPING Your cart is empty."
+    },
+    {
+     "tag": "DIV",
+     "cls": "bag__footer",
+     "pos": "sticky",
+     "top": 90,
+     "h": 40,
+     "w": 374,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "bag-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "ugc-modal modal js-modal",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": "PREVIOUS NEXT MORE"
+    },
+    {
+     "tag": "DIV",
+     "cls": "modal-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "modal modal--localization js-modal",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    }
+   ],
+   "classesAddedOnScroll": [
+    [
+     "lazyautosizes",
+     11
+    ],
+    [
+     "lazyloaded",
+     11
+    ]
+   ],
+   "data": {
+    "url": "https://www.rarebeauty.com/",
+    "title": "Rare Beauty by Selena Gomez | Vegan & Cruelty Free Makeup",
+    "typography": {
+     "h1": [
+      {
+       "text": "Rare Beauty",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "h2": [
+      {
+       "text": "The Perfect Gift Starts Here",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "56px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#ffffff"
+      },
+      {
+       "text": "Foundation Shade Finder",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Make an impact on mental health",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "h3": [
+      {
+       "text": "Bestsellers",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Perfect Strokes Universal Volumizing Mascara",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Brow Harmony Precision Pencil",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "body": [
+      {
+       "text": "Skip to Main SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare B",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "p": [
+      {
+       "text": "Find something they’ll love in just a few steps.",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "18px",
+       "fontWeight": "400",
+       "lineHeight": "22px",
+       "letterSpacing": "1px",
+       "textTransform": "none",
+       "color": "#ffffff"
+      },
+      {
+       "text": "Soft Blonde",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "NEW SHADES",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "17px",
+       "letterSpacing": "2.4px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "nav": [
+      {
+       "text": "SHOP",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "SHADE FINDER",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "RARE IMPACT",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "button": [
+      {
+       "text": "⌃ Shop menu",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "transparent"
+      },
+      {
+       "text": "Search",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000"
+      },
+      {
+       "text": "Account",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Items in cart: 0. Toggle Cart 0",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "TAKE THE QUIZ",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "10px",
+       "fontWeight": "400",
+       "lineHeight": "18px",
+       "letterSpacing": "5px",
+       "textTransform": "uppercase",
+       "color": "#ffffff"
+      },
+      {
+       "text": "SHOP NOW",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "10px",
+       "fontWeight": "400",
+       "lineHeight": "18px",
+       "letterSpacing": "5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "footerLink": [
+      {
+       "text": "Privacy Policy",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Terms of Service.",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Terms",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      }
+     ],
+     "price": [
+      {
+       "text": "$24",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "$19",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "$21",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "input": []
+    },
+    "largestText": [
+     {
+      "fs": 56,
+      "x": 48,
+      "y": 363,
+      "text": "The Perfect Gift Starts Here",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "56px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#ffffff"
+     },
+     {
+      "fs": 48,
+      "x": 632,
+      "y": 52,
+      "text": "Rare Beauty",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 131,
+      "y": 967,
+      "text": "Bestsellers",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 796,
+      "y": 1914,
+      "text": "Soft Pinch Liquid Blush",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 131,
+      "y": 2513,
+      "text": "Foundation Shade Finder",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 273,
+      "y": 2559,
+      "text": "Finder",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 131,
+      "y": 3529,
+      "text": "This is Your Community",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 278,
+      "y": 3522,
+      "text": "Your",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 131,
+      "y": 4368,
+      "text": "Shop by Category",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 254,
+      "y": 5107,
+      "text": "Eye",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "79px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#6f0936"
+     },
+     {
+      "fs": 48,
+      "x": 860,
+      "y": 4787,
+      "text": "Face",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "79px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#6f0936"
+     },
+     {
+      "fs": 48,
+      "x": 800,
+      "y": 5734,
+      "text": "Make an impact on mental health",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 986,
+      "y": 5727,
+      "text": "impact",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 21,
+      "x": 1441,
+      "y": 58,
+      "text": "Your cart is empty.",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "lineHeight": "22px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     }
+    ],
+    "textLeftEdges": [
+     [
+      "752",
+      13
+     ],
+     [
+      "990",
+      10
+     ],
+     [
+      "131",
+      9
+     ],
+     [
+      "292",
+      4
+     ],
+     [
+      "48",
+      3
+     ],
+     [
+      "767",
+      3
+     ]
+    ],
+    "fontFamilies": [
+     [
+      "\"Neue Hass Unica Regular\"",
+      121
+     ],
+     [
+      "\"Ogg Regular\"",
+      21
+     ],
+     [
+      "\"Open Sans\"",
+      10
+     ],
+     [
+      "\"Rare Script\"",
+      6
+     ],
+     [
+      "\"Neue Hass Unica Bold\"",
+      4
+     ],
+     [
+      "\"Neue Hass Unica Medium\"",
+      4
+     ]
+    ],
+    "fontSizeWeight": [
+     [
+      "11px/400",
+      32
+     ],
+     [
+      "10px/400",
+      25
+     ],
+     [
+      "12px/700",
+      20
+     ],
+     [
+      "9px/400",
+      15
+     ],
+     [
+      "48px/400",
+      13
+     ],
+     [
+      "16px/400",
+      10
+     ],
+     [
+      "12px/400",
+      10
+     ],
+     [
+      "17px/400",
+      10
+     ],
+     [
+      "14px/400",
+      10
+     ],
+     [
+      "15px/400",
+      5
+     ],
+     [
+      "20px/400",
+      4
+     ],
+     [
+      "12px/500",
+      4
+     ],
+     [
+      "18px/400",
+      3
+     ],
+     [
+      "11px/300",
+      2
+     ],
+     [
+      "6px/400",
+      1
+     ]
+    ],
+    "textColors": [
+     [
+      "#6f0936",
+      99
+     ],
+     [
+      "#000914",
+      45
+     ],
+     [
+      "#6a6c77",
+      10
+     ],
+     [
+      "#464545",
+      6
+     ],
+     [
+      "#ffffff",
+      3
+     ],
+     [
+      "transparent",
+      2
+     ],
+     [
+      "#000000",
+      1
+     ]
+    ],
+    "bgColorsByCount": [
+     [
+      "#edeee9",
+      65
+     ],
+     [
+      "#fdf6f0",
+      6
+     ],
+     [
+      "#fdfbf8",
+      5
+     ],
+     [
+      "#ffffff",
+      1
+     ],
+     [
+      "#802549",
+      1
+     ]
+    ],
+    "bgColorsByArea": [
+     [
+      "#fdf6f0",
+      5058
+     ],
+     [
+      "#fdfbf8",
+      1306
+     ],
+     [
+      "#802549",
+      4
+     ],
+     [
+      "#edeee9",
+      2
+     ],
+     [
+      "#ffffff",
+      0
+     ]
+    ],
+    "rootCssVars": {
+     "--rc-color": "#040404",
+     "--rc-active-bg": "#efefef",
+     "--rc-active-color": "#000000"
+    },
+    "fontFaces": [
+     "Neue Hass Unica Regular 400 normal loaded",
+     "Neue Hass Unica Medium 500 normal loaded",
+     "Neue Hass Unica Medium 500 italic unloaded",
+     "Neue Hass Unica Bold 700 normal loaded",
+     "Ogg Regular 400 normal loaded",
+     "Ogg Medium 500 normal unloaded",
+     "Rare Script 400 normal loaded",
+     "OpenDyslexic 400 normal unloaded",
+     "FastSans 400 normal unloaded",
+     "Inter 400 normal unloaded",
+     "Inter 500 normal unloaded",
+     "Inter 600 normal unloaded",
+     "Inter 700 normal unloaded",
+     "Open Sans 400 normal loaded",
+     "yotpo-widget-font normal normal loaded",
+     "dk-icons-old normal normal unloaded",
+     "Klarna Headline 700 normal unloaded"
+    ],
+    "buttons": [
+     {
+      "count": 10,
+      "example": "SOLD OUT • $24",
+      "height": 36,
+      "width": 310,
+      "padding": "7px 8px 9px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "1px solid #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 12px 700",
+      "transform": "uppercase",
+      "ls": "4px"
+     },
+     {
+      "count": 3,
+      "example": "SHOP SOFT PINCH",
+      "height": 18,
+      "width": 163,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 10px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 2,
+      "example": "Account",
+      "height": 19,
+      "width": 36,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000914",
+      "border": "0px none #000914",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 2,
+      "example": "SHOP NOW",
+      "height": 15,
+      "width": 93,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 10px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 2,
+      "example": "MATCH ME",
+      "height": 36,
+      "width": 163,
+      "padding": "7px 34px 9px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "1px solid #6f0936 a0.8",
+      "font": "\"Neue Hass Unica Regular\" 10px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 2,
+      "example": "JOIN US",
+      "height": 20,
+      "width": 76,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 11px 300",
+      "transform": "uppercase",
+      "ls": "2.29px"
+     },
+     {
+      "count": 1,
+      "example": "⌃ Shop menu",
+      "height": 20,
+      "width": 25,
+      "padding": "1px 6px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "transparent",
+      "border": "0px none transparent",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "Search",
+      "height": 18,
+      "width": 15,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "TAKE THE QUIZ",
+      "height": 36,
+      "width": 206,
+      "padding": "7px 34px 9px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#ffffff",
+      "border": "1px solid #ffffff",
+      "font": "\"Neue Hass Unica Regular\" 10px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 1,
+      "example": "SCROLL TO TOP",
+      "height": 44,
+      "width": 42,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 1,
+      "example": "Your Privacy Choices",
+      "height": 14,
+      "width": 125,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 11px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "SHOP NOW",
+      "height": 18,
+      "width": 79,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Bold\" 10px 400",
+      "transform": "uppercase",
+      "ls": "3px"
+     }
+    ],
+    "inputs": [
+     {
+      "type": "text",
+      "placeholder": "",
+      "height": 37,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 18px"
+     },
+     {
+      "type": "tel",
+      "placeholder": "",
+      "height": 37,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 18px"
+     }
+    ],
+    "maxWidths": [
+     [
+      "1440px",
+      9
+     ],
+     [
+      "603px",
+      1
+     ],
+     [
+      "979px",
+      1
+     ]
+    ],
+    "header": {
+     "tag": "HEADER",
+     "cls": "header",
+     "height": 62,
+     "top": 0,
+     "position": "fixed",
+     "bg": "#fdfbf8",
+     "zIndex": "135",
+     "positionChain": [
+      "HEADER.header:fixed bg #fdfbf8"
+     ]
+    },
+    "navTopLevel": [
+     "SHOP",
+     "⌃ Shop menu",
+     "SHADE FINDER",
+     "RARE IMPACT",
+     "Account"
+    ],
+    "announcement": [],
+    "sections": [
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702248128647__hero_static_nAzaPQ",
+      "cls": "shopify-section",
+      "top": 60,
+      "height": 810,
+      "bg": "transparent",
+      "innerBg": "transparent",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "The Perfect Gift Starts Here"
+      ],
+      "ctas": [
+       "TAKE THE QUIZ"
+      ],
+      "imgs": 1,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": true,
+      "text": "The Perfect Gift Starts Here Find something they’ll love in just a few steps. TAKE THE QUIZ"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702248128647__home-product-carou",
+      "cls": "shopify-section",
+      "top": 993,
+      "height": 766,
+      "bg": "transparent",
+      "innerBg": "#fdf6f0",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 100px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Bestsellers",
+       "Perfect Strokes Universal Volumizing Mascara",
+       "Brow Harmony Precision Pencil",
+       "Brow Harmony Tinted Flexible Lifting Gel"
+      ],
+      "ctas": [
+       "SHOP NOW",
+       "1336 REVIEWS",
+       "SOLD OUT • $24",
+       "304 REVIEWS",
+       "ADD TO BAG • $19"
+      ],
+      "imgs": 87,
+      "videos": 0,
+      "productLinks": 20,
+      "swiper": true,
+      "text": "Bestsellers SHOP NOW Perfect Strokes Universal Volumizing Mascara 4.7 star rating 1336 REVIEWS SOLD OUT • $24 Soft Blonde Brow Harmony Precision Pencil 4.8 star"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702248128647__home-learn-more",
+      "cls": "shopify-section",
+      "top": 1759,
+      "height": 663,
+      "bg": "transparent",
+      "innerBg": "transparent",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Soft Pinch Liquid Blush"
+      ],
+      "ctas": [
+       "SHOP SOFT PINCH"
+      ],
+      "imgs": 1,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "Soft Pinch Liquid Blush Meet our award-winning bestseller that’s sold every four seconds. Lightweight, layerable, long-lasting—and loved by so many worldwide. G"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702248128647__home-shade-finder",
+      "cls": "shopify-section",
+      "top": 2513,
+      "height": 705,
+      "bg": "transparent",
+      "innerBg": "transparent",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Foundation Shade Finder"
+      ],
+      "ctas": [
+       "MATCH ME"
+      ],
+      "imgs": 3,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "Foundation Shade Finder Find your best shade of True to Myself Natural Matte Longwear Foundation in just 4 simple steps. MATCH ME FAIR LIGHT LIGHT MEDIUM MEDIUM"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702248128647__ugc-module",
+      "cls": "shopify-section",
+      "top": 3318,
+      "height": 848,
+      "bg": "transparent",
+      "innerBg": "transparent",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "This is Your Community"
+      ],
+      "ctas": [
+       "LEARN MORE"
+      ],
+      "imgs": 3,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": true,
+      "text": "This is Your Community Share your #RareRoutine and tag @rarebeauty for a chance to be featured! LEARN MORE"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702248128647__home-shop-by",
+      "cls": "shopify-section",
+      "top": 4404,
+      "height": 956,
+      "bg": "transparent",
+      "innerBg": "#fdf6f0",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Shop by Category",
+       "Eye",
+       "Face",
+       "Bestsellers"
+      ],
+      "ctas": [
+       "Eye",
+       "Face",
+       "Bestsellers"
+      ],
+      "imgs": 6,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": true,
+      "text": "Shop by Category Eye Face Bestsellers"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702248128647__home-split-tout",
+      "cls": "shopify-section",
+      "top": 5602,
+      "height": 808,
+      "bg": "transparent",
+      "innerBg": "transparent",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Make an impact on mental health"
+      ],
+      "ctas": [
+       "LEARN MORE"
+      ],
+      "imgs": 2,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "Make an impact on mental health 1% of Rare Beauty’s annual sales will go directly to the Rare Impact Fund to expand mental health services in underserved commun"
+     }
+    ],
+    "footer": {
+     "bg": "#fdf6f0",
+     "color": "#000914",
+     "height": 646,
+     "columns": [
+      {
+       "heading": null,
+       "links": [
+        "Instagram",
+        "Facebook",
+        "Twitter",
+        "YouTube",
+        "Pinterest"
+       ]
+      },
+      {
+       "heading": "SHOP",
+       "links": [
+        "Face",
+        "Eye",
+        "Lip",
+        "Tools",
+        "Online Only"
+       ]
+      },
+      {
+       "heading": "COMPANY",
+       "links": [
+        "About Us",
+        "Rare Impact",
+        "Made Accessible",
+        "Sustainability",
+        "Store Locator",
+        "Partnerships"
+       ]
+      },
+      {
+       "heading": "CUSTOMER SERVICE",
+       "links": [
+        "Contact Us",
+        "Shipping & Returns",
+        "Start a U.S. Return",
+        "FAQs",
+        "U.S. Gift Card Balance",
+        "Shade Match Live Chat",
+        "Klarna",
+        "Accessibility",
+        "EU Right of Withdrawal"
+       ]
+      },
+      {
+       "heading": "SCROLL TO TOP",
+       "links": [
+        "Privacy Policy",
+        "Terms of Service",
+        "UGC Terms of Service",
+        "CA Notice at Collection"
+       ]
+      }
+     ],
+     "text": "SCROLL TO TOP SIGN UP FOR EMAIL AND/OR TEXTS FOR THE LATEST UPDATES, SPECIAL OFFERS, AND MORE. By entering your email address and clicking “Join Us” you agree to receive marketing email messages from Rare Beauty at the email address provided. Unsubscribe at any time. View our Privacy Policy & Terms of Service. Your Email JOIN US By clicking “join us”, you agree to receive recurring automated marketing text messages (e.g. AI content, cart reminders) from Rare Beauty at the number you provide. Consent not a condition of purchase. We may share info with service providers per our Privacy Policy. R"
+    },
+    "tech": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "lenis": false,
+     "locomotive": false,
+     "swiper": false,
+     "splide": false,
+     "slick": false,
+     "flickity": true,
+     "framer": false,
+     "lottie": false,
+     "three": false,
+     "shopify": true,
+     "shopifyTheme": "{\"name\":\"RareBeauty/SDG: Production 2\",\"id\":97675378823,\"schema_name\":\"SDG Shopify Skeleton\",\"schema_version\":\"1.10.0\",\"theme_store_id\":null,\"role\":\"main\",\"handle\":\"null\",\"style\":{\"id\":null,\"handle\":n",
+     "nextjs": false,
+     "nuxt": false,
+     "react": false,
+     "hydrogen": false,
+     "aos": false,
+     "alpine": false,
+     "jquery": true,
+     "klaviyo": true,
+     "yotpo": true,
+     "okendo": false,
+     "bazaarvoice": false,
+     "powerreviews": false,
+     "judgeme": false,
+     "stamped": false,
+     "algolia": false,
+     "searchspring": true,
+     "constructor": false,
+     "rivo": false,
+     "globale": true,
+     "nosto": false,
+     "rebuy": false
+    },
+    "scriptHosts": [
+     "7ce243a1e1a2.cdn4.forter.com",
+     "cdn.shopify.com",
+     "crossborder-integration.global-e.com",
+     "assets.dailykarma.io",
+     "static.rechargecdn.com",
+     "cdn.attn.tv",
+     "static.klaviyo.com",
+     "staticw2.yotpo.com",
+     "connect.facebook.net",
+     "www.googletagmanager.com",
+     "www.clarity.ms",
+     "90e271ce78bc.cdn4.forter.com",
+     "a.klaviyo.com",
+     "static.narrativ.com",
+     "www.rarebeauty.com",
+     "shop.app",
+     "cdn.506.io",
+     "bsvrn.rarebeauty.com",
+     "studio-assets.cartfulsolutions.com",
+     "googleads.g.doubleclick.net",
+     "static-tracking.klaviyo.com",
+     "mpsnare.iesnare.com",
+     "webservices.global-e.com",
+     "content.verasafe.com",
+     "na-library.klarnaservices.com",
+     "unpkg.com",
+     "cookie-cdn.cookiepro.com",
+     "cdn-4.convertexperiments.com",
+     "cdn.yottaa.com",
+     "tag.lexer.io",
+     "static.shopmy.us",
+     "verasafe.com",
+     "ajax.googleapis.com",
+     "cdn.jsdelivr.net"
+    ],
+    "videos": [],
+    "iframes": [
+     "https://10961336.fls.doubleclick.net/activityi;src=10961336;type=univer;cat=univ",
+     "https://www.rarebeauty.com/web-pixels@d4a53066w2b0955a2p2349baaeme3f4b52d/app/we",
+     "https://www.rarebeauty.com/web-pixels@d4a53066w2b0955a2p2349baaeme3f4b52d/custom"
+    ],
+    "cssAnimations": [],
+    "transitions": [
+     [
+      "opacity 0.3s ease",
+      81
+     ],
+     [
+      "font-size 0.4s ease-in-out",
+      44
+     ],
+     [
+      "background-color, border, color, font-si 0.4s, 0.4s, 0.4s, 0.4s, 0.4s ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out",
+      13
+     ],
+     [
+      "padding 0.4s ease-in-out",
+      10
+     ],
+     [
+      "all 0.4s ease-in-out",
+      10
+     ],
+     [
+      "padding, height 0.4s, 0.4s ease-in-out, ease-in-out",
+      10
+     ],
+     [
+      "color 0.4s ease-in-out",
+      10
+     ],
+     [
+      "opacity, visibility 0.4s, 0.4s ease-in-out, ease-in-out",
+      5
+     ],
+     [
+      "opacity 0.2s ease-in-out",
+      3
+     ],
+     [
+      "left 0.4s ease-in-out",
+      3
+     ],
+     [
+      "transform, -webkit-transform 0.4s, 0.4s ease-in-out, ease-in-out",
+      3
+     ],
+     [
+      "background-color, border-color 0.3s, 0.3s ease-in-out, ease-in-out",
+      2
+     ]
+    ],
+    "marquee": [],
+    "revealAttrs": [
+     "swatch--reveal"
+    ],
+    "ioCount": 2,
+    "productCards": [
+     {
+      "cls": "pi js-pi is-selected pi--full-height",
+      "w": 340,
+      "h": 566,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 1,
+      "imgW": 310,
+      "imgH": 420,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyautosizes lazyloaded"
+      ],
+      "text": "Perfect Strokes Universal Volumizing Mascara 4.7 star rating 1336 REVIEWS SOLD OUT • $24",
+      "buttons": [
+       "SOLD OUT • $24"
+      ],
+      "swatches": 0,
+      "badges": [],
+      "html": 6394,
+      "titleTypo": {
+       "text": "Perfect Strokes Universal Volumizing Mascara",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "$24",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi js-pi is-selected pi--full-height",
+      "w": 340,
+      "h": 566,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 7,
+      "imgW": 310,
+      "imgH": 420,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyautosizes lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "Soft Blonde Brow Harmony Precision Pencil 4.8 star rating 304 REVIEWS ADD TO BAG • $19",
+      "buttons": [
+       "ADD TO BAG • $19"
+      ],
+      "swatches": 21,
+      "badges": [],
+      "html": 13889,
+      "titleTypo": {
+       "text": "Soft Blonde",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "$19",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi js-pi is-selected pi--full-height",
+      "w": 340,
+      "h": 566,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 8,
+      "imgW": 310,
+      "imgH": 420,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyautosizes lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "NEW SHADES Soft Blonde Brow Harmony Tinted Flexible Lifting Gel 4.8 star rating 891 REVIEWS ADD TO BAG • $21",
+      "buttons": [
+       "ADD TO BAG • $21"
+      ],
+      "swatches": 24,
+      "badges": [
+       "NEW SHADES",
+       "NEW SHADES"
+      ],
+      "html": 17487,
+      "titleTypo": {
+       "text": "Soft Blonde",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "$21",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi js-pi pi--full-height",
+      "w": 340,
+      "h": 566,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 17,
+      "imgW": 310,
+      "imgH": 420,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyautosizes lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "Bliss Soft Pinch Liquid Blush 4.8 star rating 5158 REVIEWS +7 More ADD TO BAG • $25",
+      "buttons": [
+       "ADD TO BAG • $25"
+      ],
+      "swatches": 51,
+      "badges": [],
+      "html": 31501,
+      "titleTypo": {
+       "text": "Bliss",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "$25",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     }
+    ],
+    "productGrid": {
+     "display": "block",
+     "cols": "none",
+     "gap": "normal",
+     "rowGap": "normal",
+     "columnGap": "normal",
+     "cls": "flickity-slider"
+    },
+    "accordions": [
+     "⌃ Shop menu",
+     "SHOP"
+    ],
+    "trustPhrases": [
+     "klarna",
+     "returns",
+     "reviews"
+    ],
+    "recoHeadings": [
+     "Bestsellers"
+    ]
+   },
+   "cardHover": {
+    "before": [
+     "IMG|ra-Open-SKU.jpg?format=pjpg&v=1762274172&width=360|1|none|visible|310|",
+     "BUTTON||1|none|visible|310|SOLD OUT •\n$24"
+    ],
+    "after": [
+     "IMG|ra-Open-SKU.jpg?format=pjpg&v=1762274172&width=360|1|none|visible|310|",
+     "BUTTON||1|none|visible|310|SOLD OUT •\n$24"
+    ],
+    "changed": false
+   },
+   "mobile": {
+    "header": {
+     "h": 48
+    },
+    "h1": "30px",
+    "fixed": [
+     {
+      "cls": "header",
+      "top": 0,
+      "h": 48,
+      "text": "Open Navigation Account Rare Beauty Search Items in cart: 0. Toggle Cart 0"
+     },
+     {
+      "cls": "overlay",
+      "top": 0,
+      "h": 844,
+      "text": ""
+     },
+     {
+      "cls": "scroll-to-top js-scroll-to-top",
+      "top": 690,
+      "h": 44,
+      "text": "SCROLL TO TOP"
+     },
+     {
+      "cls": "banner js-global-promo-banner not-visible",
+      "top": 0,
+      "h": 62,
+      "text": "SHOP NOW CLOSE BANNER"
+     },
+     {
+      "cls": "bag bag--mini is-empty",
+      "top": 62,
+      "h": 784,
+      "text": "Your cart is empty."
+     },
+     {
+      "cls": "bag-overlay",
+      "top": 0,
+      "h": 844,
+      "text": ""
+     }
+    ]
+   }
+  },
+  "category": {
+   "url": "https://www.rarebeauty.com/collections/cheek",
+   "status": 200,
+   "finalUrl": "https://www.rarebeauty.com/collections/cheek",
+   "title": "Cheek Makeup | Blushes, Highlighters, Bronzing Sticks",
+   "headerScrolled": {
+    "top": 0,
+    "h": 62,
+    "bg": "rgb(253, 251, 248)",
+    "pos": "fixed",
+    "cls": "header",
+    "color": "rgb(0, 9, 20)"
+   },
+   "headerTop": {
+    "top": 0,
+    "h": 62,
+    "bg": "rgb(253, 251, 248)",
+    "pos": "fixed",
+    "cls": "header",
+    "color": "rgb(0, 9, 20)"
+   },
+   "fixedAfterScroll": [
+    {
+     "tag": "HEADER",
+     "cls": "header",
+     "pos": "fixed",
+     "top": 0,
+     "h": 62,
+     "w": 1440,
+     "text": "SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare Beauty Search Account Items in cart: 0. Toggle Cart 0"
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "scroll-to-top js-scroll-to-top is-active",
+     "pos": "fixed",
+     "top": 804,
+     "h": 44,
+     "w": 1440,
+     "text": "SCROLL TO TOP"
+    },
+    {
+     "tag": "SECTION",
+     "cls": "bag bag--mini is-empty",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 375,
+     "text": "CONTINUE SHOPPING Your cart is empty."
+    },
+    {
+     "tag": "DIV",
+     "cls": "bag__footer",
+     "pos": "sticky",
+     "top": 90,
+     "h": 40,
+     "w": 374,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "bag-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "modal modal--localization js-modal",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "modal-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "nav-menu",
+     "pos": "fixed",
+     "top": 39,
+     "h": 900,
+     "w": 1440,
+     "text": "SHOP SHADE FINDER COMFORT CLUB RARE IMPACT PARTNERSHIPS"
+    },
+    {
+     "tag": "IFRAME",
+     "cls": "",
+     "pos": "fixed",
+     "top": 824,
+     "h": 60,
+     "w": 206,
+     "text": ""
+    }
+   ],
+   "classesAddedOnScroll": [
+    [
+     "lazyloaded",
+     18
+    ],
+    [
+     "is-active",
+     1
+    ]
+   ],
+   "data": {
+    "url": "https://www.rarebeauty.com/collections/cheek",
+    "title": "Cheek Makeup | Blushes, Highlighters, Bronzing Sticks",
+    "typography": {
+     "h1": [
+      {
+       "text": "Cheek",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "30px",
+       "fontWeight": "400",
+       "lineHeight": "34px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      }
+     ],
+     "h2": [],
+     "h3": [
+      {
+       "text": "CATEGORIES",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "14px",
+       "fontWeight": "400",
+       "lineHeight": "19.88px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Soft Pinch Liquid Contour",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Positive Light Liquid Luminizer",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "body": [
+      {
+       "text": "Skip to Main SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare B",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "p": [
+      {
+       "text": "Gentle",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Enlighten",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "NEW SHADES",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "17px",
+       "letterSpacing": "2.4px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "nav": [
+      {
+       "text": "SHOP",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "SHADE FINDER",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "RARE IMPACT",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "button": [
+      {
+       "text": "⌃ Shop menu",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "transparent"
+      },
+      {
+       "text": "Search",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000"
+      },
+      {
+       "text": "Account",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Items in cart: 0. Toggle Cart 0",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "All",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "18px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Fragrance",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "18px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#6f0936"
+      }
+     ],
+     "footerLink": [
+      {
+       "text": "Privacy Policy",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Terms of Service.",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Terms",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      }
+     ],
+     "price": [
+      {
+       "text": "CURRENT PRICE: $30",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "CURRENT PRICE: $30",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "CURRENT PRICE: $28",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "input": []
+    },
+    "largestText": [
+     {
+      "fs": 30,
+      "x": 131,
+      "y": 80,
+      "text": "Cheek",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "30px",
+      "fontWeight": "400",
+      "lineHeight": "34px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#6f0936"
+     },
+     {
+      "fs": 21,
+      "x": 1441,
+      "y": 58,
+      "text": "Your cart is empty.",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "lineHeight": "22px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 18,
+      "x": 302,
+      "y": 2544,
+      "text": "Your Email",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "20.7px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#6f0936"
+     },
+     {
+      "fs": 18,
+      "x": 302,
+      "y": 2744,
+      "text": "Your Mobile #",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "20.7px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#6f0936"
+     },
+     {
+      "fs": 17,
+      "x": 131,
+      "y": 753,
+      "text": "Soft Pinch Liquid Contour",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 17,
+      "x": 531,
+      "y": 753,
+      "text": "Positive Light Liquid Luminizer",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 17,
+      "x": 931,
+      "y": 753,
+      "text": "Soft Pinch Liquid Blush Mini",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 17,
+      "x": 131,
+      "y": 1414,
+      "text": "Soft Pinch Luminous Powder Blush",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 17,
+      "x": 531,
+      "y": 1414,
+      "text": "Selena’s Faves Mini Fragrance & Blush Set",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 17,
+      "x": 931,
+      "y": 1414,
+      "text": "Soft Pinch Liquid Blush",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 17,
+      "x": 131,
+      "y": 2074,
+      "text": "Warm Wishes Effortless Bronzer Stick",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 17,
+      "x": 531,
+      "y": 2074,
+      "text": "Soft Pinch Cheek & Lip Trio",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 17,
+      "x": 931,
+      "y": 2074,
+      "text": "Soft Pinch Matte Bouncy Blush",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 16,
+      "x": -1,
+      "y": -2,
+      "text": "Skip to Main",
+      "fontFamily": "\"Neue Hass Unica Regular\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#464545"
+     }
+    ],
+    "textLeftEdges": [
+     [
+      "752",
+      13
+     ],
+     [
+      "990",
+      10
+     ],
+     [
+      "131",
+      6
+     ],
+     [
+      "292",
+      4
+     ],
+     [
+      "130",
+      3
+     ],
+     [
+      "146",
+      3
+     ]
+    ],
+    "fontFamilies": [
+     [
+      "\"Neue Hass Unica Regular\"",
+      115
+     ],
+     [
+      "\"Ogg Regular\"",
+      15
+     ],
+     [
+      "\"Open Sans\"",
+      9
+     ],
+     [
+      "\"Neue Hass Unica Medium\"",
+      4
+     ],
+     [
+      "\"Neue Hass Unica Bold\"",
+      1
+     ]
+    ],
+    "fontSizeWeight": [
+     [
+      "11px/400",
+      32
+     ],
+     [
+      "12px/700",
+      27
+     ],
+     [
+      "9px/400",
+      15
+     ],
+     [
+      "10px/400",
+      12
+     ],
+     [
+      "16px/400",
+      11
+     ],
+     [
+      "12px/400",
+      11
+     ],
+     [
+      "14px/400",
+      11
+     ],
+     [
+      "17px/400",
+      9
+     ],
+     [
+      "15px/400",
+      5
+     ],
+     [
+      "12px/500",
+      4
+     ],
+     [
+      "18px/400",
+      2
+     ],
+     [
+      "11px/300",
+      2
+     ],
+     [
+      "6px/400",
+      1
+     ],
+     [
+      "30px/400",
+      1
+     ],
+     [
+      "21px/400",
+      1
+     ]
+    ],
+    "textColors": [
+     [
+      "#6f0936",
+      104
+     ],
+     [
+      "#000914",
+      22
+     ],
+     [
+      "#6a6c77",
+      9
+     ],
+     [
+      "#464545",
+      6
+     ],
+     [
+      "transparent",
+      2
+     ],
+     [
+      "#000000",
+      1
+     ]
+    ],
+    "bgColorsByCount": [
+     [
+      "#edeee9",
+      65
+     ],
+     [
+      "#fdfbf8",
+      15
+     ],
+     [
+      "#fdf6f0",
+      4
+     ],
+     [
+      "#ffffff",
+      1
+     ],
+     [
+      "#802549",
+      1
+     ]
+    ],
+    "bgColorsByArea": [
+     [
+      "#fdfbf8",
+      3385
+     ],
+     [
+      "#fdf6f0",
+      2579
+     ],
+     [
+      "#802549",
+      4
+     ],
+     [
+      "#ffffff",
+      0
+     ],
+     [
+      "#edeee9",
+      0
+     ]
+    ],
+    "rootCssVars": {
+     "--rc-color": "#040404",
+     "--rc-active-bg": "#efefef",
+     "--rc-active-color": "#000000"
+    },
+    "fontFaces": [
+     "Neue Hass Unica Regular 400 normal loaded",
+     "Neue Hass Unica Medium 500 normal loaded",
+     "Neue Hass Unica Medium 500 italic unloaded",
+     "Neue Hass Unica Bold 700 normal loaded",
+     "Ogg Regular 400 normal loaded",
+     "Ogg Medium 500 normal unloaded",
+     "Rare Script 400 normal unloaded",
+     "OpenDyslexic 400 normal unloaded",
+     "FastSans 400 normal unloaded",
+     "Inter 400 normal unloaded",
+     "Inter 500 normal unloaded",
+     "Inter 600 normal unloaded",
+     "Inter 700 normal unloaded",
+     "Open Sans 400 normal loaded",
+     "yotpo-widget-font normal normal loaded",
+     "dk-icons-old normal normal unloaded"
+    ],
+    "buttons": [
+     {
+      "count": 9,
+      "example": "ADD TO BAG • CURRENT PRICE: $3",
+      "height": 36,
+      "width": 378,
+      "padding": "7px 8px 9px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "1px solid #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 12px 700",
+      "transform": "uppercase",
+      "ls": "4px"
+     },
+     {
+      "count": 8,
+      "example": "All",
+      "height": 31,
+      "width": 38,
+      "padding": "5px 10px 6px",
+      "radius": "0px",
+      "bg": "#fdfbf8",
+      "color": "#6f0936",
+      "border": "1px solid #6f0936 a0.8",
+      "font": "\"Neue Hass Unica Regular\" 9px 400",
+      "transform": "none",
+      "ls": "2px"
+     },
+     {
+      "count": 2,
+      "example": "Account",
+      "height": 19,
+      "width": 36,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000914",
+      "border": "0px none #000914",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 2,
+      "example": "Filters",
+      "height": 32,
+      "width": 166,
+      "padding": "0px 4px",
+      "radius": "0px",
+      "bg": "#fdfbf8",
+      "color": "#6f0936",
+      "border": "1px solid transparent",
+      "font": "\"Ogg Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 2,
+      "example": "JOIN US",
+      "height": 20,
+      "width": 76,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 11px 300",
+      "transform": "uppercase",
+      "ls": "2.29px"
+     },
+     {
+      "count": 1,
+      "example": "⌃ Shop menu",
+      "height": 20,
+      "width": 25,
+      "padding": "1px 6px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "transparent",
+      "border": "0px none transparent",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "Search",
+      "height": 18,
+      "width": 15,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "2",
+      "height": 17,
+      "width": 17,
+      "padding": "0px",
+      "radius": "50%",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "1px solid transparent",
+      "font": "\"Neue Hass Unica Regular\" 12px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "SCROLL TO TOP",
+      "height": 44,
+      "width": 42,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 1,
+      "example": "Your Privacy Choices",
+      "height": 14,
+      "width": 125,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 11px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "CONTINUE SHOPPING",
+      "height": 48,
+      "width": 374,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "SHOP",
+      "height": 15,
+      "width": 82,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 12px 400",
+      "transform": "uppercase",
+      "ls": "3px"
+     }
+    ],
+    "inputs": [
+     {
+      "type": "text",
+      "placeholder": "",
+      "height": 37,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 18px"
+     },
+     {
+      "type": "tel",
+      "placeholder": "",
+      "height": 37,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 18px"
+     }
+    ],
+    "maxWidths": [
+     [
+      "1440px",
+      4
+     ],
+     [
+      "979px",
+      1
+     ]
+    ],
+    "header": {
+     "tag": "HEADER",
+     "cls": "header",
+     "height": 62,
+     "top": 0,
+     "position": "fixed",
+     "bg": "#fdfbf8",
+     "zIndex": "135",
+     "positionChain": [
+      "HEADER.header:fixed bg #fdfbf8"
+     ]
+    },
+    "navTopLevel": [
+     "SHOP",
+     "⌃ Shop menu",
+     "SHADE FINDER",
+     "RARE IMPACT",
+     "Rare Beauty",
+     "Account"
+    ],
+    "announcement": [],
+    "sections": [
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702248095879__main",
+      "cls": "shopify-section",
+      "top": 60,
+      "height": 2234,
+      "bg": "transparent",
+      "innerBg": "transparent",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Cheek",
+       "CATEGORIES",
+       "Soft Pinch Liquid Contour",
+       "Positive Light Liquid Luminizer"
+      ],
+      "ctas": [
+       "All",
+       "Fragrance",
+       "Face",
+       "Lip",
+       "Eye"
+      ],
+      "imgs": 76,
+      "videos": 0,
+      "productLinks": 18,
+      "swiper": false,
+      "text": "Cheek CATEGORIES All Fragrance Face Lip Eye Body Tools Online Only Filters Sort Gentle Soft Pinch Liquid Contour 4.8 star rating 525 REVIEWS ADD TO BAG • CURREN"
+     }
+    ],
+    "footer": {
+     "bg": "#fdf6f0",
+     "color": "#000914",
+     "height": 646,
+     "columns": [
+      {
+       "heading": null,
+       "links": [
+        "Instagram",
+        "Facebook",
+        "Twitter",
+        "YouTube",
+        "Pinterest"
+       ]
+      },
+      {
+       "heading": "SHOP",
+       "links": [
+        "Face",
+        "Eye",
+        "Lip",
+        "Tools",
+        "Online Only"
+       ]
+      },
+      {
+       "heading": "COMPANY",
+       "links": [
+        "About Us",
+        "Rare Impact",
+        "Made Accessible",
+        "Sustainability",
+        "Store Locator",
+        "Partnerships"
+       ]
+      },
+      {
+       "heading": "CUSTOMER SERVICE",
+       "links": [
+        "Contact Us",
+        "Shipping & Returns",
+        "Start a U.S. Return",
+        "FAQs",
+        "U.S. Gift Card Balance",
+        "Shade Match Live Chat",
+        "Klarna",
+        "Accessibility",
+        "EU Right of Withdrawal"
+       ]
+      },
+      {
+       "heading": "SCROLL TO TOP",
+       "links": [
+        "Privacy Policy",
+        "Terms of Service",
+        "UGC Terms of Service",
+        "CA Notice at Collection"
+       ]
+      }
+     ],
+     "text": "SCROLL TO TOP SIGN UP FOR EMAIL AND/OR TEXTS FOR THE LATEST UPDATES, SPECIAL OFFERS, AND MORE. By entering your email address and clicking “Join Us” you agree to receive marketing email messages from Rare Beauty at the email address provided. Unsubscribe at any time. View our Privacy Policy & Terms of Service. Your Email JOIN US By clicking “join us”, you agree to receive recurring automated marketing text messages (e.g. AI content, cart reminders) from Rare Beauty at the number you provide. Consent not a condition of purchase. We may share info with service providers per our Privacy Policy. R"
+    },
+    "tech": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "lenis": false,
+     "locomotive": false,
+     "swiper": false,
+     "splide": false,
+     "slick": false,
+     "flickity": true,
+     "framer": false,
+     "lottie": false,
+     "three": false,
+     "shopify": true,
+     "shopifyTheme": "{\"name\":\"RareBeauty/SDG: Production 2\",\"id\":97675378823,\"schema_name\":\"SDG Shopify Skeleton\",\"schema_version\":\"1.10.0\",\"theme_store_id\":null,\"role\":\"main\",\"handle\":\"null\",\"style\":{\"id\":null,\"handle\":n",
+     "nextjs": false,
+     "nuxt": false,
+     "react": false,
+     "hydrogen": false,
+     "aos": false,
+     "alpine": false,
+     "jquery": true,
+     "klaviyo": true,
+     "yotpo": true,
+     "okendo": false,
+     "bazaarvoice": false,
+     "powerreviews": false,
+     "judgeme": false,
+     "stamped": false,
+     "algolia": false,
+     "searchspring": true,
+     "constructor": false,
+     "rivo": false,
+     "globale": true,
+     "nosto": false,
+     "rebuy": false
+    },
+    "scriptHosts": [
+     "7ce243a1e1a2.cdn4.forter.com",
+     "cdn.shopify.com",
+     "crossborder-integration.global-e.com",
+     "assets.dailykarma.io",
+     "static.rechargecdn.com",
+     "cdn.attn.tv",
+     "static.klaviyo.com",
+     "www.googletagmanager.com",
+     "www.clarity.ms",
+     "connect.facebook.net",
+     "staticw2.yotpo.com",
+     "static.narrativ.com",
+     "www.rarebeauty.com",
+     "shop.app",
+     "cdn.506.io",
+     "bsvrn.rarebeauty.com",
+     "googleads.g.doubleclick.net",
+     "studio-assets.cartfulsolutions.com",
+     "mpsnare.iesnare.com",
+     "static-tracking.klaviyo.com",
+     "webservices.global-e.com",
+     "content.verasafe.com",
+     "unpkg.com",
+     "cookie-cdn.cookiepro.com",
+     "cdn-4.convertexperiments.com",
+     "cdn.yottaa.com",
+     "tag.lexer.io",
+     "static.shopmy.us",
+     "verasafe.com",
+     "ajax.googleapis.com",
+     "cdn.jsdelivr.net"
+    ],
+    "videos": [],
+    "iframes": [
+     "https://www.rarebeauty.com/web-pixels@d4a53066w2b0955a2p2349baaeme3f4b52d/app/we",
+     "https://www.rarebeauty.com/web-pixels@d4a53066w2b0955a2p2349baaeme3f4b52d/custom",
+     "https://10961336.fls.doubleclick.net/activityi;src=10961336;type=univer;cat=univ",
+     "https://creatives.attn.tv/creatives-dynamic/multiPage/index.html"
+    ],
+    "cssAnimations": [],
+    "transitions": [
+     [
+      "opacity 0.3s ease",
+      76
+     ],
+     [
+      "opacity, visibility 0.4s, 0.4s ease-in-out, ease-in-out",
+      70
+     ],
+     [
+      "font-size 0.4s ease-in-out",
+      24
+     ],
+     [
+      "background-color, border, color, font-si 0.4s, 0.4s, 0.4s, 0.4s, 0.4s ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out",
+      19
+     ],
+     [
+      "all 0.3s ease-in-out",
+      9
+     ],
+     [
+      "padding, height 0.4s, 0.4s ease-in-out, ease-in-out",
+      9
+     ],
+     [
+      "color 0.4s ease-in-out",
+      9
+     ],
+     [
+      "padding 0.4s ease-in-out",
+      5
+     ],
+     [
+      "all 0.4s ease-in-out",
+      3
+     ],
+     [
+      "transform, -webkit-transform 0.4s, 0.4s ease-in-out, ease-in-out",
+      3
+     ],
+     [
+      "all 0.2s ease-in-out",
+      2
+     ],
+     [
+      "background-color, transform, z-index, -w 0.4s, 0.4s, 0.3s, 0.4s ease-in-out, ease-in-out, ease-in-out, ease-in-out",
+      1
+     ]
+    ],
+    "marquee": [],
+    "revealAttrs": [
+     "swatch--reveal"
+    ],
+    "ioCount": 2,
+    "productCards": [
+     {
+      "cls": "pi",
+      "w": 378,
+      "h": 638,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 9,
+      "imgW": 378,
+      "imgH": 512,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyloaded",
+       "lazyautosizes lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "Gentle Soft Pinch Liquid Contour 4.8 star rating 525 REVIEWS ADD TO BAG • CURRENT PRICE: $30",
+      "buttons": [
+       "Gentle",
+       "Mellow",
+       "Solace",
+       "Serene",
+       "Tranquil",
+       "Peaceful"
+      ],
+      "swatches": 22,
+      "badges": [],
+      "html": 9658,
+      "titleTypo": {
+       "text": "Gentle",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "CURRENT PRICE: $30",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi",
+      "w": 378,
+      "h": 638,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 11,
+      "imgW": 378,
+      "imgH": 512,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "Enlighten Positive Light Liquid Luminizer 4.8 star rating 1487 REVIEWS ADD TO BAG • CURRENT PRICE: $28",
+      "buttons": [
+       "Enlighten",
+       "Enchant",
+       "Exhilarate",
+       "Outshine",
+       "Transcend",
+       "Mesmerize"
+      ],
+      "swatches": 31,
+      "badges": [],
+      "html": 11460,
+      "titleTypo": {
+       "text": "Enlighten",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "CURRENT PRICE: $28",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi",
+      "w": 378,
+      "h": 638,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 13,
+      "imgW": 378,
+      "imgH": 512,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "NEW SHADES Intrigue Soft Pinch Liquid Blush Mini 4.8 star rating 931 REVIEWS +4 More ADD TO BAG • CURRENT PRICE: $16",
+      "buttons": [
+       "Intrigue",
+       "Enamored",
+       "Daydream",
+       "Forever",
+       "Charisma",
+       "Hope"
+      ],
+      "swatches": 38,
+      "badges": [
+       "NEW SHADES",
+       "NEW SHADES"
+      ],
+      "html": 12966,
+      "titleTypo": {
+       "text": "Intrigue",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "CURRENT PRICE: $16",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi",
+      "w": 378,
+      "h": 638,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 7,
+      "imgW": 378,
+      "imgH": 512,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "Cheer Soft Pinch Luminous Powder Blush 4.8 star rating 802 REVIEWS ADD TO BAG • CURRENT PRICE: $27",
+      "buttons": [
+       "Cheer",
+       "Hope",
+       "Happy",
+       "Joy",
+       "Love",
+       "Truth"
+      ],
+      "swatches": 19,
+      "badges": [],
+      "html": 8692,
+      "titleTypo": {
+       "text": "Cheer",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "CURRENT PRICE: $27",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     }
+    ],
+    "productGrid": {
+     "display": "list-item",
+     "cols": "none",
+     "gap": "normal",
+     "rowGap": "normal",
+     "columnGap": "normal",
+     "cls": "collection-grid__item collection-grid__item--initial-render"
+    },
+    "accordions": [
+     "⌃ Shop menu",
+     "Sort",
+     "SHOP"
+    ],
+    "trustPhrases": [
+     "klarna",
+     "returns",
+     "reviews"
+    ],
+    "recoHeadings": []
+   },
+   "cardHover": {
+    "before": [
+     "IMG|D-CONTOUR-GENTLE_540x.jpg?v=1762300534&format=pjpg|1|none|visible|378|",
+     "IMG|/files/allure-award-2026.png?v=1888302334103980281|1|none|visible|62|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|hop/files/swatch-gentle.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|hop/files/swatch-mellow.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|hop/files/swatch-solace.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|hop/files/swatch-serene.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|p/files/swatch-tranquil.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|p/files/swatch-peaceful.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|op/files/swatch-sublime.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|378|ADD TO BAG •\nCURRENT"
+    ],
+    "after": [
+     "IMG|D-CONTOUR-GENTLE_540x.jpg?v=1762300534&format=pjpg|1|none|visible|378|",
+     "IMG|-SOFT-PINCH-LIQUID-CONTOUR-GENTLE.jpg?v=1736878048|1|none|visible|378|",
+     "IMG|/files/allure-award-2026.png?v=1888302334103980281|1|none|visible|62|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|hop/files/swatch-gentle.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|hop/files/swatch-mellow.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|hop/files/swatch-solace.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|hop/files/swatch-serene.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|p/files/swatch-tranquil.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|p/files/swatch-peaceful.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|22|",
+     "IMG|op/files/swatch-sublime.png?v=1736803792&width=164|1|matrix(1, 0, 0, 1, -13, -13)|visible|26|",
+     "BUTTON||1|none|visible|378|ADD TO BAG •\nCURRENT"
+    ],
+    "changed": true
+   }
+  },
+  "product": {
+   "url": "https://www.rarebeauty.com/products/soft-pinch-liquid-blush",
+   "status": 200,
+   "finalUrl": "https://www.rarebeauty.com/products/soft-pinch-liquid-blush",
+   "title": "Soft Pinch Liquid Blush | Long-Lasting Dewy & Matte Blushes",
+   "headerScrolled": {
+    "top": 0,
+    "h": 62,
+    "bg": "rgb(253, 251, 248)",
+    "pos": "fixed",
+    "cls": "header",
+    "color": "rgb(0, 9, 20)"
+   },
+   "headerTop": {
+    "top": 0,
+    "h": 62,
+    "bg": "rgb(253, 251, 248)",
+    "pos": "fixed",
+    "cls": "header",
+    "color": "rgb(0, 9, 20)"
+   },
+   "fixedAfterScroll": [
+    {
+     "tag": "HEADER",
+     "cls": "header",
+     "pos": "fixed",
+     "top": 0,
+     "h": 62,
+     "w": 1440,
+     "text": "SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare Beauty Search Account Items in cart: 0. Toggle Cart 0"
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "scroll-to-top js-scroll-to-top",
+     "pos": "fixed",
+     "top": 804,
+     "h": 44,
+     "w": 1440,
+     "text": "SCROLL TO TOP"
+    },
+    {
+     "tag": "SECTION",
+     "cls": "bag bag--mini is-empty",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 375,
+     "text": "CONTINUE SHOPPING Your cart is empty."
+    },
+    {
+     "tag": "DIV",
+     "cls": "bag__footer",
+     "pos": "sticky",
+     "top": 90,
+     "h": 40,
+     "w": 374,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "bag-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "ugc-modal modal js-modal",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": "PREVIOUS NEXT MORE"
+    },
+    {
+     "tag": "DIV",
+     "cls": "modal-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "modal modal--ingredients js-modal",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "modal-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    }
+   ],
+   "classesAddedOnScroll": [
+    [
+     "icon",
+     147
+    ],
+    [
+     "icon--star-filled",
+     105
+    ],
+    [
+     "review-card__detail",
+     63
+    ],
+    [
+     "screenreader",
+     46
+    ],
+    [
+     "review-card__vote-item",
+     42
+    ],
+    [
+     "review-card__vote-count",
+     42
+    ],
+    [
+     "btn-icon",
+     42
+    ],
+    [
+     "pv-reviews-display__reviews-item",
+     21
+    ],
+    [
+     "review-card",
+     21
+    ],
+    [
+     "js-review-card",
+     21
+    ],
+    [
+     "loaded",
+     21
+    ],
+    [
+     "review-card__stars",
+     21
+    ],
+    [
+     "review-card__title",
+     21
+    ],
+    [
+     "review-card__vote-wrapper",
+     21
+    ],
+    [
+     "js-review-card-upvote-count",
+     21
+    ],
+    [
+     "review-card__vote-up-btn",
+     21
+    ],
+    [
+     "js-review-card-upvote-btn",
+     21
+    ],
+    [
+     "icon--thumb-up",
+     21
+    ],
+    [
+     "js-review-card-downvote-count",
+     21
+    ],
+    [
+     "review-card__vote-down-btn",
+     21
+    ]
+   ],
+   "pdp": {
+    "title": {
+     "text": "Soft Pinch Liquid Blush",
+     "box": {
+      "x": 140,
+      "y": 70,
+      "w": 415,
+      "h": 50
+     },
+     "style": {
+      "font": "\"Ogg Regular\" 40px 400",
+      "lh": "50px",
+      "ls": "normal",
+      "tt": "none",
+      "color": "#000914",
+      "bg": "transparent",
+      "radius": "0px",
+      "padding": "0px",
+      "border": "0px none rgb(0, 9, 20)"
+     }
+    },
+    "price": {
+     "text": "$25",
+     "box": {
+      "x": 355,
+      "y": 505,
+      "w": 32,
+      "h": 18
+     },
+     "style": {
+      "font": "\"Neue Hass Unica Regular\" 12px 700",
+      "lh": "18px",
+      "ls": "4px",
+      "tt": "uppercase",
+      "color": "#ffffff",
+      "bg": "transparent",
+      "radius": "0px",
+      "padding": "0px",
+      "border": "0px none rgb(255, 255, 255)"
+     }
+    },
+    "galleryImgs": [
+     {
+      "x": 720,
+      "y": 60,
+      "w": 720,
+      "h": 976,
+      "alt": "Rare Beauty's Soft Pinch Liquid Blush in",
+      "cls": "hide-phone lazyautosizes lazyloaded"
+     },
+     {
+      "x": 720,
+      "y": 60,
+      "w": 720,
+      "h": 976,
+      "alt": "Rare Beauty's Soft Pinch Liquid Blush in",
+      "cls": "hide-phone lazyautosizes lazyloaded"
+     },
+     {
+      "x": 720,
+      "y": 60,
+      "w": 720,
+      "h": 976,
+      "alt": "A swatch of Rare Beauty's Soft Pinch Liq",
+      "cls": "hide-phone lazyautosizes lazyloaded"
+     },
+     {
+      "x": 720,
+      "y": 60,
+      "w": 720,
+      "h": 976,
+      "alt": "Three arms of different skin tones displ",
+      "cls": "hide-phone lazyautosizes lazyloaded"
+     },
+     {
+      "x": 720,
+      "y": 60,
+      "w": 720,
+      "h": 976,
+      "alt": "Three hands with pink blush swatches on ",
+      "cls": "hide-phone lazyautosizes lazyloaded"
+     },
+     {
+      "x": 1350,
+      "y": 181,
+      "w": 61,
+      "h": 61,
+      "alt": "Rare Beauty's Soft Pinch Liquid Blush in",
+      "cls": "lazyautosizes lazyloaded"
+     },
+     {
+      "x": 1350,
+      "y": 251,
+      "w": 61,
+      "h": 61,
+      "alt": "Rare Beauty's Soft Pinch Liquid Blush in",
+      "cls": "lazyautosizes lazyloaded"
+     },
+     {
+      "x": 1350,
+      "y": 321,
+      "w": 61,
+      "h": 61,
+      "alt": "A swatch of Rare Beauty's Soft Pinch Liq",
+      "cls": "lazyautosizes lazyloaded"
+     },
+     {
+      "x": 1350,
+      "y": 391,
+      "w": 61,
+      "h": 61,
+      "alt": "null",
+      "cls": "lazyautosizes lazyloaded"
+     },
+     {
+      "x": 1350,
+      "y": 461,
+      "w": 61,
+      "h": 61,
+      "alt": "null",
+      "cls": "lazyautosizes lazyloaded"
+     },
+     {
+      "x": 1350,
+      "y": 531,
+      "w": 61,
+      "h": 61,
+      "alt": "Three arms of different skin tones displ",
+      "cls": "lazyautosizes lazyloaded"
+     },
+     {
+      "x": 1350,
+      "y": 601,
+      "w": 61,
+      "h": 61,
+      "alt": "Three hands with pink blush swatches on ",
+      "cls": "lazyautosizes lazyloaded"
+     },
+     {
+      "x": 166,
+      "y": 1124,
+      "w": 399,
+      "h": 431,
+      "alt": "A swatch of Rare Beauty blush blends in ",
+      "cls": "lazyautosizes lazyloaded"
+     },
+     {
+      "x": -1367,
+      "y": 107,
+      "w": 45,
+      "h": 45,
+      "alt": "",
+      "cls": ""
+     }
+    ],
+    "galleryBigCount": 6,
+    "thumbCount": 8,
+    "thumbSizes": [
+     {
+      "x": 1350,
+      "y": 181,
+      "w": 61,
+      "h": 61
+     },
+     {
+      "x": 1350,
+      "y": 251,
+      "w": 61,
+      "h": 61
+     },
+     {
+      "x": 1350,
+      "y": 321,
+      "w": 61,
+      "h": 61
+     }
+    ],
+    "galleryContainer": {
+     "cls": "pv-gallery__item js-slide is-first-slide is-selected",
+     "box": {
+      "x": 720,
+      "y": 60,
+      "w": 720,
+      "h": 976
+     },
+     "display": "block",
+     "grid": "none"
+    },
+    "galleryCarousel": true,
+    "galleryVideo": 4,
+    "swatchCount": 67,
+    "swatchExamples": [
+     {
+      "tag": "DIV",
+      "cls": "config__group config__group--shade js-option-group has-multi",
+      "box": {
+       "x": 140,
+       "y": 350,
+       "w": 415,
+       "h": 97
+      },
+      "style": {
+       "font": "\"Neue Hass Unica Regular\" 16px 400",
+       "lh": "18.4px",
+       "ls": "normal",
+       "tt": "none",
+       "color": "#000914",
+       "bg": "transparent",
+       "radius": "0px",
+       "padding": "0px",
+       "border": "0px none rgb(0, 9, 20)"
+      },
+      "text": "SHADE Bliss Nude Pink (Matte)",
+      "aria": null
+     },
+     {
+      "tag": "UL",
+      "cls": "config__options config__options--shade js-option-desktop lis",
+      "box": {
+       "x": 140,
+       "y": 350,
+       "w": 415,
+       "h": 74
+      },
+      "style": {
+       "font": "\"Neue Hass Unica Regular\" 16px 400",
+       "lh": "18.4px",
+       "ls": "normal",
+       "tt": "none",
+       "color": "#000914",
+       "bg": "transparent",
+       "radius": "0px",
+       "padding": "0px 10px 0px 12px",
+       "border": "0px none rgb(0, 9, 20)"
+      },
+      "text": "",
+      "aria": null
+     },
+     {
+      "tag": "LI",
+      "cls": "config__option config__option--shade js-option",
+      "box": {
+       "x": 152,
+       "y": 350,
+       "w": 45,
+       "h": 30
+      },
+      "style": {
+       "font": "\"Neue Hass Unica Regular\" 16px 400",
+       "lh": "18.4px",
+       "ls": "normal",
+       "tt": "none",
+       "color": "#000914",
+       "bg": "transparent",
+       "radius": "0px",
+       "padding": "0px",
+       "border": "0px none rgb(0, 9, 20)"
+      },
+      "text": "",
+      "aria": null
+     },
+     {
+      "tag": "INPUT",
+      "cls": "config__radio js-input",
+      "box": {
+       "x": 151,
+       "y": 349,
+       "w": 1,
+       "h": 1
+      },
+      "style": {
+       "font": "\"Neue Hass Unica Regular\" 16px 400",
+       "lh": "18.4px",
+       "ls": "normal",
+       "tt": "none",
+       "color": "#000000",
+       "bg": "transparent",
+       "radius": "50%",
+       "padding": "0px",
+       "border": "0px none rgb(0, 0, 0)"
+      },
+      "text": "",
+      "aria": null
+     }
+    ],
+    "selects": [],
+    "optionLabels": [
+     "No. Bliss",
+     "No. Bliss",
+     "No.",
+     "Bliss",
+     "SOLD OUT •",
+     "SOLD OUT •"
+    ],
+    "sizeButtons": [],
+    "atc": [
+     {
+      "text": "ADD TO BAG • $25",
+      "box": {
+       "x": 140,
+       "y": 497,
+       "w": 330,
+       "h": 36
+      },
+      "style": {
+       "font": "\"Neue Hass Unica Regular\" 12px 700",
+       "lh": "18px",
+       "ls": "4px",
+       "tt": "uppercase",
+       "color": "#ffffff",
+       "bg": "#6f0936",
+       "radius": "0px",
+       "padding": "7px 70px 9px",
+       "border": "1px solid rgb(111, 9, 54)"
+      }
+     },
+     {
+      "text": "ADD TO BAG • $26",
+      "box": {
+       "x": 937,
+       "y": 3077,
+       "w": 300,
+       "h": 36
+      },
+      "style": {
+       "font": "\"Neue Hass Unica Regular\" 12px 700",
+       "lh": "18px",
+       "ls": "4px",
+       "tt": "uppercase",
+       "color": "#6f0936",
+       "bg": "transparent",
+       "radius": "0px",
+       "padding": "7px 8px 9px",
+       "border": "1px solid rgb(111, 9, 54)"
+      }
+     },
+     {
+      "text": "ADD TO BAG • $25",
+      "box": {
+       "x": 1266,
+       "y": 3077,
+       "w": 300,
+       "h": 36
+      },
+      "style": {
+       "font": "\"Neue Hass Unica Regular\" 12px 700",
+       "lh": "18px",
+       "ls": "4px",
+       "tt": "uppercase",
+       "color": "#6f0936",
+       "bg": "transparent",
+       "radius": "0px",
+       "padding": "7px 8px 9px",
+       "border": "1px solid rgb(111, 9, 54)"
+      }
+     }
+    ],
+    "qty": null,
+    "buyBoxText": "Soft Pinch Liquid Blush 4.8 ★★★★★ 5141 REVIEWS No. Bliss A viral bestseller for a reason. This weightless liquid blush delivers high-impact color with just one dot, blending seamlessly for a pinch-perfect flush that lasts up to 12 hours. SHADE Bliss Nude Pink (Matte) ADD TO BAG • $25 1% of Rare Beauty’s annual sales will support the Rare Impact Fund. LEARN MORE",
+    "paymentMsg": [],
+    "reviewsSummary": [
+     "4.8 ★★★★★ 5141 REVIEWS",
+     "4.8",
+     "★★★★★",
+     "★"
+    ],
+    "headings": [
+     {
+      "t": "No. Bliss",
+      "y": 179
+     },
+     {
+      "t": "Details",
+      "y": 1362
+     },
+     {
+      "t": "Shop the Collection",
+      "y": 2483
+     },
+     {
+      "t": "Soft Pinch Blush Brush",
+      "y": 2997
+     },
+     {
+      "t": "Soft Pinch Lip Oil Stick",
+      "y": 2997
+     },
+     {
+      "t": "Soft Pinch Tinted Lip Oil",
+      "y": 2997
+     },
+     {
+      "t": "Soft Pinch Luminous Powder Blush",
+      "y": 2997
+     },
+     {
+      "t": "Soft Pinch Liquid Blush Mini",
+      "y": 2997
+     },
+     {
+      "t": "What's in it?",
+      "y": 3321
+     },
+     {
+      "t": "How to use",
+      "y": 3488
+     },
+     {
+      "t": "WHY SELENA LOVES IT",
+      "y": 3871
+     },
+     {
+      "t": "“There’s nothing like a soft hint of blush to add dimension ",
+      "y": 3911
+     },
+     {
+      "t": "SELENA GOMEZ",
+      "y": 4207
+     },
+     {
+      "t": "Tips",
+      "y": 4574
+     },
+     {
+      "t": "This is Your Community",
+      "y": 5385
+     },
+     {
+      "t": "You May Also Like",
+      "y": 6094
+     },
+     {
+      "t": "Soft Pinch Blush Brush",
+      "y": 6660
+     },
+     {
+      "t": "Soft Pinch Luminous Powder Blush",
+      "y": 6660
+     },
+     {
+      "t": "Soft Pinch Tinted Lip Oil",
+      "y": 6660
+     },
+     {
+      "t": "Positive Light Silky Touch Highlighter",
+      "y": 6660
+     },
+     {
+      "t": "Always an Optimist Soft Radiance Setting Powder",
+      "y": 6660
+     },
+     {
+      "t": "Reviews & Answers",
+      "y": 6887
+     },
+     {
+      "t": "Your cart is empty.",
+      "y": 58
+     }
+    ]
+   },
+   "stickyATC": [
+    {
+     "cls": "header",
+     "pos": "fixed",
+     "top": 0,
+     "h": 62,
+     "bg": "rgb(253, 251, 248)",
+     "text": "SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare Beauty Search Account Items in cart: 0. Toggle Cart 0"
+    },
+    {
+     "cls": "bag bag--mini is-empty",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "bg": "rgb(253, 246, 240)",
+     "text": "CONTINUE SHOPPING Your cart is empty."
+    }
+   ],
+   "data": {
+    "url": "https://www.rarebeauty.com/products/soft-pinch-liquid-blush",
+    "title": "Soft Pinch Liquid Blush | Long-Lasting Dewy & Matte Blushes",
+    "typography": {
+     "h1": [
+      {
+       "text": "Soft Pinch Liquid Blush",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "40px",
+       "fontWeight": "400",
+       "lineHeight": "50px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "h2": [
+      {
+       "text": "No. Bliss",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "22px",
+       "fontWeight": "400",
+       "lineHeight": "22px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Details",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Shop the Collection",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "What's in it?",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "How to use",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "“There’s nothing like a soft hint of blush to add dimension ",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "65px",
+       "letterSpacing": "0.87px",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "h3": [
+      {
+       "text": "Soft Pinch Blush Brush",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Soft Pinch Lip Oil Stick",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Soft Pinch Tinted Lip Oil",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "body": [
+      {
+       "text": "Skip to Main SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare B",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "p": [
+      {
+       "text": "A viral bestseller for a reason. This weightless liquid blus",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "15px",
+       "fontWeight": "400",
+       "lineHeight": "22px",
+       "letterSpacing": "1px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "1% of Rare Beauty’s annual sales will support the Rare Impac",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "10px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#191919"
+      },
+      {
+       "text": "Cruelty Free",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "1px",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "nav": [
+      {
+       "text": "SHOP",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "SHADE FINDER",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "RARE IMPACT",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "button": [
+      {
+       "text": "⌃ Shop menu",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "transparent"
+      },
+      {
+       "text": "Search",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000"
+      },
+      {
+       "text": "Account",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Items in cart: 0. Toggle Cart 0",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "ADD TO BAG • $25",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "4px",
+       "textTransform": "uppercase",
+       "color": "#ffffff"
+      },
+      {
+       "text": "Play",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000"
+      }
+     ],
+     "footerLink": [
+      {
+       "text": "Privacy Policy",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Terms of Service.",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Terms",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      }
+     ],
+     "price": [
+      {
+       "text": "$25",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "4px",
+       "textTransform": "uppercase",
+       "color": "#ffffff"
+      },
+      {
+       "text": "$25",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "4px",
+       "textTransform": "uppercase",
+       "color": "#ffffff"
+      },
+      {
+       "text": "$26",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "input": []
+    },
+    "largestText": [
+     {
+      "fs": 48,
+      "x": 634,
+      "y": 1362,
+      "text": "Details",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 131,
+      "y": 2483,
+      "text": "Shop the Collection",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 192,
+      "y": 3321,
+      "text": "What's in it?",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 1023,
+      "y": 3488,
+      "text": "How to use",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 388,
+      "y": 3911,
+      "text": "“There’s nothing like a soft hint of blush to add dimension ",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "65px",
+      "letterSpacing": "0.87px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 501,
+      "y": 3910,
+      "text": "soft hint",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "65px",
+      "letterSpacing": "0.87px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 838,
+      "y": 4574,
+      "text": "Tips",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 131,
+      "y": 5385,
+      "text": "This is Your Community",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 278,
+      "y": 5378,
+      "text": "Your",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 131,
+      "y": 6094,
+      "text": "You May Also Like",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 131,
+      "y": 6887,
+      "text": "Reviews & Answers",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 40,
+      "x": 140,
+      "y": 70,
+      "text": "Soft Pinch Liquid Blush",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "lineHeight": "50px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 22,
+      "x": 170,
+      "y": 175,
+      "text": "Bliss",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "lineHeight": "22px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 21,
+      "x": 1441,
+      "y": 58,
+      "text": "Your cart is empty.",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "lineHeight": "22px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     }
+    ],
+    "textLeftEdges": [
+     [
+      "675",
+      19
+     ],
+     [
+      "752",
+      13
+     ],
+     [
+      "990",
+      10
+     ],
+     [
+      "221",
+      8
+     ],
+     [
+      "571",
+      8
+     ],
+     [
+      "921",
+      8
+     ]
+    ],
+    "fontFamilies": [
+     [
+      "\"Neue Hass Unica Regular\"",
+      405
+     ],
+     [
+      "\"Ogg Regular\"",
+      26
+     ],
+     [
+      "\"Open Sans\"",
+      10
+     ],
+     [
+      "\"Neue Hass Unica Bold\"",
+      4
+     ],
+     [
+      "\"Neue Hass Unica Medium\"",
+      4
+     ],
+     [
+      "\"Rare Script\"",
+      3
+     ],
+     [
+      "Calibri, sans-serif",
+      1
+     ]
+    ],
+    "fontSizeWeight": [
+     [
+      "12px/700",
+      108
+     ],
+     [
+      "12px/400",
+      85
+     ],
+     [
+      "11px/400",
+      74
+     ],
+     [
+      "16px/400",
+      57
+     ],
+     [
+      "10px/400",
+      26
+     ],
+     [
+      "14px/700",
+      21
+     ],
+     [
+      "15px/700",
+      18
+     ],
+     [
+      "14px/400",
+      11
+     ],
+     [
+      "48px/400",
+      11
+     ],
+     [
+      "17px/400",
+      10
+     ],
+     [
+      "15px/400",
+      9
+     ],
+     [
+      "9px/400",
+      8
+     ],
+     [
+      "12px/500",
+      4
+     ],
+     [
+      "18px/400",
+      2
+     ],
+     [
+      "11px/300",
+      2
+     ]
+    ],
+    "textColors": [
+     [
+      "#000000",
+      236
+     ],
+     [
+      "#6f0936",
+      119
+     ],
+     [
+      "#000914",
+      77
+     ],
+     [
+      "#6a6c77",
+      10
+     ],
+     [
+      "#464545",
+      6
+     ],
+     [
+      "transparent",
+      2
+     ],
+     [
+      "#ffffff",
+      2
+     ],
+     [
+      "#191919",
+      1
+     ]
+    ],
+    "bgColorsByCount": [
+     [
+      "#edeee9",
+      55
+     ],
+     [
+      "#fdf6f0",
+      27
+     ],
+     [
+      "#fdfbf8",
+      18
+     ],
+     [
+      "#000914",
+      2
+     ],
+     [
+      "#ffffff",
+      1
+     ],
+     [
+      "#6f0936",
+      1
+     ],
+     [
+      "#802549",
+      1
+     ]
+    ],
+    "bgColorsByArea": [
+     [
+      "#fdfbf8",
+      10810
+     ],
+     [
+      "#fdf6f0",
+      9382
+     ],
+     [
+      "#000914",
+      1406
+     ],
+     [
+      "#6f0936",
+      12
+     ],
+     [
+      "#802549",
+      4
+     ],
+     [
+      "#ffffff",
+      0
+     ],
+     [
+      "#edeee9",
+      0
+     ]
+    ],
+    "rootCssVars": {
+     "--rc-color": "#040404",
+     "--rc-active-bg": "#efefef",
+     "--rc-active-color": "#000000"
+    },
+    "fontFaces": [
+     "Neue Hass Unica Regular 400 normal loaded",
+     "Neue Hass Unica Medium 500 normal loaded",
+     "Neue Hass Unica Medium 500 italic unloaded",
+     "Neue Hass Unica Bold 700 normal loaded",
+     "Ogg Regular 400 normal loaded",
+     "Ogg Medium 500 normal unloaded",
+     "Rare Script 400 normal loaded",
+     "OpenDyslexic 400 normal unloaded",
+     "FastSans 400 normal unloaded",
+     "Inter 400 normal unloaded",
+     "Inter 500 normal unloaded",
+     "Inter 600 normal unloaded",
+     "Inter 700 normal unloaded",
+     "Open Sans 400 normal loaded",
+     "yotpo-widget-font normal normal loaded",
+     "dk-icons-old normal normal unloaded",
+     "Klarna Headline 700 normal unloaded"
+    ],
+    "buttons": [
+     {
+      "count": 22,
+      "example": "Search",
+      "height": 18,
+      "width": 15,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 21,
+      "example": "Downvote Review",
+      "height": 16,
+      "width": 15,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 12,
+      "example": "SOLD OUT •",
+      "height": 36,
+      "width": 300,
+      "padding": "7px 8px 9px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "1px solid #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 12px 700",
+      "transform": "uppercase",
+      "ls": "4px"
+     },
+     {
+      "count": 2,
+      "example": "Account",
+      "height": 19,
+      "width": 36,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000914",
+      "border": "0px none #000914",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 2,
+      "example": "Play",
+      "height": 62,
+      "width": 60,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 2,
+      "example": "Show next thumbnail images",
+      "height": 20,
+      "width": 30,
+      "padding": "1px 6px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 2,
+      "example": "MORE",
+      "height": 12,
+      "width": 49,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000914",
+      "border": "0px none #000914",
+      "font": "\"Neue Hass Unica Regular\" 10px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 2,
+      "example": "JOIN US",
+      "height": 20,
+      "width": 76,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 11px 300",
+      "transform": "uppercase",
+      "ls": "2.29px"
+     },
+     {
+      "count": 2,
+      "example": "PREVIOUS",
+      "height": 18,
+      "width": 89,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Bold\" 10px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 1,
+      "example": "⌃ Shop menu",
+      "height": 20,
+      "width": 25,
+      "padding": "1px 6px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "transparent",
+      "border": "0px none transparent",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "ADD TO BAG • $25",
+      "height": 36,
+      "width": 330,
+      "padding": "7px 70px 9px",
+      "radius": "0px",
+      "bg": "#6f0936",
+      "color": "#ffffff",
+      "border": "1px solid #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 12px 700",
+      "transform": "uppercase",
+      "ls": "4px"
+     },
+     {
+      "count": 1,
+      "example": "LEARN MORE",
+      "height": 15,
+      "width": 114,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 10px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     }
+    ],
+    "inputs": [
+     {
+      "type": "text",
+      "placeholder": "",
+      "height": 33,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 16px"
+     },
+     {
+      "type": "text",
+      "placeholder": "",
+      "height": 37,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 18px"
+     },
+     {
+      "type": "tel",
+      "placeholder": "",
+      "height": 37,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 18px"
+     }
+    ],
+    "maxWidths": [
+     [
+      "1440px",
+      10
+     ],
+     [
+      "760px",
+      2
+     ],
+     [
+      "665px",
+      1
+     ],
+     [
+      "1030px",
+      1
+     ],
+     [
+      "979px",
+      1
+     ]
+    ],
+    "header": {
+     "tag": "HEADER",
+     "cls": "header",
+     "height": 62,
+     "top": 0,
+     "position": "fixed",
+     "bg": "#fdfbf8",
+     "zIndex": "135",
+     "positionChain": [
+      "HEADER.header:fixed bg #fdfbf8"
+     ]
+    },
+    "navTopLevel": [
+     "SHOP",
+     "⌃ Shop menu",
+     "SHADE FINDER",
+     "RARE IMPACT",
+     "Rare Beauty",
+     "Account"
+    ],
+    "announcement": [],
+    "sections": [
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702481731719__main",
+      "cls": "shopify-section",
+      "top": 0,
+      "height": 1170,
+      "bg": "transparent",
+      "innerBg": "transparent",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Soft Pinch Liquid Blush",
+       "No. Bliss",
+       "No."
+      ],
+      "ctas": [
+       "4.8 ★★★★★ 5141 REVIEWS",
+       "ADD TO BAG • $25",
+       "LEARN MORE",
+       "Play"
+      ],
+      "imgs": 52,
+      "videos": 2,
+      "productLinks": 0,
+      "swiper": true,
+      "text": "Soft Pinch Liquid Blush 4.8 ★★★★★ 5141 REVIEWS No. Bliss A viral bestseller for a reason. This weightless liquid blush delivers high-impact color with just one "
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702481731719__product_extra_deta",
+      "cls": "shopify-section",
+      "top": 1170,
+      "height": 2537,
+      "bg": "transparent",
+      "innerBg": "#fdfbf8",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Details",
+       "Shop the Collection",
+       "Soft Pinch Blush Brush",
+       "Soft Pinch Lip Oil Stick"
+      ],
+      "ctas": [
+       "SOLD OUT •",
+       "Soft Pinch Blush Brush",
+       "723 REVIEWS",
+       "ADD TO BAG • $26",
+       "Soft Pinch Lip Oil Stick"
+      ],
+      "imgs": 45,
+      "videos": 0,
+      "productLinks": 10,
+      "swiper": true,
+      "text": "Cruelty Free Vegan Paraben Free Dermatologist Tested Suitable for Sensitive Skin Details Airy and lightweight, this liquid formula blends and builds effortlessl"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702481731719__product_quote_tout",
+      "cls": "shopify-section",
+      "top": 3861,
+      "height": 372,
+      "bg": "transparent",
+      "innerBg": "#fdfbf8",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "WHY SELENA LOVES IT",
+       "“There’s nothing like a soft hint of blush to add dimension and color ",
+       "SELENA GOMEZ"
+      ],
+      "ctas": [],
+      "imgs": 0,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "WHY SELENA LOVES IT “There’s nothing like a soft hint of blush to add dimension and color to your look.” SELENA GOMEZ"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702481731719__product_tips",
+      "cls": "shopify-section",
+      "top": 4327,
+      "height": 720,
+      "bg": "transparent",
+      "innerBg": "#fdfbf8",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Tips"
+      ],
+      "ctas": [],
+      "imgs": 0,
+      "videos": 2,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "Tips Apply under foundation for that ultra-natural blushed look that will create an underlining healthy glow."
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702481731719__product_ugc_module",
+      "cls": "shopify-section",
+      "top": 5174,
+      "height": 848,
+      "bg": "transparent",
+      "innerBg": "#fdfbf8",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "This is Your Community"
+      ],
+      "ctas": [
+       "LEARN MORE"
+      ],
+      "imgs": 3,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": true,
+      "text": "This is Your Community Share your #RareRoutine and tag @rarebeauty for a chance to be featured! LEARN MORE"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702481731719__product_recommenda",
+      "cls": "shopify-section",
+      "top": 6122,
+      "height": 791,
+      "bg": "transparent",
+      "innerBg": "#fdfbf8",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "You May Also Like",
+       "Soft Pinch Blush Brush",
+       "Soft Pinch Luminous Powder Blush",
+       "Soft Pinch Tinted Lip Oil"
+      ],
+      "ctas": [
+       "Soft Pinch Blush Brush",
+       "723 REVIEWS",
+       "ADD TO BAG • $26",
+       "802 REVIEWS",
+       "ADD TO BAG • $27"
+      ],
+      "imgs": 30,
+      "videos": 0,
+      "productLinks": 5,
+      "swiper": true,
+      "text": "You May Also Like Soft Pinch Blush Brush 4.9 star rating 723 REVIEWS ADD TO BAG • $26 Cheer Soft Pinch Luminous Powder Blush 4.8 star rating 802 REVIEWS ADD TO "
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702481731719__product_review",
+      "cls": "shopify-section",
+      "top": 6913,
+      "height": 579,
+      "bg": "transparent",
+      "innerBg": "#fdfbf8",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Reviews & Answers",
+       "THIS IS MY GO TO,",
+       "THE BEST AND LONG LASTING!",
+       "LOVE THE WAY IT MAKES"
+      ],
+      "ctas": [
+       "Upvote Review",
+       "Downvote Review"
+      ],
+      "imgs": 0,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": true,
+      "text": "Reviews & Answers Search Reviews Top Rated 5158 results THIS IS MY GO TO, Makayla C. verified buyer 12/06/26 Skin Type: Combination Shade Group: Medium Age Rang"
+     }
+    ],
+    "footer": {
+     "bg": "#fdf6f0",
+     "color": "#000914",
+     "height": 646,
+     "columns": [
+      {
+       "heading": null,
+       "links": [
+        "Instagram",
+        "Facebook",
+        "Twitter",
+        "YouTube",
+        "Pinterest"
+       ]
+      },
+      {
+       "heading": "SHOP",
+       "links": [
+        "Face",
+        "Eye",
+        "Lip",
+        "Tools",
+        "Online Only"
+       ]
+      },
+      {
+       "heading": "COMPANY",
+       "links": [
+        "About Us",
+        "Rare Impact",
+        "Made Accessible",
+        "Sustainability",
+        "Store Locator",
+        "Partnerships"
+       ]
+      },
+      {
+       "heading": "CUSTOMER SERVICE",
+       "links": [
+        "Contact Us",
+        "Shipping & Returns",
+        "Start a U.S. Return",
+        "FAQs",
+        "U.S. Gift Card Balance",
+        "Shade Match Live Chat",
+        "Klarna",
+        "Accessibility",
+        "EU Right of Withdrawal"
+       ]
+      },
+      {
+       "heading": "SCROLL TO TOP",
+       "links": [
+        "Privacy Policy",
+        "Terms of Service",
+        "UGC Terms of Service",
+        "CA Notice at Collection"
+       ]
+      }
+     ],
+     "text": "SCROLL TO TOP SIGN UP FOR EMAIL AND/OR TEXTS FOR THE LATEST UPDATES, SPECIAL OFFERS, AND MORE. By entering your email address and clicking “Join Us” you agree to receive marketing email messages from Rare Beauty at the email address provided. Unsubscribe at any time. View our Privacy Policy & Terms of Service. Your Email JOIN US By clicking “join us”, you agree to receive recurring automated marketing text messages (e.g. AI content, cart reminders) from Rare Beauty at the number you provide. Consent not a condition of purchase. We may share info with service providers per our Privacy Policy. R"
+    },
+    "tech": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "lenis": false,
+     "locomotive": false,
+     "swiper": false,
+     "splide": false,
+     "slick": false,
+     "flickity": true,
+     "framer": false,
+     "lottie": false,
+     "three": false,
+     "shopify": true,
+     "shopifyTheme": "{\"name\":\"RareBeauty/SDG: Production 2\",\"id\":97675378823,\"schema_name\":\"SDG Shopify Skeleton\",\"schema_version\":\"1.10.0\",\"theme_store_id\":null,\"role\":\"main\",\"handle\":\"null\",\"style\":{\"id\":null,\"handle\":n",
+     "nextjs": false,
+     "nuxt": false,
+     "react": false,
+     "hydrogen": false,
+     "aos": false,
+     "alpine": false,
+     "jquery": true,
+     "klaviyo": true,
+     "yotpo": true,
+     "okendo": false,
+     "bazaarvoice": false,
+     "powerreviews": false,
+     "judgeme": false,
+     "stamped": false,
+     "algolia": false,
+     "searchspring": true,
+     "constructor": false,
+     "rivo": false,
+     "globale": true,
+     "nosto": false,
+     "rebuy": false
+    },
+    "scriptHosts": [
+     "7ce243a1e1a2.cdn4.forter.com",
+     "cdn.shopify.com",
+     "crossborder-integration.global-e.com",
+     "assets.dailykarma.io",
+     "static.rechargecdn.com",
+     "cdn.attn.tv",
+     "static.klaviyo.com",
+     "staticw2.yotpo.com",
+     "www.googletagmanager.com",
+     "www.clarity.ms",
+     "connect.facebook.net",
+     "90e271ce78bc.cdn4.forter.com",
+     "a.klaviyo.com",
+     "static.narrativ.com",
+     "www.rarebeauty.com",
+     "shop.app",
+     "bsvrn.rarebeauty.com",
+     "cdn.506.io",
+     "googleads.g.doubleclick.net",
+     "studio-assets.cartfulsolutions.com",
+     "static-tracking.klaviyo.com",
+     "mpsnare.iesnare.com",
+     "webservices.global-e.com",
+     "content.verasafe.com",
+     "na-library.klarnaservices.com",
+     "unpkg.com",
+     "cdn.searchspring.net",
+     "cookie-cdn.cookiepro.com",
+     "cdn-4.convertexperiments.com",
+     "cdn.yottaa.com",
+     "tag.lexer.io",
+     "static.shopmy.us",
+     "verasafe.com",
+     "ajax.googleapis.com",
+     "cdn.jsdelivr.net"
+    ],
+    "videos": [
+     {
+      "autoplay": false,
+      "muted": false,
+      "loop": true,
+      "playsinline": true,
+      "poster": true,
+      "src": "https://www.rarebeauty.com/cdn/shop/videos/c/vp/0671f15375bd4315bea69d798de5501a/0671f15375bd4315bea69d798de5501a.HD-108",
+      "w": 720,
+      "h": 1280,
+      "paused": true
+     },
+     {
+      "autoplay": false,
+      "muted": false,
+      "loop": true,
+      "playsinline": true,
+      "poster": true,
+      "src": "https://www.rarebeauty.com/cdn/shop/videos/c/vp/42f786a11f4d448bb2950e09fed05656/42f786a11f4d448bb2950e09fed05656.HD-108",
+      "w": 720,
+      "h": 976,
+      "paused": true
+     },
+     {
+      "autoplay": true,
+      "muted": true,
+      "loop": true,
+      "playsinline": true,
+      "poster": false,
+      "src": "https://cdn.shopify.com/videos/c/o/v/94a3d39c53c4424ba3dfabd497c6c6bc.mp4",
+      "w": 556,
+      "h": 719,
+      "paused": true
+     },
+     {
+      "autoplay": false,
+      "muted": false,
+      "loop": false,
+      "playsinline": false,
+      "poster": false,
+      "src": "https://cdn.shopify.com/videos/c/o/v/94a3d39c53c4424ba3dfabd497c6c6bc.mp4",
+      "w": 0,
+      "h": 0,
+      "paused": true
+     },
+     {
+      "autoplay": false,
+      "muted": false,
+      "loop": false,
+      "playsinline": false,
+      "poster": false,
+      "src": "https://cdn.shopify.com/videos/c/o/v/94a3d39c53c4424ba3dfabd497c6c6bc.mp4",
+      "w": 947,
+      "h": 720,
+      "paused": true
+     }
+    ],
+    "iframes": [
+     "https://www.rarebeauty.com/web-pixels@d4a53066w2b0955a2p2349baaeme3f4b52d/app/we",
+     "https://www.rarebeauty.com/web-pixels@d4a53066w2b0955a2p2349baaeme3f4b52d/custom",
+     "https://10961336.fls.doubleclick.net/activityi;src=10961336;type=univer;cat=univ",
+     "https://creatives.attn.tv/creatives-dynamic/multiPage/index.html"
+    ],
+    "cssAnimations": [],
+    "transitions": [
+     [
+      "font-size 0.4s ease-in-out",
+      176
+     ],
+     [
+      "opacity 0.3s ease",
+      97
+     ],
+     [
+      "opacity, visibility 0.4s, 0.4s ease-in-out, ease-in-out",
+      76
+     ],
+     [
+      "opacity 0.5s ease-in-out",
+      21
+     ],
+     [
+      "background-color, border, color, font-si 0.4s, 0.4s, 0.4s, 0.4s, 0.4s ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out",
+      13
+     ],
+     [
+      "padding, height 0.4s, 0.4s ease-in-out, ease-in-out",
+      12
+     ],
+     [
+      "padding 0.4s ease-in-out",
+      11
+     ],
+     [
+      "all 0.4s ease-in-out",
+      10
+     ],
+     [
+      "color 0.4s ease-in-out",
+      10
+     ],
+     [
+      "border-color 0.4s ease-in-out",
+      7
+     ],
+     [
+      "opacity 0.4s ease-in-out",
+      4
+     ],
+     [
+      "transform, -webkit-transform 0.4s, 0.4s ease-in-out, ease-in-out",
+      3
+     ]
+    ],
+    "marquee": [],
+    "revealAttrs": [
+     "swatch--reveal"
+    ],
+    "ioCount": 4,
+    "productCards": [
+     {
+      "cls": "pi js-pi pi--full-height",
+      "w": 330,
+      "h": 532,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 1,
+      "imgW": 300,
+      "imgH": 406,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyautosizes lazyloaded"
+      ],
+      "text": "Soft Pinch Blush Brush 4.9 star rating 723 REVIEWS ADD TO BAG • $26",
+      "buttons": [
+       "ADD TO BAG • $26"
+      ],
+      "swatches": 0,
+      "badges": [],
+      "html": 6739,
+      "titleTypo": {
+       "text": "Soft Pinch Blush Brush",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "17px",
+       "fontWeight": "400",
+       "lineHeight": "20px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "$26",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi js-pi pi--full-height",
+      "w": 330,
+      "h": 532,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 9,
+      "imgW": 300,
+      "imgH": 406,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyautosizes lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "Wish Soft Pinch Lip Oil Stick 4.7 star rating 193 REVIEWS ADD TO BAG • $25",
+      "buttons": [
+       "ADD TO BAG • $25"
+      ],
+      "swatches": 27,
+      "badges": [],
+      "html": 17439,
+      "titleTypo": {
+       "text": "Wish",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "$25",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi js-pi pi--full-height",
+      "w": 330,
+      "h": 532,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 9,
+      "imgW": 300,
+      "imgH": 406,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyautosizes lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "Hope Soft Pinch Tinted Lip Oil 4.7 star rating 2269 REVIEWS ADD TO BAG • $24",
+      "buttons": [
+       "ADD TO BAG • $24"
+      ],
+      "swatches": 27,
+      "badges": [],
+      "html": 20486,
+      "titleTypo": {
+       "text": "Hope",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "$24",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     },
+     {
+      "cls": "pi js-pi pi--full-height",
+      "w": 330,
+      "h": 532,
+      "bg": "transparent",
+      "radius": "0px",
+      "border": "0px none rgb(0, 9, 20)",
+      "imgCount": 7,
+      "imgW": 300,
+      "imgH": 406,
+      "imgRatio": "0.738",
+      "imgBoxRatio": "0.738",
+      "imgBg": "transparent",
+      "imgClasses": [
+       "pi__photo js-pi-photo lazyautosizes lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded",
+       "swatch__img lazyloaded"
+      ],
+      "text": "Cheer Soft Pinch Luminous Powder Blush 4.8 star rating 802 REVIEWS ADD TO BAG • $27",
+      "buttons": [
+       "ADD TO BAG • $27"
+      ],
+      "swatches": 21,
+      "badges": [],
+      "html": 21499,
+      "titleTypo": {
+       "text": "Cheer",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "9px",
+       "fontWeight": "400",
+       "lineHeight": "14px",
+       "letterSpacing": "2px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      "priceTypo": {
+       "text": "$27",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "700",
+       "lineHeight": "18px",
+       "letterSpacing": "0.5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     }
+    ],
+    "productGrid": {
+     "display": "block",
+     "cols": "none",
+     "gap": "normal",
+     "rowGap": "normal",
+     "columnGap": "normal",
+     "cls": "flickity-slider"
+    },
+    "accordions": [
+     "⌃ Shop menu",
+     "SHADE Bliss Nude Pink (Matte)",
+     "Top Rated",
+     "SHOP"
+    ],
+    "trustPhrases": [
+     "vegan",
+     "cruelty",
+     "klarna",
+     "returns",
+     "dermatologist",
+     "paraben",
+     "reviews"
+    ],
+    "recoHeadings": [
+     "WHY SELENA LOVES IT",
+     "“There’s nothing like a soft hint of blush to add dimension and color to your look.”",
+     "You May Also Like"
+    ]
+   },
+   "cardHover": {
+    "before": [
+     "IMG|sh-Side-SKU.jpg?format=pjpg&v=1762276047&width=360|1|none|visible|300|",
+     "BUTTON||1|none|visible|300|ADD TO BAG •\n$26"
+    ],
+    "after": [
+     "IMG|sh-Side-SKU.jpg?format=pjpg&v=1762276047&width=360|1|none|visible|300|",
+     "BUTTON||1|none|visible|300|ADD TO BAG •\n$26"
+    ],
+    "changed": false
+   },
+   "mobile": {
+    "header": {
+     "h": 48
+    },
+    "h1": "22px",
+    "fixed": [
+     {
+      "cls": "header",
+      "top": 0,
+      "h": 48,
+      "text": "Open Navigation Account Rare Beauty Search Items in cart: 0. Toggle Cart 0"
+     },
+     {
+      "cls": "overlay",
+      "top": 0,
+      "h": 844,
+      "text": ""
+     },
+     {
+      "cls": "shopify-product-form__wrapper js-product-form-wrapper",
+      "top": 698,
+      "h": 146,
+      "text": "SHADE Bliss Nude Pink (Matte) ADD TO BAG • $25"
+     },
+     {
+      "cls": "scroll-to-top js-scroll-to-top",
+      "top": 573,
+      "h": 44,
+      "text": "SCROLL TO TOP"
+     },
+     {
+      "cls": "banner js-global-promo-banner not-visible",
+      "top": 0,
+      "h": 62,
+      "text": "SHOP NOW CLOSE BANNER"
+     },
+     {
+      "cls": "bag bag--mini is-empty",
+      "top": 62,
+      "h": 784,
+      "text": "Your cart is empty."
+     }
+    ]
+   }
+  },
+  "about": {
+   "url": "https://www.rarebeauty.com/pages/about",
+   "status": 200,
+   "finalUrl": "https://www.rarebeauty.com/pages/about",
+   "title": "About Rare Beauty | Rare Beauty by Selena Gomez",
+   "headerScrolled": {
+    "top": 0,
+    "h": 62,
+    "bg": "rgb(253, 251, 248)",
+    "pos": "fixed",
+    "cls": "header",
+    "color": "rgb(0, 9, 20)"
+   },
+   "headerTop": {
+    "top": 0,
+    "h": 62,
+    "bg": "rgb(253, 251, 248)",
+    "pos": "fixed",
+    "cls": "header",
+    "color": "rgb(0, 9, 20)"
+   },
+   "fixedAfterScroll": [
+    {
+     "tag": "HEADER",
+     "cls": "header",
+     "pos": "fixed",
+     "top": 0,
+     "h": 62,
+     "w": 1440,
+     "text": "SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare Beauty Search Account Items in cart: 0. Toggle Cart 0"
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "scroll-to-top js-scroll-to-top is-active",
+     "pos": "fixed",
+     "top": 804,
+     "h": 44,
+     "w": 1440,
+     "text": "SCROLL TO TOP"
+    },
+    {
+     "tag": "SECTION",
+     "cls": "bag bag--mini is-empty",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 375,
+     "text": "CONTINUE SHOPPING Your cart is empty."
+    },
+    {
+     "tag": "DIV",
+     "cls": "bag__footer",
+     "pos": "sticky",
+     "top": 90,
+     "h": 40,
+     "w": 374,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "bag-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "ASIDE",
+     "cls": "modal modal--localization js-modal",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "modal-overlay",
+     "pos": "fixed",
+     "top": 0,
+     "h": 900,
+     "w": 1440,
+     "text": ""
+    },
+    {
+     "tag": "DIV",
+     "cls": "nav-menu",
+     "pos": "fixed",
+     "top": 39,
+     "h": 900,
+     "w": 1440,
+     "text": "SHOP SHADE FINDER COMFORT CLUB RARE IMPACT PARTNERSHIPS"
+    },
+    {
+     "tag": "IFRAME",
+     "cls": "",
+     "pos": "fixed",
+     "top": 824,
+     "h": 60,
+     "w": 206,
+     "text": ""
+    }
+   ],
+   "classesAddedOnScroll": [
+    [
+     "lazyautosizes",
+     1
+    ],
+    [
+     "lazyloaded",
+     1
+    ],
+    [
+     "is-active",
+     1
+    ]
+   ],
+   "data": {
+    "url": "https://www.rarebeauty.com/pages/about",
+    "title": "About Rare Beauty | Rare Beauty by Selena Gomez",
+    "typography": {
+     "h1": [],
+     "h2": [
+      {
+       "text": "About Us",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#7f2649"
+      },
+      {
+       "text": "A Note From Our Founder",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "“Being rare is about being comfortable with yourself. I've s",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "65px",
+       "letterSpacing": "0.87px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Our Mission",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "48px",
+       "fontWeight": "400",
+       "lineHeight": "53px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "h3": [
+      {
+       "text": "FOUNDER QUOTE",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "3.6px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "SELENA GOMEZ, CA",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "16px",
+       "letterSpacing": "3.6px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Your cart is empty.",
+       "fontFamily": "\"Ogg Regular\"",
+       "fontSize": "21px",
+       "fontWeight": "400",
+       "lineHeight": "22px",
+       "letterSpacing": "0.5px",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "body": [
+      {
+       "text": "Skip to Main SHOP⌃ Shop menu SHADE FINDER RARE IMPACT Rare B",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "p": [
+      {
+       "text": "Rare Beauty is breaking down unrealistic standards of perfec",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "15px",
+       "fontWeight": "400",
+       "lineHeight": "22px",
+       "letterSpacing": "1px",
+       "textTransform": "none",
+       "color": "#7f2649"
+      },
+      {
+       "text": "I think Rare Beauty can be more than a beauty brand—it can m",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "15px",
+       "fontWeight": "400",
+       "lineHeight": "22px",
+       "letterSpacing": "1px",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "We are on a mission to help everyone celebrate their individ",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "15px",
+       "fontWeight": "400",
+       "lineHeight": "22px",
+       "letterSpacing": "1px",
+       "textTransform": "none",
+       "color": "#000914"
+      }
+     ],
+     "nav": [
+      {
+       "text": "SHOP",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "SHADE FINDER",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "RARE IMPACT",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "12px",
+       "fontWeight": "400",
+       "lineHeight": "15px",
+       "letterSpacing": "3px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "button": [
+      {
+       "text": "⌃ Shop menu",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "transparent"
+      },
+      {
+       "text": "Search",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000000"
+      },
+      {
+       "text": "Account",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "Items in cart: 0. Toggle Cart 0",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18.4px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#000914"
+      },
+      {
+       "text": "SCROLL TO TOP",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "lineHeight": "18px",
+       "letterSpacing": "5px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      },
+      {
+       "text": "JOIN US",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "300",
+       "lineHeight": "20.02px",
+       "letterSpacing": "2.29px",
+       "textTransform": "uppercase",
+       "color": "#6f0936"
+      }
+     ],
+     "footerLink": [
+      {
+       "text": "Privacy Policy",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Terms of Service.",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      },
+      {
+       "text": "Terms",
+       "fontFamily": "\"Neue Hass Unica Regular\"",
+       "fontSize": "11px",
+       "fontWeight": "400",
+       "lineHeight": "13px",
+       "letterSpacing": "normal",
+       "textTransform": "none",
+       "color": "#6f0936"
+      }
+     ],
+     "price": [],
+     "input": []
+    },
+    "largestText": [
+     {
+      "fs": 48,
+      "x": 269,
+      "y": 221,
+      "text": "About Us",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#7f2649"
+     },
+     {
+      "fs": 48,
+      "x": 813,
+      "y": 960,
+      "text": "A Note From Our Founder",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 904,
+      "y": 1006,
+      "text": "Founder",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 388,
+      "y": 1596,
+      "text": "“Being rare is about being comfortable with yourself. I've s",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "65px",
+      "letterSpacing": "0.87px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 429,
+      "y": 1660,
+      "text": "comfortable",
+      "fontFamily": "\"Rare Script\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "65px",
+      "letterSpacing": "0.87px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 48,
+      "x": 645,
+      "y": 2303,
+      "text": "Our Mission",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "53px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 21,
+      "x": 1441,
+      "y": 58,
+      "text": "Your cart is empty.",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "lineHeight": "22px",
+      "letterSpacing": "0.5px",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 18,
+      "x": 302,
+      "y": 3089,
+      "text": "Your Email",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "20.7px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#6f0936"
+     },
+     {
+      "fs": 18,
+      "x": 302,
+      "y": 3289,
+      "text": "Your Mobile #",
+      "fontFamily": "\"Ogg Regular\"",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "20.7px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#6f0936"
+     },
+     {
+      "fs": 16,
+      "x": -1,
+      "y": -2,
+      "text": "Skip to Main",
+      "fontFamily": "\"Neue Hass Unica Regular\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#464545"
+     },
+     {
+      "fs": 16,
+      "x": 109,
+      "y": 43,
+      "text": "Shop menu",
+      "fontFamily": "\"Neue Hass Unica Regular\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "transparent"
+     },
+     {
+      "fs": 16,
+      "x": 1267,
+      "y": 38,
+      "text": "Search",
+      "fontFamily": "\"Neue Hass Unica Regular\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000000"
+     },
+     {
+      "fs": 16,
+      "x": 1329,
+      "y": 27,
+      "text": "Account",
+      "fontFamily": "\"Neue Hass Unica Regular\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     },
+     {
+      "fs": 16,
+      "x": 1346,
+      "y": 27,
+      "text": "Items in cart: 0. Toggle Cart",
+      "fontFamily": "\"Neue Hass Unica Regular\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "#000914"
+     }
+    ],
+    "textLeftEdges": [
+     [
+      "752",
+      13
+     ],
+     [
+      "990",
+      10
+     ],
+     [
+      "292",
+      4
+     ],
+     [
+      "388",
+      3
+     ],
+     [
+      "767",
+      3
+     ],
+     [
+      "269",
+      2
+     ]
+    ],
+    "fontFamilies": [
+     [
+      "\"Neue Hass Unica Regular\"",
+      63
+     ],
+     [
+      "\"Ogg Regular\"",
+      7
+     ],
+     [
+      "\"Neue Hass Unica Medium\"",
+      4
+     ],
+     [
+      "\"Rare Script\"",
+      2
+     ],
+     [
+      "\"Neue Hass Unica Bold\"",
+      1
+     ]
+    ],
+    "fontSizeWeight": [
+     [
+      "11px/400",
+      32
+     ],
+     [
+      "12px/400",
+      10
+     ],
+     [
+      "16px/400",
+      9
+     ],
+     [
+      "15px/400",
+      8
+     ],
+     [
+      "48px/400",
+      6
+     ],
+     [
+      "12px/500",
+      4
+     ],
+     [
+      "18px/400",
+      2
+     ],
+     [
+      "11px/300",
+      2
+     ],
+     [
+      "14px/400",
+      1
+     ],
+     [
+      "6px/400",
+      1
+     ],
+     [
+      "10px/400",
+      1
+     ],
+     [
+      "21px/400",
+      1
+     ]
+    ],
+    "textColors": [
+     [
+      "#6f0936",
+      53
+     ],
+     [
+      "#000914",
+      13
+     ],
+     [
+      "#464545",
+      6
+     ],
+     [
+      "transparent",
+      2
+     ],
+     [
+      "#7f2649",
+      2
+     ],
+     [
+      "#000000",
+      1
+     ]
+    ],
+    "bgColorsByCount": [
+     [
+      "#fdf6f0",
+      4
+     ],
+     [
+      "#fdfbf7",
+      3
+     ],
+     [
+      "#fdfbf8",
+      2
+     ],
+     [
+      "#ffffff",
+      1
+     ],
+     [
+      "#802549",
+      1
+     ]
+    ],
+    "bgColorsByArea": [
+     [
+      "#fdfbf7",
+      2948
+     ],
+     [
+      "#fdf6f0",
+      2579
+     ],
+     [
+      "#fdfbf8",
+      141
+     ],
+     [
+      "#802549",
+      4
+     ],
+     [
+      "#ffffff",
+      0
+     ]
+    ],
+    "rootCssVars": {
+     "--rc-color": "#040404",
+     "--rc-active-bg": "#efefef",
+     "--rc-active-color": "#000000"
+    },
+    "fontFaces": [
+     "Neue Hass Unica Regular 400 normal loaded",
+     "Neue Hass Unica Medium 500 normal loaded",
+     "Neue Hass Unica Medium 500 italic unloaded",
+     "Neue Hass Unica Bold 700 normal loaded",
+     "Ogg Regular 400 normal loaded",
+     "Ogg Medium 500 normal unloaded",
+     "Rare Script 400 normal loaded",
+     "OpenDyslexic 400 normal unloaded",
+     "FastSans 400 normal unloaded",
+     "Inter 400 normal unloaded",
+     "Inter 500 normal unloaded",
+     "Inter 600 normal unloaded",
+     "Inter 700 normal unloaded",
+     "dk-icons-old normal normal unloaded",
+     "Klarna Headline 700 normal unloaded"
+    ],
+    "buttons": [
+     {
+      "count": 2,
+      "example": "Account",
+      "height": 19,
+      "width": 36,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000914",
+      "border": "0px none #000914",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 2,
+      "example": "JOIN US",
+      "height": 20,
+      "width": 76,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 11px 300",
+      "transform": "uppercase",
+      "ls": "2.29px"
+     },
+     {
+      "count": 1,
+      "example": "⌃ Shop menu",
+      "height": 20,
+      "width": 25,
+      "padding": "1px 6px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "transparent",
+      "border": "0px none transparent",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "Search",
+      "height": 18,
+      "width": 15,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "SCROLL TO TOP",
+      "height": 44,
+      "width": 42,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "uppercase",
+      "ls": "5px"
+     },
+     {
+      "count": 1,
+      "example": "Your Privacy Choices",
+      "height": 14,
+      "width": 125,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 11px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "CONTINUE SHOPPING",
+      "height": 48,
+      "width": 374,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#000000",
+      "border": "0px none #000000",
+      "font": "\"Neue Hass Unica Regular\" 16px 400",
+      "transform": "none",
+      "ls": "normal"
+     },
+     {
+      "count": 1,
+      "example": "SHOP",
+      "height": 15,
+      "width": 82,
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "transparent",
+      "color": "#6f0936",
+      "border": "0px none #6f0936",
+      "font": "\"Neue Hass Unica Regular\" 12px 400",
+      "transform": "uppercase",
+      "ls": "3px"
+     }
+    ],
+    "inputs": [
+     {
+      "type": "text",
+      "placeholder": "",
+      "height": 37,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 18px"
+     },
+     {
+      "type": "tel",
+      "placeholder": "",
+      "height": 37,
+      "radius": "0px",
+      "border": "",
+      "bg": "transparent",
+      "font": "\"Ogg Regular\" 18px"
+     }
+    ],
+    "maxWidths": [
+     [
+      "1440px",
+      10
+     ],
+     [
+      "665px",
+      1
+     ],
+     [
+      "979px",
+      1
+     ]
+    ],
+    "header": {
+     "tag": "HEADER",
+     "cls": "header",
+     "height": 62,
+     "top": 0,
+     "position": "fixed",
+     "bg": "#fdfbf8",
+     "zIndex": "135",
+     "positionChain": [
+      "HEADER.header:fixed bg #fdfbf8"
+     ]
+    },
+    "navTopLevel": [
+     "SHOP",
+     "⌃ Shop menu",
+     "SHADE FINDER",
+     "RARE IMPACT",
+     "Rare Beauty",
+     "Account"
+    ],
+    "announcement": [],
+    "sections": [
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702302228615__about-split-tout-m",
+      "cls": "shopify-section",
+      "top": 60,
+      "height": 497,
+      "bg": "transparent",
+      "innerBg": "#fdfbf7",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "About Us"
+      ],
+      "ctas": [],
+      "imgs": 2,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "About Us Rare Beauty is breaking down unrealistic standards of perfection. ​ This is makeup made to feel good in, without hiding what makes you unique—because R"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702302228615__about-split-tout",
+      "cls": "shopify-section",
+      "top": 557,
+      "height": 830,
+      "bg": "transparent",
+      "innerBg": "#fdfbf7",
+      "padding": "0px / 0px",
+      "innerPadding": "117px / 41px",
+      "margin": "0px / 0px",
+      "headings": [
+       "A Note From Our Founder"
+      ],
+      "ctas": [],
+      "imgs": 2,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "A Note From Our Founder I think Rare Beauty can be more than a beauty brand—it can make an impact. I want us all to stop comparing ourselves to each other and j"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702302228615__about-quote-tout",
+      "cls": "shopify-section",
+      "top": 1387,
+      "height": 732,
+      "bg": "transparent",
+      "innerBg": "transparent",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 0px",
+      "margin": "0px / 0px",
+      "headings": [
+       "FOUNDER QUOTE",
+       "“Being rare is about being comfortable with yourself. I've stopped try",
+       "SELENA GOMEZ, CA"
+      ],
+      "ctas": [],
+      "imgs": 0,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "FOUNDER QUOTE “Being rare is about being comfortable with yourself. I've stopped trying to be perfect. I just want to be me.” SELENA GOMEZ, CA"
+     },
+     {
+      "tag": "DIV",
+      "id": "shopify-section-template--15702302228615__about-split-tout-t",
+      "cls": "shopify-section split-tout-two",
+      "top": 2119,
+      "height": 720,
+      "bg": "transparent",
+      "innerBg": "#fdfbf7",
+      "padding": "0px / 0px",
+      "innerPadding": "0px / 78px",
+      "margin": "0px / 0px",
+      "headings": [
+       "Our Mission"
+      ],
+      "ctas": [],
+      "imgs": 2,
+      "videos": 0,
+      "productLinks": 0,
+      "swiper": false,
+      "text": "Our Mission We are on a mission to help everyone celebrate their individuality by redefining what beautiful means. We want to promote self-acceptance and give p"
+     }
+    ],
+    "footer": {
+     "bg": "#fdf6f0",
+     "color": "#000914",
+     "height": 646,
+     "columns": [
+      {
+       "heading": null,
+       "links": [
+        "Instagram",
+        "Facebook",
+        "Twitter",
+        "YouTube",
+        "Pinterest"
+       ]
+      },
+      {
+       "heading": "SHOP",
+       "links": [
+        "Face",
+        "Eye",
+        "Lip",
+        "Tools",
+        "Online Only"
+       ]
+      },
+      {
+       "heading": "COMPANY",
+       "links": [
+        "About Us",
+        "Rare Impact",
+        "Made Accessible",
+        "Sustainability",
+        "Store Locator",
+        "Partnerships"
+       ]
+      },
+      {
+       "heading": "CUSTOMER SERVICE",
+       "links": [
+        "Contact Us",
+        "Shipping & Returns",
+        "Start a U.S. Return",
+        "FAQs",
+        "U.S. Gift Card Balance",
+        "Shade Match Live Chat",
+        "Klarna",
+        "Accessibility",
+        "EU Right of Withdrawal"
+       ]
+      },
+      {
+       "heading": "SCROLL TO TOP",
+       "links": [
+        "Privacy Policy",
+        "Terms of Service",
+        "UGC Terms of Service",
+        "CA Notice at Collection"
+       ]
+      }
+     ],
+     "text": "SCROLL TO TOP SIGN UP FOR EMAIL AND/OR TEXTS FOR THE LATEST UPDATES, SPECIAL OFFERS, AND MORE. By entering your email address and clicking “Join Us” you agree to receive marketing email messages from Rare Beauty at the email address provided. Unsubscribe at any time. View our Privacy Policy & Terms of Service. Your Email JOIN US By clicking “join us”, you agree to receive recurring automated marketing text messages (e.g. AI content, cart reminders) from Rare Beauty at the number you provide. Consent not a condition of purchase. We may share info with service providers per our Privacy Policy. R"
+    },
+    "tech": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "lenis": false,
+     "locomotive": false,
+     "swiper": false,
+     "splide": false,
+     "slick": false,
+     "flickity": true,
+     "framer": false,
+     "lottie": false,
+     "three": false,
+     "shopify": true,
+     "shopifyTheme": "{\"name\":\"RareBeauty/SDG: Production 2\",\"id\":97675378823,\"schema_name\":\"SDG Shopify Skeleton\",\"schema_version\":\"1.10.0\",\"theme_store_id\":null,\"role\":\"main\",\"handle\":\"null\",\"style\":{\"id\":null,\"handle\":n",
+     "nextjs": false,
+     "nuxt": false,
+     "react": false,
+     "hydrogen": false,
+     "aos": false,
+     "alpine": false,
+     "jquery": true,
+     "klaviyo": true,
+     "yotpo": true,
+     "okendo": false,
+     "bazaarvoice": false,
+     "powerreviews": false,
+     "judgeme": false,
+     "stamped": false,
+     "algolia": false,
+     "searchspring": true,
+     "constructor": false,
+     "rivo": false,
+     "globale": true,
+     "nosto": false,
+     "rebuy": false
+    },
+    "scriptHosts": [
+     "7ce243a1e1a2.cdn4.forter.com",
+     "cdn.shopify.com",
+     "crossborder-integration.global-e.com",
+     "assets.dailykarma.io",
+     "static.rechargecdn.com",
+     "cdn.attn.tv",
+     "static.klaviyo.com",
+     "www.googletagmanager.com",
+     "www.clarity.ms",
+     "connect.facebook.net",
+     "90e271ce78bc.cdn4.forter.com",
+     "a.klaviyo.com",
+     "static.narrativ.com",
+     "www.rarebeauty.com",
+     "shop.app",
+     "cdn.506.io",
+     "bsvrn.rarebeauty.com",
+     "googleads.g.doubleclick.net",
+     "studio-assets.cartfulsolutions.com",
+     "static-tracking.klaviyo.com",
+     "webservices.global-e.com",
+     "content.verasafe.com",
+     "na-library.klarnaservices.com",
+     "unpkg.com",
+     "cookie-cdn.cookiepro.com",
+     "cdn-4.convertexperiments.com",
+     "cdn.yottaa.com",
+     "tag.lexer.io",
+     "static.shopmy.us",
+     "verasafe.com",
+     "ajax.googleapis.com",
+     "cdn.jsdelivr.net"
+    ],
+    "videos": [],
+    "iframes": [
+     "https://www.rarebeauty.com/web-pixels@d4a53066w2b0955a2p2349baaeme3f4b52d/app/we",
+     "https://www.rarebeauty.com/web-pixels@d4a53066w2b0955a2p2349baaeme3f4b52d/custom",
+     "https://10961336.fls.doubleclick.net/activityi;src=10961336;type=univer;cat=univ",
+     "https://creatives.attn.tv/creatives-dynamic/multiPage/index.html"
+    ],
+    "cssAnimations": [],
+    "transitions": [
+     [
+      "font-size 0.4s ease-in-out",
+      15
+     ],
+     [
+      "padding 0.4s ease-in-out",
+      9
+     ],
+     [
+      "opacity, visibility 0.4s, 0.4s ease-in-out, ease-in-out",
+      5
+     ],
+     [
+      "opacity 0.3s ease",
+      3
+     ],
+     [
+      "transform, -webkit-transform 0.4s, 0.4s ease-in-out, ease-in-out",
+      3
+     ],
+     [
+      "all 0.4s ease-in-out",
+      2
+     ],
+     [
+      "all 0.2s ease-in-out",
+      2
+     ],
+     [
+      "background-color, transform, z-index, -w 0.4s, 0.4s, 0.3s, 0.4s ease-in-out, ease-in-out, ease-in-out, ease-in-out",
+      1
+     ],
+     [
+      "opacity, transform, bottom 0.2s, 0.2s, 0.4s ease, ease, ease-in-out",
+      1
+     ],
+     [
+      "opacity 0.5s ease",
+      1
+     ]
+    ],
+    "marquee": [],
+    "revealAttrs": [],
+    "ioCount": 2,
+    "productCards": [],
+    "accordions": [
+     "⌃ Shop menu",
+     "SHOP"
+    ],
+    "trustPhrases": [
+     "klarna",
+     "returns"
+    ],
+    "recoHeadings": []
+   }
+  }
+ },
+ "shopMenu": {
+  "trigger": "SHOP (hover/aria toggle #mobileNavAcc-1)",
+  "items": [
+   "Shop All",
+   "New",
+   "Bestsellers",
+   "Fragrance",
+   "Face",
+   "Eye",
+   "Lip",
+   "Body",
+   "Tools",
+   "Online Only"
+  ],
+  "structure": "each item = thumbnail image (img.nav__image) + label; headless hover did not open the panel so no screenshot",
+  "secondaryNav": [
+   "SHOP",
+   "SHADE FINDER",
+   "COMFORT CLUB",
+   "RARE IMPACT",
+   "PARTNERSHIPS"
+  ]
+ },
+ "promoBar": {
+  "text": "FREE STANDARD SHIPPING W/ $50 ORDER. SHOP NOW",
+  "height": 47,
+  "bg": "#fdf6f0",
+  "behaviour": "fixed, slides in after load, closable X; screenshot home-promobar.jpg"
+ }
+}

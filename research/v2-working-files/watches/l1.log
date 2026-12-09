@@ -1,0 +1,6 @@
+GOTO ERR page.goto: Timeout 60000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.longines.com/en-us/watches/master/master-collection", waiting until "domcontentloaded"[22m
+
+{"mode":"d","title":"Longines Master Collection | Elegant Watches | LONGINES US","final":"https://www.longines.com/en-us/watches/master/master-collection","text":"Skip to main content Accessibility settings United States Open Search Go to Store Go to My Account Go to Cart WATCHES SUGGESTIONS STRAPS SERVICES OUR UNIVERSE Watches Master MASTER COLLECTION MASTER COLLECTION CHRONOGRAPH MASTER COLLECTION MOONPHASE THE LONGINES MASTER COLLECTION GMT MASTER COLLECTI"}
+imgs 420

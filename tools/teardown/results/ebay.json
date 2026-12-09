@@ -1,0 +1,265 @@
+{
+ "key": "ebay",
+ "robotsGroup": "claude-user",
+ "when": "2026-12-06T15:04:16.598Z",
+ "homeAllowed": {
+  "ok": true,
+  "rule": null
+ },
+ "desktop": {
+  "label": "home-desktop",
+  "url": "https://www.ebay.com/",
+  "ok": true,
+  "status": 403,
+  "headers": {
+   "cache-control": "no-cache, no-store, must-revalidate",
+   "server": "AkamaiGHost",
+   "set-cookie": "bm_s,bm_so",
+   "strict-transport-security": "max-age=31536000",
+   "x-cdn": "Akamai"
+  },
+  "wallLoadMs": 933,
+  "finalUrl": "https://www.ebay.com/",
+  "perf": {
+   "ttfb": 620,
+   "dcl": 639,
+   "load": 928,
+   "fcp": 648,
+   "lcp": 956,
+   "lcpEl": "DIV.error-header",
+   "cls": 0,
+   "htmlTransfer": 2040,
+   "htmlDecoded": 1740,
+   "resByInitiator": {
+    "css": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 2,
+   "kb": 146
+  },
+  "shot": "ebay-home-desktop.png",
+  "aboveFold": "SORRY Something went wrong on our end 0.4e0ec617.1796569457.1b41f5d1 Please go back and try again. Copyright © 1995-2026 eBay Inc. All Rights Reserved.",
+  "analysis": {
+   "title": "Error Page | eBay",
+   "url": "https://www.ebay.com/",
+   "lang": "en",
+   "dir": "",
+   "tech": [],
+   "scriptHosts": [],
+   "meta": {
+    "viewport": "width=device-width,initial-scale=1"
+   },
+   "ldjson": [],
+   "preconnect": [],
+   "preload": [],
+   "fonts": [
+    [
+     "Market Sans",
+     117
+    ],
+    [
+     "monospace",
+     30
+    ]
+   ],
+   "loadedFonts": [],
+   "textColors": [
+    [
+     "rgb(51, 51, 51)",
+     60
+    ],
+    [
+     "rgb(112, 112, 112)",
+     57
+    ],
+    [
+     "rgb(229, 50, 56)",
+     30
+    ]
+   ],
+   "bgColors": [],
+   "ctas": [],
+   "search": [],
+   "navLinks": [],
+   "sections": [
+    {
+     "top": 40,
+     "h": 520,
+     "tag": "div",
+     "cls": "status--container",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 610,
+     "h": 82,
+     "tag": "footer",
+     "cls": "#glbfooter ",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    }
+   ],
+   "docHeight": 900,
+   "domNodes": 21,
+   "imgCount": 0,
+   "lazyImgs": 0,
+   "bodyTextSample": "SORRY Something went wrong on our end 0.4e0ec617.1796569457.1b41f5d1 Please go back and try again. Copyright © 1995-2026 eBay Inc. All Rights Reserved."
+  },
+  "netTotal": {
+   "reqs": 2,
+   "kb": 146,
+   "byType": {
+    "Document": 1,
+    "Image": 1
+   },
+   "kbByType": {
+    "Document": 3,
+    "Image": 142
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "secureir.ebaystatic.com",
+     1
+    ]
+   ]
+  }
+ },
+ "mobile": {
+  "label": "home-mobile",
+  "url": "https://www.ebay.com/",
+  "ok": true,
+  "status": 403,
+  "headers": {
+   "cache-control": "no-cache, no-store, must-revalidate",
+   "server": "AkamaiGHost",
+   "set-cookie": "bm_s,bm_so",
+   "strict-transport-security": "max-age=31536000",
+   "x-cdn": "Akamai"
+  },
+  "wallLoadMs": 139,
+  "finalUrl": "https://www.ebay.com/",
+  "perf": {
+   "ttfb": 89,
+   "dcl": 98,
+   "load": 136,
+   "fcp": 108,
+   "lcp": 160,
+   "lcpEl": "DIV.error-header",
+   "cls": 0,
+   "htmlTransfer": 2040,
+   "htmlDecoded": 1740,
+   "resByInitiator": {
+    "css": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 2,
+   "kb": 146
+  },
+  "shot": "ebay-home-mobile.png",
+  "aboveFold": "SORRY Something went wrong on our end 0.4e0ec617.1796569465.1b41f5f9 Please go back and try again. Copyright © 1995-2026 eBay Inc. All Rights Reserved.",
+  "analysis": {
+   "title": "Error Page | eBay",
+   "url": "https://www.ebay.com/",
+   "lang": "en",
+   "dir": "",
+   "tech": [],
+   "scriptHosts": [],
+   "meta": {
+    "viewport": "width=device-width,initial-scale=1"
+   },
+   "ldjson": [],
+   "preconnect": [],
+   "preload": [],
+   "fonts": [
+    [
+     "Market Sans",
+     117
+    ],
+    [
+     "monospace",
+     30
+    ]
+   ],
+   "loadedFonts": [],
+   "textColors": [
+    [
+     "rgb(51, 51, 51)",
+     60
+    ],
+    [
+     "rgb(112, 112, 112)",
+     57
+    ],
+    [
+     "rgb(229, 50, 56)",
+     30
+    ]
+   ],
+   "bgColors": [],
+   "ctas": [],
+   "search": [],
+   "navLinks": [],
+   "sections": [
+    {
+     "top": 40,
+     "h": 520,
+     "tag": "div",
+     "cls": "status--container",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 610,
+     "h": 82,
+     "tag": "footer",
+     "cls": "#glbfooter ",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    }
+   ],
+   "docHeight": 844,
+   "domNodes": 21,
+   "imgCount": 0,
+   "lazyImgs": 0,
+   "bodyTextSample": "SORRY Something went wrong on our end 0.4e0ec617.1796569465.1b41f5f9 Please go back and try again. Copyright © 1995-2026 eBay Inc. All Rights Reserved."
+  },
+  "netTotal": {
+   "reqs": 2,
+   "kb": 146,
+   "byType": {
+    "Document": 1,
+    "Image": 1
+   },
+   "kbByType": {
+    "Document": 3,
+    "Image": 142
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "secureir.ebaystatic.com",
+     1
+    ]
+   ]
+  }
+ },
+ "candidates": {
+  "cat": [],
+  "prod": []
+ },
+ "category": {
+  "skipped": "no robots-allowed category link found on homepage"
+ },
+ "product": {
+  "skipped": "no robots-allowed product link found on homepage"
+ }
+}

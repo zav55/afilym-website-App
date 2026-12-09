@@ -1,0 +1,1509 @@
+Digital Trade Acceleration
+Initiative
+Country Report
+Disclaimer
+The following legal disclaimer (“Disclaimer”) applies to this document (“Document”) and by accessing or using the
+Document, you (“User” or “Reader”) acknowledge and agree to be bound by this Disclaimer. If you do not agree to this
+Disclaimer, please refrain from using the Document.
+
+
+This Document is prepared by the Digital Cooperation Organization (DCO). While reasonable efforts have been made to
+ensure accuracy and relevance of the information provided, DCO makes no representation or warranties of any kind,
+express or implied, about the completeness, accuracy, reliability, suitability or availability of the information contained
+in this Document.
+
+
+This Document and any map included herein are without prejudice to the status of or sovereignty over any territory, to
+the delimitation of international frontiers and boundaries and to the name of any territory, city or area.
+
+
+Additionally, every effort was made to collect comprehensive data for this Document, which was shared with each of
+the DCO Member States and, through them, with relevant government agencies. The data collected was current as of
+September 2024, and there may have been developments or updates since that time. DCO does not undertake any
+responsibility for such subsequent developments or the use of data that may no longer be current.
+
+
+The information provided in this Document is intended for general informational purposes only and should not be
+considered as professional advice. DCO disclaims any liability for any actions taken or not taken based on the
+information provided in this Document.
+
+
+DCO reserves the right to update, modify or remove content from this Document without prior notice. The publication of
+this Document does not create a consultant-client relationship between DCO and the User.
+The use of this Document is solely at the User’s own risk. Under no circumstances shall DCO be liable for any loss,
+damage, including but not limited to, direct or indirect or consequential loss or damage, or any loss whatsoever arising
+from the use of this Document.
+
+
+Unless expressly stated otherwise, the findings, interpretations and conclusions expressed in this Document do not
+necessarily represent the views of the Digital Cooperation Organization. The User shall not reproduce any content of this
+Document without obtaining DCO’s consent or shall provide a reference to DCO’s information in all cases. By accessing
+and using this Document, the Reader acknowledges and agrees to the terms of this Disclaimer, which is subject to
+change without notice, and any updates will be effective upon posting.
+
+
+© Digital Cooperation Organization 2025.
+All rights reserved.
+
+
+No part of this publication may be reproduced or transmitted in any form or by any means, including photocopying and
+recording, or by any information storage and retrieval system.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                              01
+Pakistan - Digital Trade Acceleration Initiative   02
+Table of Contents
+01      Domestic Regulatory Environment Assessment     6
+
+
+        Data Protection                                8
+        Cross-Border Data Transfers                   11
+        Location of Computing Facilities              14
+        Online Consumer Protection                    16
+        Electronic Transactions                       19
+        Trade Facilitation with Digital Means         22
+        Cybersecurity                                 25
+        Artificial Intelligence                       28
+        Source Code                                   31
+        Digital Economy Taxation and Customs Duties   34
+        Electronic Payments                           37
+        SMEs and Digital Inclusion                    40
+
+
+02      Digital Economy Factsheet                     43
+
+
+        Size and Activities of the Digital Economy    45
+        Digital Infrastructure and Connectivity       46
+        Digital Skills                                47
+        Digital Government                            48
+
+
+03      International Commitments and Collaboration   49
+
+
+        Commitments                                   51
+        Fora                                          53
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative      03
+   Executive Summary
+
+The purpose of this report is to provide a detailed        comprehensively govern cross-border data transfers.
+description of the regulatory environment affecting
+businesses and consumers engaging in digital trade.        Location of computing facilities:
+We illuminate the regulatory environment from three        Pakistan does not mandate data localisation in general
+perspectives:                                              but has several sectoral data localisation mandates,
+                                                           including for critical telecommunications data,
+ 01      A comprehensive regulatory assessment             telecommunications data related to consumer
+        explains the regulatory environment across         interactions and transactions, data from public wi-fi,
+        twelve policy areas.                               mobile banking data, and financial transactions data.
+
+ 02     A factsheet describes the local digital            Online Consumer Protection:
+        economy across four dimensions: size and           Pakistan protects online consumers under the general
+        activities, digital infrastructure and             consumer protection framework, consisting of
+        connectivity, digital skills, and digital          subnational and sectoral rules that prohibit unfair
+        government.                                        practices. E-commerce platforms must obtain licences
+                                                           to operate, establish consumer complaint
+ 03     An overview of existing international              mechanisms. The sending of unsolicited messages
+        commitments characterises efforts to               (spam) is prohibited without recipients’ express
+        accelerate digital trade.                          permission.
+
+The regulatory assessment is the main contribution of      Electronic Transactions:
+this report and provides the following findings:           Electronic transactions are recognised as equivalent to
+                                                           paper-based transactions, with exceptions. The
+Data Protection:                                           framework distinguishes between standard and
+User consent is not generally required for data            advanced electronic signatures. The government
+processing. Users have the right to access information     provides an online ID for government services
+and can request correction and deletion of credit          (Pak-Identity).
+information. Registration and local representation are
+required for “significant social media companies”, not     Trade Facilitation with Digital Means:
+all data processors.                                       Pakistan provides electronic trade administration
+                                                           documents and accepts submissions in electronic
+Cross-Border Data Transfers:                               form. The national single window is operational and
+Pakistan does not currently establish distinct rules for   facilitates the fulfilment of import, export, and
+cross-border data transfers. Pakistan is deliberating      transit-related requirements.
+the Personal Data Protection Bill 2023, which would
+
+
+
+
+Pakistan- Digital Trade Acceleration Initiative                                                                     04
+Cybersecurity:                                              Electronic Payments:
+Cybersecurity obligations are based on risk level, for      Know-your-customer, anti-money-laundering, and
+example for critical infrastructure. Entities affected by   counter-terroism-financing rules apply to digital
+cybersecurity incidents must notify authorities.            payments. Payment providers, including e-commerce
+                                                            gateways, must obtain a licence from the central bank.
+Artificial Intelligence:
+There is currently no binding regulatory framework on       SMEs and Digital Inclusion:
+the governance of AI. The government is developing          Pakistan has implemented several policy initiatives
+the National AI Policy 2024, which aims to establish a      and programmes to support SMEs and disadvantaged
+legal framework for AI.                                     groups in leveraging digital trade opportunities. These
+                                                            measures include the development of a national
+Source Code:                                                e-commerce policy, strategic frameworks targeting
+The copyright framework protects computer                   SME participation in digital marketplaces, and
+programmes as “literary works”, establishing                collaborative efforts between government agencies to
+protections, with certain exceptions, and prohibiting       enhance SME capacity for digital exports. vPakistan
+sharing without authorisation. Pakistan does not            has implemented several policy initiatives and
+require source code sharing.                                programmes to support SMEs and disadvantaged
+                                                            groups in leveraging digital trade opportunities. These
+Digital Economy Taxation and Customs Duties:                measures include the development of a national
+Digital services and digital products are not subject to    e-commerce policy, strategic frameworks targeting
+customs duties but are subject to the sales tax.            SME participation in digital marketplaces, and
+E-commerce imports are subject to both customs              collaborative efforts between government agencies to
+duties and sales tax. Pakistan further levies a direct      enhance SME capacity for digital exports.
+tax on providers of digital services/digital products.
+
+
+
+
+Pakistan- Digital Trade Acceleration Initiative                                                                   05
+01
+Domestic Regulatory
+Environment
+Assessment
+Domestic Regulatory                                       We conduct this assessment for
+                                                          the following policy areas:
+Environment
+Assessment                                                01   Data Protection
+
+
+For thriving digital trade among the members of the       02   Cross-Border Data Transfers
+Digital Cooperation Organization, their regulatory
+environment should be comprehensive and adaptive.         03   Location of Computing Facilities
+Absence of fundamental regulatory building blocs,
+regulatory divergence, or explicit barriers can hinder
+                                                          04   Online Consumer Protection
+the DCO MS’s digital trade reaching its potential.
+
+                                                          05   Electronic Transactions
+This section assesses the regulatory environment
+across twelve policy areas on three layers. First, we
+answer guiding questions to analyse each policy           06   Trade Facilitation with Digital Means
+
+area’s impact on digital trade. Second, we summarise
+the regulatory environment through brief descriptions     07   Cybersecurity
+of the main legal frameworks and oversight
+authorities. Third, we provide a repository of official   08   Artificial Intelligence
+sources to facilitate further analysis.
+                                                          09   Source Code
+
+
+                                                          10   Digital Economy Taxation and Customs Duties
+
+
+                                                          11   Electronic Payments
+
+
+                                                          12   SMEs and Digital Inclusion
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                        07
+Data Protection                                                   Guiding Questions
+                                                            We analyse whether user consent is required for the
+The purpose of this section is to comprehensively           processing of personal data. We then delineate the
+characterise the conditions for domestic data               rights of data subjects and obligations for those
+collection and processing. Alignment with international     processing data, specifically on local representation
+best practices in data protection is important for          and registration. Finally, we identify the authority
+fostering trust whilst facilitating market access.          responsible for overseeing and enforcing data
+Deviation from these practices could potentially impact     protection regulations.
+digital trade. If the data protection requirements within
+the member state are too low, that diminishes trust. If     In Pakistan, user consent is not generally required for
+data protection requirements are too high, that may         data processing, although the breach of confidentiality
+delay market entry from international service               of information without consent is prohibited. Users are
+providers.                                                  generally granted the right to access their information
+                                                            and, for credit information, can request correction and
+                                                            deletion. Registration and local representation are
+                                                            required for “significant social media companies”, but
+                                                            not for all data processors. Oversight is divided
+                                                            between the Ministry of Information Technology and
+                                                            Communication, the Telecommunication Authority, and
+                                                            the Information Commission. The Telecommunication
+                                                            Authority received 180,602 consumer complaints in
+                                                            2022-2023 (not all related to data protection),
+                                                            resolving 98.6% thereof.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                          08
+      Summary
+
+  Pakistan has no active data protection law. Its           The oversight authorities responsible for data
+  current framework consists of legislation such as         protection are:
+  the Prevention of Crimes Act (PECA) and the                The National Commission for Personal Data
+  Electronic Transactions Ordinance, whose focus on         Protection, which is responsible for managing
+  data protection is limited. Subsequent to this is the     personal data protection matters.
+  Right of Access to Information Act, which works to
+  ensure transparency and accountability in how             The Ministry of Information Technology and
+  public authorities handle personal information. The       Communication, which spearheads initiatives such
+  Act also applies to public-private partnerships and       as the development of the Personal Data Protection
+  any non-public organisation that undertakes a             Bill amongst other legislation. It ensures
+  public function. It amplifies citizens’ right to access   compliance with laws, advises on best practices for
+  and review records. The Right of Access to                data privacy and collaborates with other
+  Information Rules outline procedures for handling         government bodies to enhance protection
+  information requests.                                     measures.
+
+
+  In a recent initiative, the Personal Data Protection      The Pakistan Information Commission, which
+  Bill was introduced in May 2023, gaining approval         executes data protection standards by enabling
+  from the Federal Cabinet, and is subsequently             mechanisms that allow citizens to exercise their
+  awaiting presentation before the National Assembly.       constitutional right of access to information in
+  The Bill aims to give citizens more control over their    matters of public importance. One of their key
+  personal data, decreeing that organisations should        functions is to decide complaints and take action
+  obtain explicit consent from individuals before           against those who fail to comply with the provisions
+  handling their data. It outlines various data subject     of the Right of Access to Information Act 2017.
+  rights pertaining to data collection and processing,
+  and emphasises transparency and accountability            Finally, the Removal and Blocking of Unlawful
+  for data controllers and processors. To this end, the     Online Content Rules require online platforms to
+  Bill would require all data controllers and               remove or block unlawful data, including personal
+  processors to register with the Commission if they        and sensitive personal data, to prevent misuse.
+  fall under Pakistan’s jurisdiction and demand that        Authorities must maintain records of these actions
+  “significant” data controllers and processors             to ensure accountability and transparency.
+  appoint a data protection officer.                        “Significant” social media companies must register
+                                                            with authorities and appoint local representatives.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                09
+                   SOURCES
+
+               https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Fta5Y%3D-sg-jjjjjjjjjjjjj
+
+
+
+
+ Lorem ipsum
+
+
+
+
+                     Lorem ipsum
+
+
+
+
+                                   Lorem ipsum
+
+
+
+
+                                                                                                         Lorem ipsum
+
+
+
+
+                                                 Lorem ipsum
+
+
+
+
+                                   Lorem ipsum
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                       10
+Cross-Border Data                                                Guiding Questions
+                                                           We differentiate whether the framework treats
+Transfers                                                  cross-border transfers differently from in-country
+                                                           transfers. We then analyse the specific conditions for
+                                                           cross-border transfers, ranging from data subject
+The purpose of this section is to analyse the conditions
+                                                           consent, to governmental adequacy decisions, to
+for the cross-border transfer of personal information.
+                                                           certification and contractual mechanisms. Finally, we
+On the one hand, data flows are the bloodline of the
+                                                           delineate conditions for specific types of cross-border
+digital economy. On the other hand, data flows are a
+                                                           transfers and distil public policy objectives invoked by
+controversial subject in geopolitical discussions, as
+                                                           the government, where explicitly stated.
+governments worry that transferring data across
+borders may jeopardise its protection. How a
+                                                           Pakistan does not currently establish distinct rules for
+government regulates data transfers reveals the
+                                                           cross-border data transfers. Pakistan is deliberating
+balancing act between free data flows and protection
+                                                           the Personal Data Protection Bill 2023, which would
+of data abroad.
+                                                           comprehensively govern cross-border data transfers.
+                                                           Specifically, it would require that personal data be
+                                                           transferred outside Pakistan only if the recipient
+                                                           provides adequate data protection measures.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                   11
+      Summary
+
+  Pakistan does not currently establish a specific
+  regime for cross-border data transfers. The
+  Personal Data Protection Bill, which is currently
+  under deliberation, would allow personal data to be
+  transferred only if the recipient provides adequate
+  data protection measures. In addition, the Bill would
+  mandate that critical data must always be
+  processed and stored on servers within Pakistan,
+  subject to approval from authorities (see section on
+  Location of Computing Facilities).
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative          12
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   13
+Location of Computing                                       Pakistan does not mandate data localisation in general
+
+Facilities                                                  but has several sectoral data localisation mandates.
+                                                            Data that must be localised includes critical
+                                                            telecommunications data, telecommunications data
+The purpose of this section is to crystallise instances
+                                                            related to consumer interactions and transactions,
+in which data must be stored in local computing
+                                                            data from public wi-fi, mobile banking data, and
+facilities. Data localisation mandates require foreign
+                                                            financial transactions data. The objectives invoked
+providers to invest in or rent local infrastructure. This
+                                                            include data sovereignty and data access by regulatory
+can create a significant barrier to digital trade due to
+                                                            bodies. Currently, the government is deliberating the
+burdensome procedural requirements or costs. Such
+                                                            Personal Data Protection Bill, which would demand
+requirements are thus subject to international scrutiny
+                                                            critical personal data to be localised.
+regarding their justification and scope.
+
+
+
+      Guiding Questions                                           Summary
+                                                              Pakistan does not generally mandate data localisa-
+We analyse whether the framework generally requires
+                                                              tion, but does establish sector-specific localisation
+data to be stored in the national territory. We then
+                                                              requirements.
+analyse whether data localisation requirements apply
+to specific data types, such as infrastructure or health
+                                                               The Pakistan Telecommunications Authority (PTA)
+data. For each identified localisation requirement, we
+                                                              has issued several policies requiring data localisa-
+distil the public policy objective invoked by the
+                                                              tion, including:
+government, if it is explicitly stated.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                    14
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   16
+Online Consumer                                                  Guiding Questions
+                                                           We contour whether the online consumer protection
+Protection                                                 framework is specific to online consumption or applies
+                                                           general rules thereto. We then delineate the practices
+                                                           that are considered violations of consumer protection
+This section provides a detailed overview of the
+                                                           and distil any special obligations for e-commerce
+approach to protecting online consumers. A
+                                                           platforms. We further analyse the regulatory approach
+well-regulated online consumer protection framework
+                                                           regarding spam. Finally, we explain which authority
+is crucial for fostering trust and confidence in online
+                                                           oversees online consumer protection.
+transactions. In the context of international trade, the
+implementation of strong online consumer protection
+                                                           Pakistan does not have a dedicated regulatory
+regulations enables secure cross-border transactions
+                                                           framework for online consumer protection and instead
+and promotes the expansion of e-commerce.
+                                                           applies its general consumer protection rules. At the
+                                                           national level, these rules are enshrined in various
+                                                           sectoral laws, rather than a centralised consumer
+                                                           protection law. The Payment Systems and Electronic
+                                                           Funds Transfers Act prohibits financial institutions
+                                                           from charging accounts without authorisation. Credit
+                                                           bureaus and telecommunications providers are further
+                                                           prohibited from making misrepresentations that
+                                                           mislead consumers. E-commerce platforms must
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                   17
+obtain licences to operate, establish consumer            obligating licensees operating telecommunication
+complaint mechanisms. Spam is criminalised and            systems in Pakistan, such as Internet Service
+defined as the transmission of harmful, fraudulent,       Providers (ISPs) and mobile network operators, to
+misleading, illegal, or unsolicited messages in bulk      meet minimum standards for the grade and quality
+without recipients’ express permission. Oversight is      of service requirements to protect consumers.
+split between the central government and sectoral
+bodies, including the Telecommunications Authority. In    The Prevention of Electronic Crimes Act addresses
+2022-2023, the Authority resolved 98.6% of the            spam and spoofing, and defines unsolicited
+180,602 consumer complaints it received (not all          information as unwanted commercial content sent
+related to consumer protection).                          against explicit rejection of the recipient.
+
+
+                                                          The Pakistan Medical and Dental Council Ordinance
+      Summary                                             encourages all health practitioners, public or
+                                                          private, to follow the code of medical ethics,
+   There is no comprehensive national consumer
+                                                          including anti-discrimination practices for all
+  protection law in Pakistan. At the subnational level,
+                                                          patients.
+  the Islamabad Consumer Protection Act was one of
+  the earliest comprehensive legal frameworks to
+                                                          The Consumer Rights Commission of Pakistan is an
+  govern consumer rights within Pakistan. At the
+                                                          independent body which investigates consumer
+  sectoral level:
+                                                          complaints and advocates for the application of
+                                                          consumer-friendly policies. It collaborates with
+  The Securities and Exchange Commission of
+                                                          other authorities:
+  Pakistan Act regulates consumer protection in
+  capital markets.
+                                                          The Directorate General of Trade Organisations
+                                                          operating under the Ministry of Commerce
+   The Payment Systems and Electronic Funds
+                                                          regulates fair trade practices and imposes penalties
+  Transfers Act grants consumers the right to
+                                                          for violations.
+  information regarding the goods or services they
+  are purchasing, including digital transactions.
+                                                          The Securities and Exchange Commission of
+                                                          Pakistan monitors capital markets, promotes
+   The Credit Bureaus Act regulates credit bureaus to
+                                                          investor protections and starts investigations,
+  ensure the safety of consumer credit information
+                                                          imposing fines where necessary.
+  and penalises the spreading of false information,
+  also covering entities such as utility providers and
+                                                          The State Bank of Pakistan oversees the financial
+  retailers.
+                                                          sector, addressing consumer complaints related to
+                                                          banking services and financial products.
+   The Pakistan Telecommunication (Re-organisation)
+  Act regulates telecommunication services by
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                              18
+            SOURCES
+
+                                                                                                                                                            htps:/w w.journalofficiel.dj/tex -juridque/ ratum-n0-une- reur-dinatention-set-glise -dans-lejournal-officiel-n24-du-21dec mbre-20 8-concerna t-lint ule-de-la oi-n28-an08-6em -l/
+  ht ps:/ www.journafficiel.dj/texte-juridique/loi-n175-an-2 -8eme-l portant-organisation-et-fonction ement-du-ministere-du-commerce-et-du-tourisme/
+
+
+  ht ps:/ www.journalofficiel.dj/texte-juridique/loi-n175-an-2 -8eme-l portant-organisation-et-fonction ement-du-ministere-du-commerce-et-du-tourisme/
+       ht ps:/ www.journalofficiel.dj/texte-juridique/loi-n74-an-20-8eme-l portant-creation-de-lautorite-de-regulation-multisectoriel e-de-djibouti-armd/           https://economie.gouv.dj/wp-content/uploads/National-Development-Plan-English-version.pdf
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                                                                                                                                                                                                                                         20
+Electronic                                                       Guiding Questions
+                                                           We focus on whether the electronic transactions
+Transactions                                               framework is binding and whether it recognises
+                                                           electronic transactions as equivalent to paper-based
+                                                           transactions. We then differentiate the various types of
+The purpose of this section is to identify whether there
+                                                           electronic signatures in the framework. Finally, we
+are any regulatory hurdles to electronic transactions
+                                                           distil whether electronic authentication is permitted
+compared to paper-based or face-to-face transactions
+                                                           and whether the government provides such
+of equivalent substance. A transaction contains
+                                                           authentication.
+different aspects such as the validity of the contract,
+signature, and authentication.
+                                                           The electronic transactions framework is binding and
+                                                           spread across various legal acts, most importantly the
+                                                           Electronic Transactions Ordinance. The Ordinance
+                                                           establishes that electronic transactions are recognised
+                                                           as equivalent to paper-based transactions, with
+                                                           exceptions for documents such as wills and real estate
+                                                           transactions. The framework distinguishes between
+                                                           standard and advanced electronic signatures. The
+                                                           government provides an online ID for government
+                                                           services (Pak-Identity).
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                   21
+      Summary                                              The Payment Systems and Electronic Fund Trans-
+                                                           fers Act requires secure authentication methods
+
+  The Electronic Transactions Ordinance grants             and gives the State Bank of Pakistan the power to
+
+  electronic signatures the same legal validity and        designate payments systems and instruments to
+
+  enforceability as traditional paper-based signatures,    authenticate transactions electronically.
+
+  ensuring their use is legally recognised across
+  sectors. This ordinance empowers the Certification       The Electronic Fund Transfers Regulations ensure
+
+  Council to oversee digital authentication and            that electronic transactions are only processed with
+
+  security measures. The framework differentiates          explicit authorisation from the account holder of a
+
+  between electronic signatures and advanced               bank account, and advocate for stringent verifica-
+
+  electronic signatures. Finally, the Prevention of        tion processes.
+
+  Electronic Crimes Act (PECA) emphasises the need
+  for secure practices in handling electronic
+  signatures and documents and deems crimes, such          The Regulations for Electronic Money Institutions
+
+  as electronic forgery within electronic transactions,    establishes security measures and reporting
+
+  as punishable by law. The government provides an         requirements.
+
+  online identification system, Pak-Identity, to
+  facilitate secure access to government services,         The Customers' Digital Onboarding Framework,
+
+  inclusive of digital transactions.                       revised in April 2022, emphasises the importance of
+                                                           valid identification documents and identity verifica-
+
+  The Pakistan IT Policy Action Plan, issued by the        tion and screening tactics.
+
+  Ministry of Information Technology and
+  Telecommunication (MoITT), aims to validate digital      The Regulations for Mobile Banking Interoperability
+
+  signatures and electronic authentication through         obligate authorised financial institutions and
+
+  legislative and regulatory proposals, such as the        third-party service providers to ensure the data and
+
+  Digital Signature Act. It also offers incentives to IT   transaction integrity.
+
+  firms who adopt digital payment systems. The
+  Digital Pakistan Policy compounds this by outlining      The Regulations for Payment Card Security require
+
+  the efficiency of electronic transactions and            card payment systems to implement robust authen-
+
+  facilitating seamless financial interactions with the    tication measures e.g., two or three factor authenti-
+
+  introduction of online payments systems. Moreover,       cations and ensure that consent is captured through
+
+  the E-Commerce Policy of Pakistan also addresses         secure digital signatures or verified contact chan-
+
+  the legal landscape for electronic transactions by       nels.
+
+  recognising the validity of digital contracts.
+
+
+  Several frameworks touch upon electronic transac-
+  tions in the financial sector:
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                 22
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   23
+Trade Facilitation with                                        Guiding Questions
+                                                          We analyse whether trade administration documents
+Digital Means                                             for imports are available and can be submitted in
+                                                          electronic form. We then focus on single windows,
+                                                          enabling persons to submit documentation for import,
+This section analyses how well the domestic               export, or transit through a single entry point to
+regulatory environment is set up to welcome goods         authorities. Specifically, we outline whether a single
+and services trade made possible through digital tools.   window system is operational for trade documentation
+This includes the use of electronic trade                 and whether this system supports international data
+                                                          or document exchange. Finally, we highlight expedited
+documentation, as well as measures designed to
+                                                          or simplified customs procedures for low-value
+support "trade in parcels" and streamline cross-border
+                                                          shipments.
+transactions in the digital economy.
+                                                          Pakistan provides electronic trade administration
+                                                          documents and accepts submissions in electronic
+                                                          form. The Single Window Act established the (currently
+                                                          operational) national single window to fulfil import,
+                                                          export, and transit-related requirements in 2021.
+                                                          Subsequent rules specified that operating entities can
+                                                          exchange data with national and international
+                                                          organisations. Finally, simplified customs procedures
+                                                          apply to shipments valued below PKR 5000.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                              24
+                                                           the FBR, also focuses on paperless trade by
+      Summary
+                                                           providing an automated trade processing platform,
+                                                           integrating regulatory frameworks into trade
+  The Single Window Act streamlines trade by
+                                                           systems, and imposing penalties for
+  mandating the submission of import documents on
+                                                           non-compliance.
+  a centralised digital platform and aligns with
+  international standards of data exchange. The
+                                                           The Customs Act calls for an integrated Single
+  Pakistan Single Window Trade Dissemination,
+                                                           Window system, automated compliance checks and
+  Exchange, and Utilisation Rules establish protocols
+                                                           electronic communication between traders. The
+  for digital management and sharing of trade data.
+                                                           Customs Rules promote paperless trade through
+  Moreover, the Pakistan Single Window Integrated
+                                                           the electronic submission and processing of
+  Risk Management System Rules streamline trade
+                                                           electronic documents. Additionally, Pakistan has a
+  operations by managing risks electronically and
+                                                           duty de minimis threshold of PKR 5,000 for imports.
+  aiding decision-making without the need for
+                                                           This means that any product imported through
+  physical documents.
+                                                           postal or air courier services with a declared value
+                                                           up to PKR 5,000 is exempt from customs duty and
+  The Pakistan Single Window (PSW) system
+                                                           other taxes.
+  facilitates cross-border trade through paperless
+  trade integration into the international supply chain,
+                                                           Both the Strategic Trade Policy Framework
+  including Pakistan’s membership in the Pan-Asian
+                                                           2020-25, and the Digital Pakistan Policy 2018,
+  E-commerce Alliance (PAA) and agreements with
+                                                           issued by the Ministry of Information Technology
+  China, Uzbekistan and Tajikistan. The PSW initiative
+                                                           and Telecommunication, broadly address paperless
+  also includes the integration of the National Plant
+                                                           trade by encouraging the adoption of electronic
+  Protection Organisation (NPPO) integration with the
+                                                           systems and digital infrastructure. Additionally, the
+  e-Phyto Hub to enable electronic phytosanitary
+                                                           Pakistan Trade Portal, developed by the FBR,
+  certificates, crucial for international trade.
+                                                           facilitates paperless trade by allowing users to
+  Additionally, the Connectivity with China Single
+                                                           submit and manage trade-related documents
+  Window (GACC) facilitates paperless data exchange
+                                                           online. Furthermore, within the banking sector, the
+  between Pakistan and China to streamline trade
+                                                           State Bank of Pakistan (SBP) Vision advocates for
+  operations. Lastly, the Port Community System
+                                                           the development of a digital financial ecosystem
+  enhances maritime trade by improving efficiency
+                                                           and an increased reliance on digital infrastructure.
+  and supporting paperless trade through digital
+  documentation and streamlined processes.
+
+
+  The Federal Board of Revenue (FBR), operating
+  under the Ministry of Finance, oversees paperless
+  trade by creating and implementing legislation. The
+  Pakistan Single Window Authority, operating under
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                               25
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   26
+Cybersecurity                                                 Guiding Questions
+                                                         We outline whether there is a regulatory framework
+                                                         regarding cybersecurity. We explain whether this
+This section aims to assess whether the cybersecurity
+                                                         framework is risk-based, creating tiered obligations
+requirements of the member state broadly align with
+                                                         depending on the extent of cybersecurity risk. We then
+international best practices. While cybersecurity is a   analyse whether and to whom incident notification is
+critical component of digital policy, its relevance to   required. Finally, we explain which authority oversees
+digital trade is limited. Cybersecurity primarily        cybersecurity.
+concerns national defence, critical infrastructure,
+cybercrime prevention, and system integrity. However,    The cybersecurity framework comprises a dedicated
+alignment with international cybersecurity standards     law on electronic crimes and several other laws and
+is essential for creating a secure environment           regulations. The framework establishes obligations
+conducive to digital trade. Insufficient cybersecurity   based on risk levels, for example for critical
+standards can undermine trust, while overly stringent    telecommunications infrastructure, and incident
+requirements may hinder market entry for                 notification requirements. Affected entities must
+                                                         report incidents to the National Computer Emergency
+international service providers.
+                                                         Response Team. Licensed critical telecommunications
+                                                         and data infrastructure providers must report
+                                                         incidents to the Telecommunications Authority as soon
+                                                         as possible. Oversight is divided between the
+                                                         Telecommunication Authority and the Computer
+                                                         Emergency Response Team’s (at the national, sectoral,
+                                                         and organisational level). The Ministry of Information
+                                                         Technology and Telecommunications oversees and
+                                                         approves cybersecurity policies.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                            27
+      Summary
+   The Prevention of Electronic Crimes Act (PECA)             Addresses Regulations ensure that only authorised
+  serves as Pakistan’s primary legislation for                IP addresses are used, bolstering the overall
+  addressing cybersecurity. It outlines the legal             security of telecommunication networks. In the
+  framework for responding to cyberattacks and                financial sector, the Regulations for the Security of
+  curating protective relevant measures. The Pakistan         Internet Banking enhance online banking security
+  Telecommunication (Re-organisation) Act                     by mitigating cybersecurity risks associated with
+  establishes the standards that telecommunication            digital transactions.
+  providers must follow to ensure the cybersecurity of
+  communication networks and protect against                   The National Cybersecurity Policy, issued by the
+  unauthorised access of information.                         Ministry of Information Technology and
+                                                              Telecommunication (MoITT), promotes active
+   Since 2023, the Pakistan Computer Emergency                defence measures to protect critical infrastructure
+  Response Team operates under the National                   and government systems. The idea is echoed in the
+  Telecom and Information Technology Security                 Pakistan IT Policy Action Plan with an emphasis on
+  Board, which is part of the Pakistan                        securing sensitive information, and in the National
+  Telecommunications Authority (PTA). It monitors             Security Policy of Pakistan 2022-2026, with a focus
+  cyber threats, promotes cybersecurity awareness,            on the wider digital space. Following this, the
+  develops policies and encourages international              Access Control Standard Operating Procedure
+  cooperation by collaborating with international             Policy emphasises the importance of securing
+  Computer Emergency Response Teams (CERTs). The              information assets to ensure authorised access to
+  PTA also implements cybersecurity regulations;              various cyber spaces. The Internet Usage Standard
+  ensures the security of communication networks              Operating Procedure safeguards against potential
+  and electronic systems in Pakistan, and imposes             cyber attacks that occur through improper use of
+  penalties and fines for violations. The Federal             the internet.
+  Investigation Agency collaborates with the PTA and
+  other agencies to investigate and prosecute                  Additionally, the Data Sharing Standard Operating
+  cybercrimes under PECA. The National Response               Procedure mandates strict controls for protecting
+  Centre for Cyber Crime plays a similar role.                information by limiting access, prohibiting
+                                                              unauthorised sharing practices e.g. network folder
+  The Computer Emergency Response Team (CERT)                 sharing, and classifying data into specific categories
+  Rules manage cybersecurity incidents and establish          with personalised security protocols.
+  various specialised CERTs, including the Defence
+  CERT under the Ministry of Defence.
+
+
+   The Critical Telecom Data and Infrastructure
+  Regulations define critical telecom infrastructure
+  (CTI) and require its identification; classification, and
+  protection. The regulations require comprehensive
+  security measures, including physical security,
+  continuous monitoring, malware protection, and
+  multi-factor authentication. The White Listing of IP
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                 28
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   29
+Artificial Intelligence                                         Guiding Questions
+                                                          We outline whether there is a specific regulatory
+                                                          framework addressing AI. If so, we analyse whether
+This section offers an overview of how artificial
+                                                          the framework is risk-based, meaning it establishes
+intelligence (AI) is regulated in the member state. The
+                                                          obligations based on the level of AI risk. We also
+focus is on the policy response to the rise of widely
+                                                          analyse whether the framework is technology-based,
+accessible AI, covering both AI-specific regulatory
+                                                          meaning it establishes rules based on specific AI
+frameworks and the application of existing laws to AI
+                                                          technologies. Finally, we reference guidance released
+technologies. From a digital trade perspective, the key
+                                                          by regulatory agencies on how the existing,
+consideration is whether the member state aligns with
+                                                          non-AI-specific framework, applies to AI providers.
+emerging international practices.
+
+                                                          There is currently no binding regulatory framework on
+                                                          the governance of AI. Currently, the government is
+                                                          developing the National AI Policy 2024, which aims to
+                                                          establish a legal framework for AI. Pakistan’s Digital
+                                                          Policy 2018 mentions the establishment of innovation
+                                                          centres in thematic areas including AI and efforts to
+                                                          build capacity on smart technologies. Regulatory
+                                                          agencies have not issued guidelines on how existing
+                                                          rules apply to AI providers.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                   31
+      Summary
+
+   There is currently no primary or secondary              Moreover, the Presidential Initiative for AI &
+  legislation on AI in Pakistan. The Digital Pakistan      Computing (PIAIC), launched in 2018, aims to
+  Policy, issued by the Ministry of Information            position Pakistan as a global leader in AI, data
+  Technology and Telecommunication (MoITT),                science etc, and has leveraged four main
+  promotes the use and development of smart                programmes focused on these areas to encourage
+  technology, aiming to adopt the Internet of Things,      innovation.
+  AI and robotics in a cost-effective way. Furthermore,
+  the e-Commerce Policy of Pakistan calls for the          The main authority that oversees artificial
+  integration of AI-driven solutions for more              intelligence is the MoITT, which formulates national
+  streamlined operations and data analytics.               policies; ensures AI integration across all sectors,
+                                                           and imposes fines. The National Information
+   Additionally, the MoITT is currently deliberating the   Technology Board operates underneath the MoITT to
+  National AI Policy (Draft), to establish a legal         provide technical support.
+  framework for AI. The policy proposes the creation
+  of an AI Regulatory Directorate (ARD), under the
+  National Commission for Personal Data Protection,
+  to provide support and create further guidelines
+  concerning AI. It also proposes the establishment of
+  a National AI Fund (NAIF) and Centres of Excellence
+  in AI to spearhead research, innovation and skill
+  development.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                  32
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   33
+Source Code                                                      Guiding Questions
+                                                           We explain whether source code is generally protected
+                                                           under the intellectual property framework and
+Source codes are among the essential trade secrets of
+                                                           whether there are exceptions to this protection. We
+the digital economy. Potential disclosure requirements
+                                                           then identify potential source code sharing
+toward the government or domestic private companies
+                                                           requirements, explaining the circumstance and
+can be a major hurdle to market access. The purpose
+                                                           specific software to which they apply. Where explicitly
+of this section is to identify regulatory or enforcement
+                                                           stated, we reference the public policy objective
+requirements that risk the required disclosure of
+                                                           invoked by the government.
+source code.
+
+                                                           The copyright framework protects computer
+                                                           programmes as “literary works”, establishing
+                                                           protections, including reproduction and adaptation
+                                                           rights. The sharing of computer programmes without
+                                                           authorisation is punishable with up to three years of
+                                                           prison or PKR 100’000. Exceptions include fair dealing,
+                                                           such as research and education. Pakistan does not
+                                                           require source code sharing.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                   34
+      Summary
+
+  The Copyright Ordinance covers computer
+  programmes as “literary works”, establishing
+  protections, including reproduction and adaptation
+  rights. The Ordinance further establishes penalties
+  for sharing computer programmes without
+  authorisation. The Ordinance outlines various acts
+  that do not constitute copyright infringement,
+  including fair dealing for research, news reporting,
+  and educational purposes, among others. The
+  Copyright Rules specify the legislation, granting
+  copyright protection against unauthorised
+  reproduction and distribution of the computer
+  program.
+  Pakistan does not require mandatory source code
+  sharing.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative         35
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   36
+Digital Economy                                                  Guiding Questions
+                                                           We explain whether customs duties apply to digital
+Taxation and Customs                                       services/products as well as e-commerce imports. We
+
+Duties                                                     then analyse whether indirect taxes, such as
+                                                           value-added-tax, apply to digital services/products as
+                                                           well as e-commerce imports. In addition, we identify
+The purpose of this section is to identify how the         any direct taxes imposed specifically on providers of
+digital economy is taxed domestically and at the           digital services/products, such as digital service taxes.
+border. This covers direct taxes, indirect taxes, and      For each tax or duty, we mention whether electronic
+customs duties, applicable to both digital                 registration is possible for foreign providers.
+services/products and e-commerce imports. We focus
+on whether a) requirements are applied identically to      Digital services and digital products are not subject to
+digital services/products as to their analog equivalents   customs duties but are subject to the sales tax.
+and b) requirements are applied identically to             E-commerce imports are subject to both customs
+domestic and foreign suppliers.                            duties and sales tax. Pakistan further levies a direct
+                                                           tax on providers of digital services or digital products.
+                                                           The "'fee for offshore digital services” targets online
+                                                           advertising, website and content hosting, as well as
+                                                           e-commerce providers and levies a fee on royalties
+                                                           paid from Pakistan. Electronic tax registration is
+                                                           possible.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                     37
+      Summary
+  The Customs Act applies customs duties on certain
+  imported goods, including e-commerce imports. The
+  Customs Rules, amended in 2020 and 2021,
+  regulate customs procedures for all imports,
+  including e-commerce. The 2021 amendment
+  specifically creates tailored customs procedures for
+  e-commerce imports and exports, detailing
+  responsibilities for paying customs duties.
+
+
+  The Sales Tax Act regulates the imposition,
+  collection and management of the 18% sales tax.
+  The Finance Act amends the Sales Tax Act and
+  applies a 2% tax on the gross value of supplies for
+  online marketplaces, including e-commerce
+                                                          Pakistan, including e-commerce sellers and
+  platforms. The Sales Tax Rules 2006 outline the
+                                                          marketplace operators, irrespective of their
+  procedure for administering and collecting the sales
+                                                          reported profits. This minimum tax applies to all
+  tax, without specifically addressing customs duties
+                                                          businesses operating in the digital economy.
+  or e-commerce imports.
+
+                                                          Previously, the e-Commerce Policy of Pakistan
+  Furthermore, under the Income Tax Ordinance, a          highlights the need for clarity with regards to
+  Digital Services Tax (DST) is levied on non-resident    customs duties and indirect taxes on digital goods
+  entities receiving payments from Pakistan for           and services, and advocates for simplified tax
+  certain digital services, including on royalties and    compliance and the consideration of a direct tax on
+  fees for offshore digital services, payment             digital service providers.
+
+  operations and technical services. This includes
+                                                           The Financial Board of Revenue is responsible for
+  services such as digital advertising, the designing,
+                                                          overseeing federal taxes. However, regarding sales
+  creating, hosting or maintenance of websites, the       tax on digital services, provincial revenue
+  hosting of websites, computing, blogs, online           authorities such as the Punjab Revenue Authority),
+  content and online data, the collection or processing   Sindh Revenue Board, Khyber Pakhtunkhwa
+  of data of users in Pakistan, and the facilitation of   Revenue Authority), and the Balochistan Revenue
+  online sales of goods or services. The DST is           Authority are tasked with oversight.
+
+  calculated on the gross amount of these receipts at
+  a rate of 15% for non-resident entities that do not
+  have a permanent establishment in Pakistan.
+  Furthermore, the Ordinance imposes a tax of 0.25%
+  on the total sales revenue of online businesses in
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                              38
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   39
+Electronic Payments                                               Guiding Questions
+                                                            We outline whether there is a regulatory framework
+                                                            specifically addressing electronic payments. We then
+This section evaluates the key aspects of the
+                                                            distil know-your-customer, anti-money-laundering,
+regulatory environment governing electronic
+                                                            and counter-terrorism-financing rules that apply to
+payments and its openness to processing payments            electronic payments. In addition, we delineate
+across borders. Electronic payments are a critical          licensing requirements and procedures for entities
+enabler of digital and digitally facilitated trade. While   that offer electronic payment services. Finally, we
+data protection, data flows, and electronic transactions    reference special regulatory requirements for
+play a significant role in electronic payments, they        cross-border electronic payments.
+have been addressed previously. This section focuses
+on whether a) digital payment services/products are         Digital payments are governed by the general
+subject to the same requirements as their analogue          regulatory framework for payments, which have
+equivalents, and b) whether these requirements are          specific rules for electronic funds transfers.
+applied equally to domestic and foreign providers.          Accordingly, general know-your-customer,
+                                                            anti-money-laundering, and
+                                                            counter-terroism-financing rules apply to digital
+                                                            payments. In addition, payment system operators and
+                                                            payment service providers (including e-commerce
+                                                            gateways) must receive a licence from the central
+                                                            bank. No specific rules apply to cross-border
+                                                            payments.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                40
+      Summary
+
+  Electronic payments are governed by several laws.
+  The Payment Systems and Electronic Fund
+  Transfers Act requires electronic payment providers
+  to obtain licences and uphold know-your-customer
+  (KYC), anti-money-laundering (AML), and
+  counter-terroism-financing (CTF) rules. The
+  Anti-Money Laundering Act 2010 sets out a general
+  framework of KYC, AML, and CTF rules. Recent
+  amendments impose more stringent due diligence
+  requirements on digital payment operators, and
+  suspicious activities are to be reported to the
+  Financial Monitoring Unit.
+
+
+  The State Bank of Pakistan is the main body
+  responsible for digital payments. It issues           The Digital Pakistan Policy, issued by the Ministry of
+
+  regulations and guidance, ensures compliance with     Information Technology and Telecommunication,
+
+  AML and KYC rules and issues licences to payment      promotes compliance with international AML, KYC
+
+  service providers. The SBP’s Regulations specify      and CFT standards and advocates for a national
+
+  due diligence and licensing requirements. Moreover,   e-payment gateway to facilitate cross-border digital
+
+  the Electronic Fund Transfer Regulations mandate      payment transfers. Lastly, the Foreign Exchange
+
+  identity verification processes and risk              Regulation Act regulates digital exchange channels.
+
+  management strategies in line with anti-terrorism
+  financing aims and outline the role of Payment
+  System Operators and Payment Service Providers.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                           41
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   42
+SMEs and Digital                                                 Guiding Questions
+                                                           We analyse whether the government has established
+Inclusion                                                  specific programs or initiatives to support SMEs or
+                                                           disadvantaged groups in participating in the digital
+                                                           economy or digital trade. For each program, we distil
+Digital trade holds the potential to open global markets
+                                                           the objective of the support, the form of support
+to SMEs and disadvantaged groups. By leveraging
+                                                           provided, and the target group of the program.
+digital technologies, small businesses, rural
+enterprises, and minority-owned businesses can
+                                                           Pakistan has implemented several policy initiatives
+overcome traditional barriers to international trade,
+                                                           and programmes to support SMEs and disadvantaged
+such as high costs, limited market access, and
+                                                           groups in leveraging digital trade opportunities. These
+logistical challenges. E-commerce platforms, digital
+                                                           measures include the development of a national
+payment systems, and online marketing tools enable
+                                                           e-commerce policy, strategic frameworks targeting
+these businesses to reach international customers,
+                                                           SME participation in digital marketplaces, and
+integrate into global value chains, and attain
+                                                           collaborative efforts between government agencies to
+economies of scale previously limited to larger
+                                                           enhance SME capacity for digital exports. The
+corporations. This section highlights recent support
+                                                           initiatives encompass a range of services, from
+measures targeted to helping SMEs and
+                                                           technical and financial assistance to digital skills
+disadvantaged groups capitalise specifically on the
+                                                           development and market linkages.
+opportunities of the global digital economy.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                  43
+      Summary
+                                                           e-commerce platforms.
+
+  The 2018 Digital Pakistan Policy establishes a
+                                                           More recently, the Trade Development Authority of
+  foundational objective to integrate Micro, Small and
+                                                           Pakistan introduced the Pakistan Trade Portal, as
+  Medium Enterprises (MSMEs) and disadvantaged
+                                                           reported at the 9th National eCommerce Council
+  groups into online commerce activities. This policy
+                                                           meeting on 28 May 2024. This portal serves as a
+  sets the stage for subsequent, more targeted
+                                                           capacity-building platform for e-commerce,
+  initiatives. Building on this, the E-commerce Policy
+                                                           registering several thousand buyers, sellers and
+  of Pakistan, announced in October 2019 by the
+                                                           products across the country. While not exclusively
+  Commerce Division, outlines specific goals and
+                                                           limited to SMEs, this initiative provides a digital
+  support mechanisms. These include facilitating the
+                                                           infrastructure that can benefit small businesses
+  entry of 50,000 SMEs into online marketplaces,
+                                                           seeking to expand their market reach.
+  developing an e-commerce information hub for new
+  businesses, and promoting e-commerce exports
+                                                           The government has also implemented measures
+  among SMEs. The policy also aims to connect SMEs
+                                                           to address specific barriers faced by SMEs and
+  with global online platforms through digital
+                                                           freelancers in digital trade. These include enhancing
+  marketing and collaborate with organisations to
+                                                           monthly earning limits for freelancers and
+  improve SME access to finance for e-commerce
+                                                           facilitating small packet e-commerce exports.
+  activities.
+
+
+  The Strategic Trade Policy Framework 2020-2025
+  further reinforces the government's commitment to
+  digital inclusion for SMEs. It specifically focuses on
+  linking small and medium private sector
+  entrepreneurs at the retail level with e-commerce
+  opportunities, indicating a continued emphasis on
+  integrating SMEs into the digital economy.
+
+
+  To implement these policy objectives, government
+  agencies have established collaborative
+  programmes. In September 2020, the Small and
+  Medium Enterprises Development Authority and the
+  Trade Development Authority of Pakistan signed a
+  three-year agreement. This initiative targeted SMEs
+  and women entrepreneurs, offering technical and
+  financial assistance, support for digitisation, and
+  facilitation of market linkages abroad via
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                 44
+      SOURCES
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   45
+02
+Digital Economy
+Factsheet
+Digital Economy
+Factsheet
+This factsheet describes Pakistan's digital
+economy across four key dimensions: digital
+economy size and activities, digital infra-
+structure and connectivity, digital skills, and
+digital government.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative   47
+Size and Activities of
+the Digital Economy
+To describe the size and activities of Pakistan's digital                                                                                                          Advanced technology products accounted for 7.88% of
+economy, we used data provided by the World Trade                                                                                                                  Pakistan's imports. The share of advanced technology
+Organization and conducted our own calculations. We                                                                                                                products in exports was lower at 1.85%, indicating a
+specifically analyzed the share of advanced technology                                                                                                             technology trade imbalance.
+                                                                                              https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37
+products
+ht ps:/ www.cepi .fr/CEPI /en/bd _modele/bd _modele_item.asp?id=37
+                                                                   in total trade, cross-border                                      trade in telecom-
+                                                                                   https://www.wto.org/english/res_e/statis_e/gstdh_mode_supply_e.htm
+munications, computer, information and audiovisual
+services, and total digitally delivered services..
+
+
+
+
+   Figure 1:                                                                                                                                                        Figure 2:
+   Telecommunications, Computer, Information and Audiovisual                                                                                                        Digital Delivered Services
+   Services.
+
+
+
+
+3000
+
+2500                                                                                                                                                               3000
+
+2000                                                                                                                                                               2500
+
+1500                                                                                                                                                               2000
+
+1000                                                                                                                                                               1500
+
+   500                                                                                                                                                             1000
+
+         0                                                                                                                                                           500
+
+                                                                                                                                                                         0
+ (USD million)                                                                                                                                                      (USD million)
+                                                 Imports                                                  Exports                                                                          Imports                     Exports
+                                          (USD 430.5 M)                                         (USD 2543.8 M)                                                                         (USD 256.87 M)             (USD 2101.47 M)
+
+
+
+
+Figure 1 provides data for Pakistan's telecommunications, computer,                                                                                                Figure 2 provides data for the total digitally delivered services in 2023.
+information, and audiovisual services in 2022.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                                                                                                                                           48
+Digital Infrastructure and Connectivity
+To analyze Pakistan's digital infrastructure and connectivity, we analyzed data provided by the International Telecom-
+munications Union. We focused on internet access, broadband coverage, and traffic, as well as mobile phone owner-
+ship..
+
+
+
+
+ Figure 3:
+ Digital Infrastructure and Connectivity
+
+
+
+
+01 Population Covered by at least a 4G/LTE mobile network. 76.4%
+
+02 Household having internet access                                        39%
+
+03 Individuals using internet                                              32.9%
+
+04 Mobile ownership of individuals                                        50.3%
+
+
+
+
+Figure 3 provides data to analyze Pakistan’s digital infrastructure and
+connectivity in 2022.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                         49
+Digital Skills
+To document Pakistan's digital skills, we draw on data                          5.12%
+   https://databrowser.uis.unesco.org/ We use data points relevant to digital
+by UNESCO.                                                                      were able to copy or move a file or
+skills, beginning with general education and moving to                          folder (2019)
+specific digital skills.
+
+The upper secondary education completion rate in                                1.58%
+Pakistan was 14.84% in 2007. Gross tertiary education                           had created electronic presentations
+enrollment ratio stood at 11.22% in 2023, indicating                            with presentation software (2020)
+relatively low participation in higher education. The
+adult literacy rate was 58% in 2019. Government
+expenditure on education as a percentage of GDP was                             2.41%
+4.2% in 2022.                                                                   could find, download, install and
+                                                                                configure software (2020).
+The proportion of youth and adults with basic digital
+skills in Pakistan showed low competency levels:
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                       50
+Digital Government                                                  Finally, Pakistan had drafted various strategies to
+                                                                    advance digital government in 2022:
+
+To examine the state of digital government in Pakistan,
+                                                                    01 It had a current government technology or
+we rely on the World Bank's GovTech dataset.
+               https://www.worldbank.org/en/programs/govtech/gtmi        digital transformation strategy
+Specifically, we analyze how Pakistan provides digital
+                                                                    02 It had either a strategy or program to improve
+government services, establishes institutions, and
+                                                                         digital skills in the public sector
+drafts strategies.
+                                                                    03 It had either a strategy or program to improve
+In terms of digital government services in 2022,
+                                                                         public sector innovation
+Pakistan had only a cloud strategy/policy with no
+platform yet. It did not have a government
+interoperability framework. It did not have a
+government open-source software policy or action
+plan. Pakistan did not maintain an open government
+portal or an open data portal.
+Regarding institutional frameworks for digital
+government in 2022, Pakistan had established a
+government entity focused on government technology
+or digital transformation. It had established a
+government entity focused on public sector innovation.
+Pakistan had a whole-of-government approach to
+public sector digital transformation in draft or planned.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                          51
+03
+International
+Commitments and
+Collaboration
+International
+Commitments and
+Collaboration
+The purpose of this section is to outline the existing
+international commitments of Djibouti and explain in
+which fora it engages in. We focus on international
+commitments and collaboration with a digital compo-
+nent, meaning a connection to the pertinent policy
+areas explained above.
+
+
+To outline international commitments, we analyse
+binding free trade agreements and conventions, as
+well as non-binding guidelines/recommenda-
+tions/principles and model laws. We also reference
+other commitments, both binding and non-binding. For
+each commitment, we explain whether it is binding
+and which policy area(s) it can impact. Regarding
+international fora, we analyse participation in discus-
+sions at the pluri- and multilateral level.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative          53
+                                                   01
+ 01
+
+
+                                                   02
+ 02
+
+
+
+
+                                                   03
+ 03
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative        54
+h01
+ tps:/w .unescwa.org/site/default/fies/vent/materials/Directives-Ful_0.pdf
+
+
+
+02
+
+
+
+03
+
+
+
+
+                                                                                 04
+
+
+
+
+                                                                                 05
+
+                                                                                                                                                                            https:/ www.bilaterals.org/IMG/pdf/afcfta_digital_trade_protocol_-_9_february_2024_draft.pdf
+
+                                                                                 06
+
+
+                                                                                 07
+
+
+
+htps:/w .unescwa.org/site/default/fies/vent/materials/Directives-Ful_0.pdf
+                                                                                 08
+01
+
+
+
+
+02
+
+
+                                                                             ht ps:/ smartafrica.org/wp-content/uploads/2023/1 /70 29-eng_ai-for-africa-blueprint-min.pdf
+03
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                                                                                                                                                                                       55
+           @dcorg        www.dco.org
+
+@ 2025 The Digital Cooperation Organization
+  The Critical Telecom Data and Infrastructure          The Payment Systems and Electronic Fund
+  Security Regulation, which demands the localisation   Transfers Act and its Regulations state that
+  of critical telecom data, including personal data     e-payments and associated transactions must be
+  related to licensees and customers, for example       managed domestically for better oversight.
+  voice and communication data;
+                                                        The Regulations for Technical Implementation of
+  The Data Retention of Internet Extended to Public     Mobile Banking also mandate localisation.
+  WiFi-Hotspots Regulations, which demands the
+  localisation of data from public WiFi spots; and      Furthermore, the proposed Personal Data
+                                                        Protection Final Draft Bill would mandate that
+  The Telecom Consumers Protection Regulations,         critical data must always be processed and stored
+  which requires data related to consumer               on servers within Pakistan, subject to approval from
+  interactions and transactions to be localised.        authorities. Transfers of other types of personal
+                                                        data would only be allowed if the recipient provides
+  In the financial sector, several localisation         adequate data protection measures (see section on
+  mandates apply:                                       Cross-Border Data Transfers above).
+
+
+  The Anti-Money Laundering Act mandates that
+  financial institutions store and process their data
+  within national borders.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative                                                            15
+  The Pakistan Telecommunication Authority
+  oversees the telecommunications sector, issuing
+  licences enforcing compliance and leading legal
+  investigations.
+
+
+  The Protection from Spam, Unsolicited Fraudulent
+  and Obnoxious Communication Regulations contain
+  provisions regulating the dissemination of spam,
+  fraudulent messages and other forms of unwanted
+  communication. The Telecom Consumers Protection
+  Regulations govern consumer protection in
+  commercial practices, punishing misleading or false
+  advertising. The 2016 amendment establishes
+  consumer complaint mechanisms and emphasises
+  transparency in information. The Ministry of
+  Commerce’s E-Commerce Policy aims to create a
+  broad framework for regulating e-commerce,
+  including consumer protection mechanisms.
+
+
+
+
+Pakistan - Digital Trade Acceleration Initiative        19
+           @dcorg        www.dco.org
+
+@ 2025 The Digital Cooperation Organization
+

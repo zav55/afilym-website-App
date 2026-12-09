@@ -1,0 +1,718 @@
+{
+ "fog-home-desktop": [
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JB-DESKTOP_BANNER_1.jpg?v=1793651234&width=1600",
+   "alt": "Jon Bernthal faces the camera in a gray wool overcoat against a textured stone wall while adjusting his collar beneath white Eternal Order text",
+   "w": 1440,
+   "h": 865
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/Desktop_Winter26_Banner.jpg?v=1794860687&width=1600",
+   "alt": "Fear of God stylized pale blue wordmark over a blurred dark background with Winter 26 text centered below as a graphic image",
+   "w": 1440,
+   "h": 900
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/NBA_DESKTOP_BANNER_0cdbc57f-6790-4c37-96f9-89d168483c7a_x1800.jpg?v=1792439800",
+   "alt": "Black and white street portrait of a person wearing a head covering and Knicks Essentials sweatshirt with Fear of God Fall 2026 text overlay Tops",
+   "w": 1440,
+   "h": 900
+  }
+ ],
+ "fog-home-mobile": [
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JB-Mobile_BANNER-v2.jpg?v=1796235174&width=416",
+   "alt": "Jon Bernthal faces the camera in a gray wool overcoat against a textured stone wall while adjusting his collar beneath white Eternal Order text",
+   "w": 390,
+   "h": 799
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/Mobile_Winter_26_Banner.jpg?v=1794860686&width=416",
+   "alt": "Fear of God stylized pale blue wordmark over a blurred dark background with Winter 26 text centered below as a graphic image",
+   "w": 390,
+   "h": 844
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/NBA_MOBILE_BANNERv2_x600@2x.jpg?v=1792445305",
+   "alt": "Black and white street portrait of a person wearing a head covering and Knicks Essentials sweatshirt with Fear of God Fall 2026 text overlay Tops",
+   "w": 390,
+   "h": 844
+  }
+ ],
+ "fog-collection-hoodies-desktop": [
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/0000s_0000_JUNE26_FW_ECOMM_SIG_M_L128_P_4421.jpg?v=1793208698&width=832",
+   "alt": "Signature Classic Zip Up Hoodie in gray with a hood and front pockets styled with matching relaxed trousers and sneakers on a model against a light backdrop Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01429_SIGNATURE_CLASSIC_ZIP_UP_HOODIE-ASH_HEATHER_1_e6e7cb6e-c386-4b78-8b64-d8d0b46dfea2.jpg?v=1790863582&width=832",
+   "alt": "Signature Classic Zip Up Hoodie in dark gray with full length zipper hood kangaroo pockets ribbed cuffs and subtle chest logo displayed flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/0000s_0003_JUNE26_FW_ECOMM_SIG_M_L114_P_3338.jpg?v=1793208833&width=832",
+   "alt": "Signature Classic Zip Up Hoodie in gray with a front zipper and hood styled with blue jeans and a black backpack on a model Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01429_SIGNATURE_CLASSIC_ZIP_UP_HOODIE-PYRITE_HEATHER_1_5e11a2fe-21dc-4a3e-865d-3c2a7ea0a939.jpg?v=1790789961&width=832",
+   "alt": "Signature Classic Zip Up Hoodie in gray with full length zipper hood kangaroo pockets ribbed cuffs and small chest logo displayed flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/0000s_0012_JUNE26_FW_ECOMM_SIG_M_L73_P_3347.jpg?v=1793209389&width=832",
+   "alt": "Signature Classic Zip Up Hoodie in light gray worn open over a white tee with gray trousers and a black shoulder bag on a model wearing sunglasses Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01429_SIGNATURE_CLASSIC_ZIP_UP_HOODIE-MARBLE_HEATHER_1_512bc2a7-e302-4068-b84c-342d94f2eb28.jpg?v=1790789961&width=832",
+   "alt": "Signature Classic Zip Up Hoodie in light beige with full length zipper hood kangaroo pockets ribbed cuffs and small chest logo displayed flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01437_SIGNATURE_LOUNGE_HALF_ZIP_HOODIE-STONE_1_75c233dd-c01e-48cd-b207-991e5a51a3fa.jpg?v=1790863372&width=832",
+   "alt": "Signature Lounge Half Zip Hoodie in gray shown from the front with a half zip closure hood ribbed cuffs and small chest logo as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01437_SIGNATURE_LOUNGE_HALF_ZIP_HOODIE-STONE_2_a20959f3-97b1-42fc-9260-94392054ae38.jpg?v=1790863372&width=832",
+   "alt": "Signature Lounge Half Zip Hoodie in gray shown from the back with hood ribbed cuffs and large blue Essentials script across the back as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/0000s_0021_JUNE26_FW_ECOMM_SIG_M_L33_P_2944.jpg?v=1793209912&width=832",
+   "alt": "Signature Lounge Half Zip Hoodie in dark navy worn with a gray shirt and navy shorts on a model carrying a black leather tote bag Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01437-0186_SIGNATURE_LOUNGE_HALF_ZIP_HOODIE-INK_BLACK_1.jpg?v=1790791029&width=832",
+   "alt": "Front view of a dark brown quarter zip hoodie with a structured hood long sleeves ribbed cuffs and hem and small script lettering on the left chest against a white background",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/0000s_0028_JUNE26_FW_ECOMM_SIG_M_L13_P_1358.jpg?v=1793210356&width=832",
+   "alt": "Signature Lounge Half Zip Hoodie in blue shown from the back with an Essentials logo layered over a light gray shirt and styled with a gray beanie and black duffel bag Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/0000s_0029_JUNE26_FW_ECOMM_SIG_M_L13_P_1331.jpg?v=1793210356&width=832",
+   "alt": "Signature Lounge Half Zip Hoodie in blue worn over a white shirt with matching pants and gray beanie while carrying a black bag on a model Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW00418_HEAVY_FLEECE_HALF_ZIP_HOODIE-TARMAC_1.jpg?v=1793296787&width=832",
+   "alt": "Heavy Fleece Half-Zip Hoodie in black displayed flat with a hood short front zipper oversized kangaroo pocket ribbed cuffs and hem as a casual top from Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/FALL26_ECOMM_ETRNL_L28_5666_b307ec02-c2e4-438d-b5bf-e9202ba3f239.jpg?v=1792713383&width=832",
+   "alt": "Heavy Fleece Half-Zip Hoodie in charcoal styled on a model with a hood and half zip worn over a white tee with relaxed gray pants as a casual top from Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW00418_HEAVY_FLEECE_HALF_ZIP_HOODIE-BLACK_1.jpg?v=1793296760&width=832",
+   "alt": "Heavy Fleece Half-Zip Hoodie in black displayed flat with a high hood half zipper long sleeves front pocket elastic cuffs and hem as a casual top from Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW00418_HEAVY_FLEECE_HALF_ZIP_HOODIE-BLACK_2_f6d3498c-29fb-4bac-a3ef-568824dd4350.jpg?v=1793141782&width=832",
+   "alt": "Heavy Fleece Half-Zip Hoodie in black viewed from the rear laid flat with a structured hood relaxed sleeves gathered cuffs and ribbed waistband as a top from Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW00798_HEAVY_FLEECE_HOODIE-TARMAC_1_413d3e14-0aa6-4bfb-9174-cec59fb62bc3.jpg?v=1793141805&width=832",
+   "alt": "Heavy Fleece Hoodie in black shown flat from the front with a high neck hood paneled body gathered sleeves and ribbed cuffs and hem as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW00798_HEAVY_FLEECE_HOODIE-TARMAC_2_01b8553c-0eb1-4217-9d9d-133695f854f2.jpg?v=1793141806&width=832",
+   "alt": "Heavy Fleece Hoodie in black shown flat from the back with a structured hood paneled body gathered sleeves and ribbed cuffs and hem as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01019_RAGLAN_HOODIE-TARMAC_1_d951957c-1fec-4d00-9fb2-f6d804106168.jpg?v=1793141887&width=832",
+   "alt": "Raglan Hoodie in dark gray displayed flat with a pull-on hood raglan sleeves ribbed cuffs and hem and a relaxed silhouette as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01019_RAGLAN_HOODIE-TARMAC_2_da0ecbbc-ed42-46a3-b1b9-23698ad8bbbb.jpg?v=1793141887&width=832",
+   "alt": "Raglan Hoodie in dark gray displayed flat from the back with a pull-on hood curved yoke seam ribbed cuffs and hem and relaxed long sleeves as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01019_RAGLAN_HOODIE-BLACK_1_c83c7792-5d24-4bfe-a9b7-5301ab24bbcd.jpg?v=1793141889&width=832",
+   "alt": "Raglan Hoodie in black displayed flat from the front with a pull on hood raglan sleeves ribbed cuffs and hem and a relaxed fit as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01019_RAGLAN_HOODIE-BLACK_2_354b8910-b7b6-49b6-9a05-dd80f604761b.jpg?v=1793141889&width=832",
+   "alt": "Raglan Hoodie in black shown from the back with a pull on hood curved yoke seam ribbed cuffs and hem and a relaxed fit as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01021_RAGLAN_FULL_ZIP_HOODIE-BLACK_1_c330fdde-6c4e-4ce1-8ee0-a49fe2ade62d.jpg?v=1793141892&width=832",
+   "alt": "Raglan Full Zip Hoodie in black displayed flat from the front with a full length zipper hood raglan sleeves ribbed cuffs and hem and a relaxed fit as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01021_RAGLAN_FULL_ZIP_HOODIE-BLACK_2_e583ff98-582f-4e31-ae77-ee4ec3dc8b40.jpg?v=1793141892&width=832",
+   "alt": "Raglan Full Zip Hoodie in black shown flat from the back with a hood raglan sleeves curved yoke seam ribbed cuffs and hem and relaxed fit as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_M_L63_P_1585_d7eee2ac-72d8-4f8c-8dbe-df4f70ebc228.jpg?v=1790805788&width=832",
+   "alt": "Classic Raglan Hoodie in faded gray layered beneath a muted plaid overshirt on a male model against a neutral studio background",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01062-0315_CLASSIC_RAGLAN_HOODIE-SULPHUR_BLACK_CLOUD_WASH_1_21907a81-b45e-441f-bf7d-9f57d44d9beb.jpg?v=1790780612&width=832",
+   "alt": "Classic Raglan Hoodie in mottled taupe gray with a hood ribbed cuffs and hem displayed flat against a light background",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/FALL26_ECOMM_ETRNL_L127_P_15101_116adef6-a247-498f-84d6-a8ab8d031adc.jpg?v=1792713467&width=832",
+   "alt": "Cross Hoodie shown on a model in dark navy with an oversized fit layered hood long sleeves and subtle cross graphic over a burgundy shirt as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01303_CROSS_HOODIE-BLACK_1_3c9ac33f-08a8-4991-aa71-ba7c4cc12445.jpg?v=1793141903&width=832",
+   "alt": "Cross Hoodie shown flat from the front in black with an oversized fit hood long sleeves ribbed cuffs and hem and subtle tonal chest graphic as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/FALL26_ECOMM_ETRNL_L104_P_13965_0b0cbab8-9193-4306-bede-ca8efe2938a9.jpg?v=1792713476&width=832",
+   "alt": "Hand Written Hoodie in sage green with handwritten Fear of God graphics on the hood and sleeves, styled on a model with gray layering as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/FALL26_ECOMM_ETRNL_L104_P_13981_ce4e5863-07f9-4e74-a55c-ccb46869c164.jpg?v=1792713475&width=832",
+   "alt": "Hand Written Hoodie in sage green with handwritten graphics and cross artwork on the back and sleeves shown on a model as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01371_FLIGHT_HOODIE-BLACK_1_0a1cea19-0200-4a1f-afbd-a1456c28d709.jpg?v=1793141922&width=832",
+   "alt": "Flight Hoodie in black with large Eternal lettering vintage aircraft artwork on the front and printed sleeve details shown flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01371_FLIGHT_HOODIE-BLACK_2_f3352cf8-326a-474e-a25e-15d821e4b7d8.jpg?v=1793141922&width=832",
+   "alt": "Flight Hoodie in black viewed from the back with red Fear of God lettering a vintage astronaut graphic and printed sleeve details shown flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01372_FLIGHT_HOODIE-WASHED_RED_1_80fc005c-5db3-4284-b775-e0ec8bd7997c.jpg?v=1793141925&width=832",
+   "alt": "Flight Hoodie in faded burgundy with black Eternal lettering aircraft artwork and printed sleeve details shown flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01372_FLIGHT_HOODIE-WASHED_RED_2_0ed9f8a0-0a91-4d55-9a84-5a85dd2e67f7.jpg?v=1793141926&width=832",
+   "alt": "Flight Hoodie in faded burgundy viewed from the back with cream Fear of God lettering astronaut flight artwork and printed sleeve details shown flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01373_FLIGHT_HOODIE-ARMY_GREEN_1_b64b8dac-8c81-4c46-acb0-8157a2f9391f.jpg?v=1793141927&width=832",
+   "alt": "Flight Hoodie in olive green with oversized black Eternal lettering aircraft graphic and red printed sleeve details shown flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01373_FLIGHT_HOODIE-ARMY_GREEN_2_920cb2fa-be45-4c3f-bb24-a573d9768755.jpg?v=1793141927&width=832",
+   "alt": "Flight Hoodie in olive green shown from the back with pink Fear of God lettering astronaut artwork and red printed sleeve details shown flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01382_BLACK_STAR_HOODIE-BLACK_1_eb46d5bf-2f48-4069-97eb-23f5b4bd8651.jpg?v=1793141927&width=832",
+   "alt": "Reflection Eternal Hoodie in black with cream Fear of God Eternal lettering and red green flag graphic shown from the front as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01382_BLACK_STAR_HOODIE-BLACK_2_b2bb902d-80bf-4461-a283-99b5131235fd.jpg?v=1793141927&width=832",
+   "alt": "Reflection Eternal Hoodie in black shown from the back with a large outlined star graphic and hooded pullover design as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01395_AW26_VINTAGE_POCKET_HOODIE-BLACK_1_2f6d4cfa-5c3a-40d3-b44a-bd933a3ab518.jpg?v=1793141931&width=832",
+   "alt": "AW26 Vintage Pocket Hoodie in black with red AW 26 chest graphic front pouch pocket and red sleeve text as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01395_AW26_VINTAGE_POCKET_HOODIE-BLACK_2_39bb619a-3851-471d-b83e-c88d1720eeaa.jpg?v=1793141931&width=832",
+   "alt": "AW26 Vintage Pocket Hoodie in black shown from the back with red Fear of God Eternal Order Paris Los Angeles AW 2026 lettering and sleeve graphics as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/FALL26_ECOMM_ETRNL_L88_P_12978_ea95c992-0068-4a21-80e2-f0fa215fb3bb.jpg?v=1792713480&width=832",
+   "alt": "AW26 Vintage Pocket Hoodie in dark navy worn by a model with hood up oversized AW 26 chest lettering front pouch pocket and sleeve print as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01396_AW26_VINTAGE_POCKET_HOODE-BLACK_1_c840ec55-63e5-42dc-be73-266aa1b5743e.jpg?v=1793141935&width=832",
+   "alt": "AW26 Vintage Pocket Hoodie in black shown flat with gray AW 26 chest lettering front pouch pocket and white sleeve graphics as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01396_AW26_VINTAGE_POCKET_HOODIE-WASHED_RED_1_5e7a1312-07ae-4965-a591-bfd098b1e8ce.jpg?v=1793141936&width=832",
+   "alt": "AW26 Vintage Pocket Hoodie in burgundy shown flat with white AW 26 chest lettering front pouch pocket and sleeve text as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01396_AW26_VINTAGE_POCKET_HOODIE-WASHED_RED_2_f3d92410-c28b-4aa1-94d0-fc841a99053f.jpg?v=1793141936&width=832",
+   "alt": "AW26 Vintage Pocket Hoodie in burgundy shown from the back with white Fear of God Eternal Order Paris Los Angeles AW 2026 graphic hood and sleeve text as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/0000s_0014_JUNE26_FW_ECOMM_SIG_M_L62_P_2159.jpg?v=1793209492&width=832",
+   "alt": "Signature Classic Hoodie in light gray layered over a white tee with navy trousers a black cap and gray leather tote on a model Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01454_SIGNATURE_CLASSIC_HOODIE-PYRITE_HEATHER_1_2595394b-65c6-4819-9bba-37aa34cec637.jpg?v=1790790001&width=832",
+   "alt": "Signature Classic Hoodie in light taupe with a hood kangaroo pocket ribbed cuffs and hem and small blue chest script branding displayed flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01454_SIGNATURE_CLASSIC_HOODIE-MARBLE_HEATHER_1_3fe140b9-7740-4637-b5b1-646bed91c764.jpg?v=1790790002&width=832",
+   "alt": "Signature Classic Hoodie in light taupe with blue chest script branding a kangaroo pocket hood and ribbed cuffs and hem displayed flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01454_SIGNATURE_CLASSIC_HOODIE-MARBLE_HEATHER_2_8a737ce9-617d-4ede-b433-55fa591ce6bc.jpg?v=1790790792&width=832",
+   "alt": "Signature Classic Hoodie in light taupe shown from the back with a structured hood ribbed cuffs and hem and a relaxed fit displayed flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01540-0110_COWBOYS_90S_RELAXED_HOODIE-CONCRETE_HEATHER_DARK_SAPPHIRE_1.jpg?v=1790022316&width=832",
+   "alt": "Cowboys 90s Relaxed Hoodie navy and stone color block pullover with Dallas Essentials collegiate lettering and ribbed cuffs shown as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01540-0110_COWBOYS_90S_RELAXED_HOODIE-CONCRETE_HEATHER_DARK_SAPPHIRE_2.jpg?v=1790022316&width=832",
+   "alt": "Cowboys 90s Relaxed Hoodie navy and stone color block pullover shown from the back with hood ribbed cuffs and hem as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_M_L79_2829.png?v=1790605809&width=832",
+   "alt": "Eagles 90s Relaxed Hoodie in green and white styled with beige shorts a black shoulder bag and white sneakers as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_NFL_L94_3702_85900a1a-1040-47a6-9024-c1685b7e56eb.jpg?v=1790200264&width=832",
+   "alt": "Eagles 90s Relaxed Hoodie green and cream pullover worn under a gray coat with white and green track pants shown as a Tops fashion product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_NFL_L82_2979.jpg?v=1790115350&width=832",
+   "alt": "Bears 90s Relaxed Hoodie layered under a black overcoat with black trousers and white sneakers shown on a model as a Tops fashion product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_NFL_L82_2974.jpg?v=1790100718&width=832",
+   "alt": "Bears 90s Relaxed Hoodie layered beneath a black overcoat with black trousers and white sneakers on a model carrying a black shoulder bag as a Tops fashion product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_M_L87_P_3332.jpg?v=1790199969&width=832",
+   "alt": "Falcons 90s Relaxed Hoodie layered under a taupe jacket with relaxed trousers and white sneakers on a model as a Tops fashion view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01543-0152_FALCON_90S_RELAXED_HOODIE-BLACK_1.jpg?v=1790099783&width=832",
+   "alt": "Falcons 90s Relaxed Hoodie in black with hood ribbed cuffs and hem red Atlanta Essentials lettering and NFL shield shown as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01544-0286_RAIDERS-90S_RELAXED_HOODIE-CREAM_WHITE_BLACK_1.jpg?v=1790022640&width=832",
+   "alt": "Raiders 90s Relaxed Hoodie in black and cream with Raiders Essentials lettering and NFL shield on the front as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01544-0286_RAIDERS-90S_RELAXED_HOODIE-CREAM_WHITE_BLACK_2.jpg?v=1790022640&width=832",
+   "alt": "Raiders 90s Relaxed Hoodie in black and cream with a color blocked back hood ribbed cuffs and hem as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_NFL_L76_2567.jpg?v=1790114885&width=832",
+   "alt": "Giants 90s Relaxed Hoodie shown from the back in blue and gray with a white Giants logo and color blocked fleece body styled with a gray backpack as a Tops fashion view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_NFL_L76_2529.jpg?v=1790114792&width=832",
+   "alt": "Giants 90s Relaxed Hoodie in blue and gray with New York Essentials lettering worn with gray pants white sneakers and a large tote on a model as a Tops fashion view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_M_L56_P_0888.png?v=1790606005&width=832",
+   "alt": "Browns 90s Relaxed Hoodie worn by a model under a cream jacket with matching joggers and black sneakers in a studio as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01547-0119_BROWNS_90S_RELAXED_HOODIE-WOOD_HEATHER_BLACK_OLIVE_1.jpg?v=1790022734&width=832",
+   "alt": "Browns 90s Relaxed Hoodie in dark brown with tonal color blocking subtle Essentials lettering NFL shield and ribbed cuffs shown as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01548-0135_STEELERS_90S_RELAXED_HOODIE-SEAL_HEATHER_BLACK_1.jpg?v=1790022927&width=832",
+   "alt": "Steelers 90s Relaxed Hoodie in black and gray with Pittsburgh Essentials lettering NFL shield and color blocked fleece body as a Tops product detail",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01548-0135_STEELERS_90S_RELAXED_HOODIE-SEAL_HEATHER_BLACK_2.jpg?v=1790022927&width=832",
+   "alt": "Steelers 90s Relaxed Hoodie shown from the back in black and gray with a color blocked fleece body hood and ribbed cuffs as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01550_RAVENS_90S_RELAXED_HOODIE-MARBLE_HEATHER_1.jpg?v=1790022979&width=832",
+   "alt": "Ravens 90s Relaxed Hoodie in purple and cream with Baltimore Essentials chest lettering and a color blocked fleece body and hood shown as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01550_RAVENS_90S_RELAXED_HOODIE-MARBLE_HEATHER_2.jpg?v=1790022979&width=832",
+   "alt": "Ravens 90s Relaxed Hoodie shown from the back in purple and cream with a color blocked fleece body hood and ribbed cuffs as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_M_L13_1327.jpg?v=1790804761&width=832",
+   "alt": "Classic Raglan Hoodie in blue with a white chest graphic styled on a model with a black beanie leather tote relaxed trousers and sneakers as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01766-0190_CLASSIC_RAGLAN_HOODIE-NIGHT_SEA_1_8aed2ddd-c70f-4b9f-805c-5294472bd359.jpg?v=1790780754&width=832",
+   "alt": "Classic Raglan Hoodie in dark teal with a white script chest graphic raglan sleeves drawstring hood and ribbed cuffs displayed flat as Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01501-0108_CLASSIC_HOODIE-OATMEAL_HEATHER_LIGHT_HEATHER_1_43cbf4d1-1783-4038-815e-c5c43f527eab.jpg?v=1788973636&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in heather gray shown flat with a pullover hood kangaroo pocket ribbed cuffs and hem and subtle sleeve logo detail Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01501-0108_CLASSIC_HOODIE-OATMEAL_HEATHER_LIGHT_HEATHER_2_352c0ebf-3517-4e46-b8f1-c936e9edc02f.jpg?v=1788973637&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in cream shown from the back with a hood ribbed cuffs and hem and tonal Fear of God Essentials branding Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_AO_M_L68_2909.jpg?v=1788985106&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in black shown from the back on a model with hood ribbed cuffs and bold Fear of God Essentials back branding Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01499-0152_CLASSIC_HOODIE-BLACK_1copy.jpg?v=1788973747&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in black shown flat with pullover hood kangaroo pocket ribbed cuffs and hem Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01500-0096_CLASSIC_ZIP_UP_HOODIE-WARM_HEATHER_1.jpg?v=1788968262&width=832",
+   "alt": "Essentials FW26 Classic Zip-Up Hoodie in heather gray shown flat with full zip closure hood kangaroo pockets ribbed cuffs and hem and sleeve logo detail Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01500-0096_CLASSIC_ZIP_UP_HOODIE-WARM_HEATHER_2.jpg?v=1788968261&width=832",
+   "alt": "Essentials FW26 Classic Zip-Up Hoodie in heather gray shown from the back with hood ribbed cuffs and hem and tonal Essentials Fear of God branding Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01501-0096_CLASSIC_HOODIE-WARM_HEATHER_1_198ad070-2fd1-4514-b390-8bfe2e4f655f.jpg?v=1788973809&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in heather gray shown flat with a kangaroo pocket ribbed cuffs and hem plus subtle sleeve logo detail Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01501-0096_CLASSIC_HOODIE-WARM_HEATHER_2_506a9494-0f37-424d-9fbd-5f6f9d0fafe2.jpg?v=1788973808&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in heather gray shown from the back with a hood ribbed cuffs and hem and tonal Fear of God Essentials logo Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01500-0108_CLASSIC_ZIP_UP_HOODIE-OATMEAL_HEATHER_LIGHT_HEATHER_1_74c61a6b-c1dc-49ea-b45a-131f97f4eaa2.jpg?v=1788968316&width=832",
+   "alt": "Essentials FW26 Classic Zip-Up Hoodie in cream shown flat with hood full zip kangaroo pockets ribbed cuffs and hem and subtle sleeve logo detail Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01500-0108_CLASSIC_ZIP_UP_HOODIE-OATMEAL_HEATHER_LIGHT_HEATHER_2_34c08c97-2537-4032-a846-4f3d6e366958.jpg?v=1788968316&width=832",
+   "alt": "Essentials FW26 Classic Zip-Up Hoodie in cream shown from the back with hood ribbed cuffs and hem and subtle Essentials Fear of God branding Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_AO_M_L66_2658.jpg?v=1788986759&width=832",
+   "alt": "Essentials FW26 Classic Zip-Up Hoodie in black worn by a model with raised hood full zip front and kangaroo pockets layered over a tank top Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01500-0152_CLASSIC_FULL_ZIP_HOODIE-BLACK_1.jpg?v=1788968460&width=832",
+   "alt": "Essentials FW26 Classic Zip-Up Hoodie in black laid flat showing full zip hood kangaroo pockets ribbed cuffs and hem and subtle sleeve logo detail Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_AO_M_L97_1931.jpg?v=1788985212&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in black styled with matching trousers black gloves and a leather shoulder bag featuring a small Fear of God chest logo Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01499-0152_CLASSIC_HOODIE-BLACK_1_c83f994d-998f-4d85-a3eb-98bff3edf7b3.jpg?v=1788973901&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in black with a pullover hood kangaroo pocket ribbed cuffs and hem and a small Fear of God chest logo Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_AO_M_L24_2202.jpg?v=1788984997&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in cream worn with gray trousers and a black shoulder bag showing a small Fear of God chest logo and relaxed fit Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_AO_M_L24_2221.jpg?v=1788985025&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in cream worn with wide gray trousers and a black shoulder bag showing a subtle Fear of God logo and relaxed fit Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_AO_M_L10_P_0978_f609074d-63e7-4446-975b-3432ec47750b.jpg?v=1788984971&width=832",
+   "alt": "Essentials FW26 Classic Hoodie in gray worn with black shorts and a black shoulder bag featuring a drawstring hood kangaroo pocket and subtle Fear of God chest logo Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01499-0096_CLASSIC_HOODIE-WARM_HEATHER_1_2c8d5060-5e9e-4b7e-b687-55dce1190c06.jpg?v=1788973974&width=3840",
+   "alt": "Essentials FW26 Classic Hoodie in gray with a pullover hood kangaroo pocket ribbed cuffs and subtle Essentials Fear of God chest logo Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_AO_M_L112_P_3249.jpg?v=1788986966&width=832",
+   "alt": "Embossed FW26 90s Relaxed Hoodie in gray with embossed chest lettering worn with relaxed blue jeans and black shoes against a light studio backdrop",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01506-0096_90S_HOODIE-WARM_HEATHER_1_34d94a82-b629-4461-979a-363d60216051.jpg?v=1788972956&width=3840",
+   "alt": "Embossed FW26 90s Relaxed Hoodie in gray with a roomy fit drawstring hood ribbed cuffs and subtle raised chest lettering on a white background",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_SIG_M_L03_P_0261.jpg?v=1788988861&width=832",
+   "alt": "Embossed FW26 90s Relaxed Hoodie in gray with raised chest lettering worn by a model in sunglasses and a cap carrying a black shoulder bag",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01506-0284_90S_HOODIE-ASH_HEATHER_1_9802f844-2343-4d00-a465-98c223e25212.jpg?v=1788972901&width=3840",
+   "alt": "Embossed FW26 90s Relaxed Hoodie in dark gray with tonal embossed Essentials Fear of God lettering hood ribbed cuffs and hem displayed on a white background",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01507-0096_90S_ZIP_UP_HOODIE-WARM_HEATHER_1_0e8af995-43f5-4dd5-abdc-caa379b5611c.jpg?v=1788972764&width=832",
+   "alt": "Embossed FW26 90s Relaxed Zip Up Hoodie in light gray with full front zip hood ribbed cuffs and hem and relaxed fit shown against a plain background Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01507-0096_90S_ZIP_UP_HOODIE-WARM_HEATHER_2_7deef37e-2730-4a36-9381-5a2928ba6da7.jpg?v=1788972765&width=3840",
+   "alt": "Embossed FW26 90s Relaxed Zip Up Hoodie in light gray shown from the back with tonal Essentials Fear of God lettering hood ribbed cuffs and hem Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JUNE26_FW_ECOMM_SIG_M_L76_P_3629.jpg?v=1788988895&width=832",
+   "alt": "Embossed FW26 90s Relaxed Zip-Up Hoodie in gray with raised Essentials Fear of God back lettering layered over a tee and styled with a black shoulder bag Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01507-0284_90S_ZIP_UP_HOODIE-ASH_HEATHER_1_abce25e5-7d32-4b00-bc20-2530205ba097.jpg?v=1788972791&width=3840",
+   "alt": "Embossed FW26 90s Relaxed Zip-Up Hoodie in charcoal gray with full front zip hood ribbed cuffs and hem shown against a plain background Tops",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01558-0112_BILLS_90S_RELAXED_HOODIE-HEATHER_STONE_DARK_HEATHER_STONE_1.jpg?v=1790023405&width=832",
+   "alt": "Bills 90s Relaxed Hoodie in cream fleece with Buffalo Essentials lettering NFL shield and color blocked panel as a Tops product view",
+   "w": 438,
+   "h": 584
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01558-0112_BILLS_90S_RELAXED_HOODIE-HEATHER_STONE_DARK_HEATHER_STONE_2.jpg?v=1790023405&width=3840",
+   "alt": "Bills 90s Relaxed Hoodie shown from the back in cream fleece with a color blocked panel hood and ribbed cuffs and hem as a Tops product view",
+   "w": 438,
+   "h": 584
+  }
+ ],
+ "fog-collection-hoodies-mobile": [],
+ "fog-product-desktop": [
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_M_L89_P_3470_f4827310-b57c-4d6f-8728-4de8fad13f8f.jpg?v=1790805863&width=1200",
+   "alt": "Classic Raglan Hoodie in taupe shown from the back with a raised hood oversized white Essentials Rain graphic and black shoulder bag as Tops",
+   "w": 441,
+   "h": 588.109375
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01623-0293_CLASSIC_RAGLAN-WASHED_CLAY_1_74913f75-7be0-4de7-bbd6-560f65e0ed32.jpg?v=1790780699&width=1200",
+   "alt": "Classic Raglan Hoodie in taupe displayed flat with a raised hood long sleeves ribbed cuffs and hem and a centered white graphic logo as Tops",
+   "w": 441,
+   "h": 587.9375
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01623-0293_CLASSIC_RAGLAN-WASHED_CLAY_2_1ad6c0c6-078d-4247-a482-241342bdb361.jpg?v=1790780699&width=1200",
+   "alt": "Classic Raglan Hoodie in taupe displayed flat from the back with a raised hood long sleeves ribbed cuffs and hem and a centered white Essentials Racing graphic as Tops",
+   "w": 441,
+   "h": 587.9375
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01623-0293_CLASSIC_RAGLAN-WASHED_CLAY_3_3c4ce3a7-cc53-47d7-b818-823ae9bf7122.jpg?v=1790780699&width=1200",
+   "alt": "Classic Raglan Hoodie in taupe shown in close detail with a bold white graphic logo on soft fabric as Tops",
+   "w": 441,
+   "h": 587.9375
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01623-0293_CLASSIC_RAGLAN-WASHED_CLAY_4_f25e6d05-d6c8-43a0-8cc6-75f80b37e1b3.jpg?v=1790780700&width=1200",
+   "alt": "Classic Raglan Hoodie in taupe shown close up with a bold white Essentials Racing graphic across soft fabric as Tops",
+   "w": 441,
+   "h": 587.9375
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/FALL26_ECOMM_ETRNL_L80_12608_e43a8369-91e0-4da5-b4e6-ade636a04aff.jpg?v=1792713463&width=832",
+   "alt": "Cotton Rayon Relaxed Polo in white worn by a model with a high collar short sleeves and oversized fit styled with gray trousers for Tops",
+   "w": 331,
+   "h": 441.421875
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01025_RELAXED_POLO-PFD_WHITE_1.jpg?v=1796230916&width=352",
+   "alt": "Cotton Rayon Relaxed Polo in off white shown laid flat with wide short sleeves relaxed silhouette and classic polo collar as Tops",
+   "w": 331,
+   "h": 441.421875
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_M_L67_P_1797_3015009f-fa70-4f45-9246-08f0782599f1.jpg?v=1790805771&width=832",
+   "alt": "Felted Wool Box Pleat Wide Leg Trousers in gray shown on a model with front pleats relaxed wide leg silhouette and tailored waistband as Bottoms",
+   "w": 331,
+   "h": 441.328125
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW00912_BOX_PLEAT_WIDE_LEG_TROUSERS-LIGHT_MILITARY_MELANGE_1.jpg?v=1796230873&width=352",
+   "alt": "Felted Wool Box Pleat Wide Leg Trousers in taupe gray shown flat with a drawstring waistband front pleats and relaxed wide leg silhouette as Bottoms",
+   "w": 331,
+   "h": 441.328125
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/JULY_ESSENTIALS_FALL26_ECOMM_M_L89_P_3470_f4827310-b57c-4d6f-8728-4de8fad13f8f.jpg?v=1790805863&width=1200",
+   "alt": "Classic Raglan Hoodie in taupe shown from the back with a raised hood oversized white Essentials Rain graphic and black shoulder bag as Tops",
+   "w": 322,
+   "h": 429.40625
+  },
+  {
+   "src": "https://fearofgod.com/cdn/shop/files/RW01623-0293_CLASSIC_RAGLAN-WASHED_CLAY_1_74913f75-7be0-4de7-bbd6-560f65e0ed32.jpg?v=1790780699&width=1200",
+   "alt": "Classic Raglan Hoodie in taupe displayed flat with a raised hood long sleeves ribbed cuffs and hem and a centered white graphic logo as Tops",
+   "w": 322,
+   "h": 429.40625
+  }
+ ],
+ "stussy-collection-sweats-desktop": [],
+ "stussy-collection-sweats-mobile": [],
+ "stussy-product-desktop": [
+  {
+   "src": "https://www.stussy.com/cdn/shop/files/118634_REDD_3.jpg?v=1792531676&width=1440",
+   "alt": "Sweats Zip Hoodie Unisex Long Sleeve In Red",
+   "w": 648,
+   "h": 810
+  },
+  {
+   "src": "https://www.stussy.com/cdn/shop/files/118634_REDD_4.jpg?v=1792531670&width=1440",
+   "alt": "Sweats Zip Hoodie Unisex Long Sleeve In Red",
+   "w": 648,
+   "h": 810
+  },
+  {
+   "src": "https://www.stussy.com/cdn/shop/files/118634_REDD_1.jpg?v=1792531670&width=1440",
+   "alt": "Sweats Zip Hoodie Unisex Long Sleeve In Red",
+   "w": 648,
+   "h": 810.4375
+  },
+  {
+   "src": "https://www.stussy.com/cdn/shop/files/118634_REDD_2.jpg?v=1792531670&width=1440",
+   "alt": "Sweats Zip Hoodie Unisex Long Sleeve In Red",
+   "w": 648,
+   "h": 810.4375
+  }
+ ],
+ "stussy-home-mobile": []
+}

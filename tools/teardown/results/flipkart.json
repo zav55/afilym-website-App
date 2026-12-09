@@ -1,0 +1,1192 @@
+{
+ "key": "flipkart",
+ "robotsGroup": "*",
+ "when": "2026-12-06T15:01:55.501Z",
+ "homeAllowed": {
+  "ok": true,
+  "rule": null
+ },
+ "desktop": {
+  "label": "home-desktop",
+  "url": "https://www.flipkart.com/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "private, no-cache, no-store, must-revalidate",
+   "content-encoding": "br",
+   "content-security-policy": "default-src 'self' https://*.flipkart.com https://*.flixcart.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:",
+   "set-cookie": "T,SN,at,K-ACTION,ud,bm_s,bm_so",
+   "x-akamai-transformed": "0 - 0 -",
+   "x-request-id": "BR-d589d294-5f15-4184-a6aa-d461587af3b9"
+  },
+  "wallLoadMs": 2596,
+  "finalUrl": "https://www.flipkart.com/",
+  "perf": {
+   "ttfb": 878,
+   "dcl": 1842,
+   "load": 2590,
+   "fcp": 1408,
+   "lcp": 1716,
+   "lcpEl": "IMG.",
+   "cls": null,
+   "htmlTransfer": 189927,
+   "htmlDecoded": 1377114,
+   "resByInitiator": {
+    "link": 8,
+    "img": 93,
+    "script": 17,
+    "fetch": 28,
+    "xmlhttprequest": 6
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 181,
+   "kb": 7280
+  },
+  "shot": "flipkart-home-desktop.png",
+  "aboveFold": "Location not set Select delivery location Login Login More Cart For You Fashion Mobiles Electronics Beauty Home Appliances Toys, baby care Food and healthcare Auto accessories Sports & fitness Furniture Books 2 Wheeleers People also viewed Men's Shoes Min. 40% Off Comfy Feels From ₹199 Top 10 Brands Min. 50% Off Most-loved Special offer Interesting finds Bestsellers Min. 70% Off Best Deals Top Rat",
+  "analysis": {
+   "title": "Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!",
+   "url": "https://www.flipkart.com/",
+   "lang": "en-IN",
+   "dir": "",
+   "tech": [
+    "React",
+    "Webpack",
+    "Loadable components",
+    "New Relic",
+    "Service worker"
+   ],
+   "scriptHosts": [
+    [
+     "static-assets-web.flixcart.com",
+     5
+    ],
+    [
+     "www.flipkart.com",
+     2
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width,minimum-scale=1,user-scalable=no",
+    "theme-color": "#56ADFF"
+   },
+   "ldjson": [
+    "Organization"
+   ],
+   "preconnect": [
+    "1.rome.api.flipkart.com",
+    "2.rome.api.flipkart.com",
+    "static-assets-web.flixcart.com",
+    "rukminim2.flixcart.com"
+   ],
+   "preload": [
+    "font:Inter-Regular.woff2",
+    "font:Inter-SemiBold.woff2",
+    "font:Inter-Bold.woff2",
+    "image:765532a51cc05b42.png?q=20"
+   ],
+   "fonts": [
+    [
+     "inter_regular",
+     1145
+    ],
+    [
+     "inter_semi_bold",
+     583
+    ],
+    [
+     "inter_bold",
+     142
+    ],
+    [
+     "-apple-system",
+     12
+    ],
+    [
+     "Roboto",
+     12
+    ],
+    [
+     "Roboto-Medium",
+     12
+    ]
+   ],
+   "loadedFonts": [
+    "Roboto 400",
+    "inter_regular 400",
+    "inter_bold 700",
+    "inter_semi_bold 600"
+   ],
+   "textColors": [
+    [
+     "rgb(255, 255, 255)",
+     925
+    ],
+    [
+     "rgb(0, 0, 0)",
+     295
+    ],
+    [
+     "rgb(51, 51, 51)",
+     156
+    ],
+    [
+     "rgb(31, 31, 31)",
+     142
+    ],
+    [
+     "rgba(0, 0, 0, 0.6)",
+     132
+    ],
+    [
+     "rgb(135, 135, 135)",
+     80
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     13702
+    ],
+    [
+     "rgb(241, 243, 246)",
+     2151
+    ],
+    [
+     "rgba(0, 0, 0, 0.6)",
+     1296
+    ],
+    [
+     "rgb(240, 242, 245)",
+     619
+    ],
+    [
+     "rgb(0, 0, 0)",
+     619
+    ],
+    [
+     "rgb(232, 63, 1)",
+     484
+    ],
+    [
+     "rgb(1, 47, 226)",
+     242
+    ],
+    [
+     "rgb(40, 116, 240)",
+     143
+    ],
+    [
+     "rgba(255, 255, 255, 0)",
+     71
+    ],
+    [
+     "rgb(250, 246, 222)",
+     33
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Continue",
+     "bg": "rgb(194, 194, 194)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "h": 40,
+     "fw": "500",
+     "border": ""
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "Search for Products, Brands and More",
+     "name": "q",
+     "w": 821,
+     "h": 40,
+     "top": 78,
+     "hasForm": true,
+     "selects": [],
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "rgb(61, 61, 61)",
+     "autocomplete": "off",
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "Search Icon",
+    "Login",
+    "New customer?Sign Up",
+    "My Profile",
+    "Flipkart Plus Zone",
+    "Orders",
+    "Wishlist",
+    "Become a Seller",
+    "Rewards",
+    "Gift Cards",
+    "Notification Preferences",
+    "24x7 Customer Care",
+    "Advertise",
+    "Download App",
+    "Login",
+    "More",
+    "Become a Seller",
+    "Notification Settings",
+    "24x7 Customer Care",
+    "Advertise on Flipkart",
+    "Cart"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 3559,
+     "tag": "div",
+     "cls": "",
+     "title": "Flipkart: India's Ultimate One-Stop Online Shopping Destinat",
+     "imgs": 130,
+     "links": 480
+    },
+    {
+     "top": 66,
+     "h": 64,
+     "tag": "header",
+     "cls": "Csk5Ae _1psv1ze30 _1psv1ze59 _1psv1ze9x _1psv1ze7o",
+     "title": "",
+     "imgs": 20,
+     "links": 22
+    },
+    {
+     "top": 186,
+     "h": 528,
+     "tag": "div",
+     "cls": "q7ywiQ",
+     "title": "",
+     "imgs": 1,
+     "links": 2
+    },
+    {
+     "top": 3184,
+     "h": 375,
+     "tag": "footer",
+     "cls": "wzLzb3",
+     "title": "",
+     "imgs": 9,
+     "links": 31
+    }
+   ],
+   "docHeight": 3559,
+   "domNodes": 2215,
+   "imgCount": 131,
+   "lazyImgs": 127,
+   "bodyTextSample": "Location not set Select delivery location Login Login More Cart For You Fashion Mobiles Electronics Beauty Home Appliances Toys, baby care Food and healthcare Auto accessories Sports & fitness Furniture Books 2 Wheeleers People also viewed Men's Shoes Min. 40% Off Comfy Feels From ₹199 Top 10 Brands Min. 50% Off Most-loved Special offer Interesting finds Bestsellers Min. 70% Off Best Deals Top Rated Most Loved Top Rated In Focus Now Min. 70% Off Top deals on tech Top deals on everyday living Winter Essentials Men's Sweatshirts Min. 50% Off Mobiles Min. 50% Off Women's Jeans Hand-picked Women's"
+  },
+  "netTotal": {
+   "reqs": 185,
+   "kb": 7302,
+   "byType": {
+    "Document": 1,
+    "Image": 100,
+    "Font": 3,
+    "Stylesheet": 4,
+    "Script": 17,
+    "Preflight": 22,
+    "Fetch": 15,
+    "XHR": 6
+   },
+   "kbByType": {
+    "Document": 189,
+    "Image": 1231,
+    "Font": 29,
+    "Stylesheet": 16,
+    "Script": 3442,
+    "Preflight": 0,
+    "Fetch": 2392,
+    "XHR": 4
+   },
+   "failed": 16,
+   "thirdPartyHosts": [
+    [
+     "static-assets-web.flixcart.com",
+     81
+    ],
+    [
+     "rukminim2.flixcart.com",
+     72
+    ],
+    [
+     "bam.nr-data.net",
+     5
+    ],
+    [
+     "js-agent.newrelic.com",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ]
+  }
+ },
+ "mobile": {
+  "label": "home-mobile",
+  "url": "https://www.flipkart.com/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "private, no-cache, no-store, must-revalidate",
+   "content-encoding": "br",
+   "content-security-policy": "default-src 'self' https://*.flipkart.com https://*.flixcart.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:",
+   "set-cookie": "T,SN,at,K-ACTION,ud,bm_s,bm_so",
+   "x-akamai-transformed": "0 - 0 -",
+   "x-request-id": "BR-6e3e482f-bbf2-4a44-b810-19746243c5a7"
+  },
+  "wallLoadMs": 2164,
+  "finalUrl": "https://www.flipkart.com/",
+  "perf": {
+   "ttfb": 972,
+   "dcl": 1770,
+   "load": 2160,
+   "fcp": 1188,
+   "lcp": 1340,
+   "lcpEl": "IMG.",
+   "cls": null,
+   "htmlTransfer": 188055,
+   "htmlDecoded": 1294020,
+   "resByInitiator": {
+    "link": 6,
+    "img": 72,
+    "script": 17,
+    "fetch": 27,
+    "xmlhttprequest": 7
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 137,
+   "kb": 6898
+  },
+  "shot": "flipkart-home-mobile.png",
+  "aboveFold": "Location not set Select delivery location Search for Products For You Fashion Mobiles Electronics Beauty Home Appliances Toys, baby care Food and healthcare Auto accessories Sports & fitness Furniture Books 2 Wheeleers On everybody's list Top Collection Min. 70% Off Grab Now Min. 70% Off Trending From ₹799 Popular Special offer Interesting finds Comfy Feels From ₹199 Top 10 Brands Min. 50% Off Mos",
+  "analysis": {
+   "title": "Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!",
+   "url": "https://www.flipkart.com/",
+   "lang": "en-IN",
+   "dir": "",
+   "tech": [
+    "React",
+    "Webpack",
+    "Loadable components",
+    "New Relic",
+    "Service worker",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "static-assets-web.flixcart.com",
+     6
+    ],
+    [
+     "www.flipkart.com",
+     2
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width,minimum-scale=1,user-scalable=no",
+    "theme-color": "#56ADFF"
+   },
+   "ldjson": [
+    "Organization"
+   ],
+   "preconnect": [
+    "1.rome.api.flipkart.com",
+    "2.rome.api.flipkart.com",
+    "static-assets-web.flixcart.com",
+    "rukminim3.flixcart.com"
+   ],
+   "preload": [
+    "font:Inter-Regular.woff2",
+    "font:Inter-SemiBold.woff2",
+    "font:Inter-Bold.woff2",
+    "image:9443a47732ef6d06.png?q=20"
+   ],
+   "fonts": [
+    [
+     "inter_regular",
+     357
+    ],
+    [
+     "inter_bold",
+     271
+    ],
+    [
+     "inter_semi_bold",
+     44
+    ],
+    [
+     "-apple-system",
+     12
+    ]
+   ],
+   "loadedFonts": [
+    "Roboto 400",
+    "inter_regular 400",
+    "inter_bold 700",
+    "inter_semi_bold 600"
+   ],
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     282
+    ],
+    [
+     "rgb(51, 51, 51)",
+     143
+    ],
+    [
+     "rgb(255, 255, 255)",
+     127
+    ],
+    [
+     "rgb(33, 33, 33)",
+     48
+    ],
+    [
+     "rgb(31, 31, 31)",
+     37
+    ],
+    [
+     "rgb(18, 84, 231)",
+     28
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     4712
+    ],
+    [
+     "rgb(232, 63, 1)",
+     479
+    ],
+    [
+     "rgb(240, 242, 245)",
+     348
+    ],
+    [
+     "rgb(0, 0, 0)",
+     348
+    ],
+    [
+     "rgba(255, 255, 255, 0)",
+     62
+    ],
+    [
+     "rgb(255, 229, 31)",
+     8
+    ],
+    [
+     "rgba(0, 0, 0, 0.13)",
+     1
+    ],
+    [
+     "rgb(23, 23, 23)",
+     0
+    ],
+    [
+     "rgb(17, 98, 242)",
+     0
+    ]
+   ],
+   "ctas": [],
+   "search": [],
+   "navLinks": [],
+   "sections": [
+    {
+     "top": 0,
+     "h": 3452,
+     "tag": "div",
+     "cls": "",
+     "title": "Flipkart: India's Ultimate One-Stop Online Shopping Destinat",
+     "imgs": 74,
+     "links": 414
+    },
+    {
+     "top": 780,
+     "h": 64,
+     "tag": "div",
+     "cls": "IE8YaX",
+     "title": "",
+     "imgs": 0,
+     "links": 4
+    }
+   ],
+   "docHeight": 3452,
+   "domNodes": 1917,
+   "imgCount": 74,
+   "lazyImgs": 69,
+   "bodyTextSample": "Location not set Select delivery location Search for Products For You Fashion Mobiles Electronics Beauty Home Appliances Toys, baby care Food and healthcare Auto accessories Sports & fitness Furniture Books 2 Wheeleers On everybody's list Top Collection Min. 70% Off Grab Now Min. 70% Off Trending From ₹799 Popular Special offer Interesting finds Comfy Feels From ₹199 Top 10 Brands Min. 50% Off Most-loved Special offer Best Deal Under ₹469 Top deals on tech Top deals on everyday living Popular nearby Most-loved Special offer Top Picks Special offer Lowest Price Ever! From ₹129 Dhamakedar Deals "
+  },
+  "netTotal": {
+   "reqs": 155,
+   "kb": 7185,
+   "byType": {
+    "Font": 3,
+    "Document": 1,
+    "Script": 17,
+    "Image": 88,
+    "Stylesheet": 2,
+    "Preflight": 7,
+    "Fetch": 28,
+    "XHR": 7
+   },
+   "kbByType": {
+    "Font": 29,
+    "Document": 188,
+    "Script": 2907,
+    "Image": 1098,
+    "Stylesheet": 7,
+    "Preflight": 0,
+    "Fetch": 2953,
+    "XHR": 4
+   },
+   "failed": 1,
+   "thirdPartyHosts": [
+    [
+     "rukminim3.flixcart.com",
+     74
+    ],
+    [
+     "static-assets-web.flixcart.com",
+     54
+    ],
+    [
+     "bam.nr-data.net",
+     6
+    ],
+    [
+     "js-agent.newrelic.com",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ]
+  }
+ },
+ "candidates": {
+  "cat": [
+   "https://www.flipkart.com/ss-26-base-inline-at-store",
+   "https://www.flipkart.com/mobile-phones-store",
+   "https://www.flipkart.com/new-elec-clp-march-at-store",
+   "https://www.flipkart.com/bpc-bau-new-inline-at-store",
+   "https://www.flipkart.com/home-kitchen-25-at-store",
+   "https://www.flipkart.com/tv-and-appliances-inline-ab-at-store",
+   "https://www.flipkart.com/toysbc-new26-inline-at-store",
+   "https://www.flipkart.com/fnhc-2025-new-at-store"
+  ],
+  "prod": [
+   "https://www.flipkart.com/samsung-galaxy-s25-fe-5g-jetblack-128-gb/p/itm90e887b150eea?pid=MOBHQCH6FPTX5FZ2&marketplace=FLIPKART&lid=LSTMOBHQCH6FPTX5FZ26HBEZT&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=CMT0ERYLADJL_IAD",
+   "https://www.flipkart.com/mivi-one-5g-green-128-gb/p/itm596121720eed0?pid=MOBHR3ZPGHBTGAUG&marketplace=FLIPKART&lid=LSTMOBHR3ZPGHBTGAUG0YU7DT&fm=organic&pageUID=1796384229514&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=ZL3J1GWX5U4H_AD",
+   "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-navy-128-gb/p/itm957543a944c80?pid=MOBHQDMKCCDK2VT7&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=1RTEIQ6J7IDG_AD",
+   "https://www.flipkart.com/hmd-vibe2-pro-5g-silver-mist-128-gb/p/itmce1d6a83a75e0?pid=MOBHQZZ886KTTYVW&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=KTBG0U3Q27G7_AD",
+   "https://www.flipkart.com/hmd-vibe2-5g-nordic-blue-128-gb/p/itm71c3ae6df2a26?pid=MOBHN6XYNGZQCBWB&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=6XZN6B0NDECL_AD",
+   "https://www.flipkart.com/hmd-rise-4g/p/itm8a5d87820518c?pid=MOBHST5JGGDTCETF&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=31SSWWHUZ5PO_AD",
+   "https://www.flipkart.com/nothing-phone-4b-black-128-gb/p/itm939608b40adbb?pid=MOBHQENAAVZ8F6YP&param=36467",
+   "https://www.flipkart.com/ai-nova-2-power-5g-deep-purple-128-gb/p/itmd537e6d254e7c?pid=MOBHQZVXE9ZJY8GS&param=36467"
+  ]
+ },
+ "category": {
+  "label": "category",
+  "url": "https://www.flipkart.com/ss-26-base-inline-at-store",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "private, no-cache, no-store, must-revalidate",
+   "content-encoding": "br",
+   "content-security-policy": "default-src 'self' https://*.flipkart.com https://*.flixcart.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:",
+   "set-cookie": "T,SN,at,K-ACTION,ud,bm_s,bm_so",
+   "x-akamai-transformed": "0 - 0 -",
+   "x-request-id": "BR-39c1a687-7bef-43c9-9f71-542851e1ea25"
+  },
+  "wallLoadMs": 2309,
+  "finalUrl": "https://www.flipkart.com/ss-26-base-inline-at-store",
+  "perf": {
+   "ttfb": 1118,
+   "dcl": 1870,
+   "load": 2306,
+   "fcp": 1312,
+   "lcp": 1936,
+   "lcpEl": "IMG.",
+   "cls": null,
+   "htmlTransfer": 220593,
+   "htmlDecoded": 2445393,
+   "resByInitiator": {
+    "link": 6,
+    "img": 144,
+    "script": 15,
+    "fetch": 25,
+    "xmlhttprequest": 6
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 219,
+   "kb": 6408
+  },
+  "shot": "flipkart-category-desktop.png",
+  "aboveFold": "Location not set Select delivery location Login Login More Cart For You Fashion Mobiles Electronics Beauty Home Appliances Toys, baby care Food and healthcare Auto accessories Sports & fitness Furniture Books 2 Wheeleers Wedding store Jackets... Shirts,tees Sports shoes Watches Kids Clothings Backpacks Jeans,trousers Kurta pajama Athleisure Trackpants Clogs Sneakers Tracksuits Suits,blazer Trunk,v",
+  "analysis": {
+   "title": "Ss 26 Base Inline At Store Online - Buy Ss 26 Base Inline At Online at Best Price in India | Flipkart.com",
+   "url": "https://www.flipkart.com/ss-26-base-inline-at-store",
+   "lang": "en-IN",
+   "dir": "",
+   "tech": [
+    "React",
+    "Webpack",
+    "Loadable components",
+    "New Relic",
+    "Service worker"
+   ],
+   "scriptHosts": [
+    [
+     "static-assets-web.flixcart.com",
+     5
+    ],
+    [
+     "www.flipkart.com",
+     2
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width,minimum-scale=1,user-scalable=no",
+    "theme-color": "#56ADFF"
+   },
+   "ldjson": [],
+   "preconnect": [
+    "1.rome.api.flipkart.com",
+    "2.rome.api.flipkart.com",
+    "static-assets-web.flixcart.com",
+    "rukminim2.flixcart.com"
+   ],
+   "preload": [
+    "font:Inter-Regular.woff2",
+    "font:Inter-SemiBold.woff2",
+    "font:Inter-Bold.woff2"
+   ],
+   "fonts": [
+    [
+     "inter_semi_bold",
+     969
+    ],
+    [
+     "Roboto",
+     542
+    ],
+    [
+     "inter_regular",
+     178
+    ],
+    [
+     "inter_bold",
+     7
+    ]
+   ],
+   "loadedFonts": [
+    "Roboto 400",
+    "inter_regular 400",
+    "inter_bold 700",
+    "inter_semi_bold 600"
+   ],
+   "textColors": [
+    [
+     "rgb(255, 255, 255)",
+     819
+    ],
+    [
+     "rgb(33, 33, 33)",
+     368
+    ],
+    [
+     "rgb(0, 0, 0)",
+     164
+    ],
+    [
+     "rgb(51, 51, 51)",
+     156
+    ],
+    [
+     "rgb(135, 135, 135)",
+     104
+    ],
+    [
+     "rgb(18, 84, 231)",
+     24
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     7776
+    ],
+    [
+     "rgb(241, 243, 246)",
+     3082
+    ],
+    [
+     "rgba(255, 255, 255, 0)",
+     71
+    ],
+    [
+     "rgb(250, 246, 222)",
+     33
+    ],
+    [
+     "rgb(42, 85, 229)",
+     14
+    ],
+    [
+     "rgb(255, 229, 31)",
+     6
+    ],
+    [
+     "rgb(240, 240, 240)",
+     6
+    ],
+    [
+     "rgb(17, 98, 242)",
+     0
+    ],
+    [
+     "rgb(219, 219, 219)",
+     0
+    ],
+    [
+     "rgb(135, 135, 135)",
+     0
+    ]
+   ],
+   "ctas": [],
+   "search": [
+    {
+     "placeholder": "Search for Products, Brands and More",
+     "name": "q",
+     "w": 821,
+     "h": 40,
+     "top": 78,
+     "hasForm": true,
+     "selects": [],
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "rgb(61, 61, 61)",
+     "autocomplete": "off",
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "Search Icon",
+    "Login",
+    "New customer?Sign Up",
+    "My Profile",
+    "Flipkart Plus Zone",
+    "Orders",
+    "Wishlist",
+    "Become a Seller",
+    "Rewards",
+    "Gift Cards",
+    "Notification Preferences",
+    "24x7 Customer Care",
+    "Advertise",
+    "Download App",
+    "Login",
+    "More",
+    "Become a Seller",
+    "Notification Settings",
+    "24x7 Customer Care",
+    "Advertise on Flipkart",
+    "Cart"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 10231,
+     "tag": "div",
+     "cls": "",
+     "title": "",
+     "imgs": 337,
+     "links": 353
+    },
+    {
+     "top": 66,
+     "h": 64,
+     "tag": "header",
+     "cls": "Csk5Ae _1psv1ze30 _1psv1ze59 _1psv1ze9x _1psv1ze7o",
+     "title": "",
+     "imgs": 20,
+     "links": 22
+    },
+    {
+     "top": 9856,
+     "h": 375,
+     "tag": "footer",
+     "cls": "wzLzb3",
+     "title": "",
+     "imgs": 9,
+     "links": 31
+    }
+   ],
+   "docHeight": 10231,
+   "domNodes": 4013,
+   "imgCount": 337,
+   "lazyImgs": 316,
+   "bodyTextSample": "Location not set Select delivery location Login Login More Cart For You Fashion Mobiles Electronics Beauty Home Appliances Toys, baby care Food and healthcare Auto accessories Sports & fitness Furniture Books 2 Wheeleers Wedding store Jackets... Shirts,tees Sports shoes Watches Kids Clothings Backpacks Jeans,trousers Kurta pajama Athleisure Trackpants Clogs Sneakers Tracksuits Suits,blazer Trunk,vest Trends Style Hub Shop now! Winter store Kurta sets Jackets Casual shoes Trolley, Bags Jewellery Sarees Dresses Kurtis Women shoes Nightsuits Lehenga cholis Jeans Heels & flats Blouses Slides Shop "
+  },
+  "netTotal": {
+   "reqs": 219,
+   "kb": 6408,
+   "byType": {
+    "Document": 1,
+    "Stylesheet": 3,
+    "Font": 3,
+    "Image": 145,
+    "Script": 15,
+    "Preflight": 20,
+    "Fetch": 10,
+    "XHR": 6
+   },
+   "kbByType": {
+    "Document": 220,
+    "Stylesheet": 10,
+    "Font": 29,
+    "Image": 1858,
+    "Script": 3251,
+    "Preflight": 0,
+    "Fetch": 1037,
+    "XHR": 4
+   },
+   "failed": 16,
+   "thirdPartyHosts": [
+    [
+     "rukminim2.flixcart.com",
+     128
+    ],
+    [
+     "static-assets-web.flixcart.com",
+     68
+    ],
+    [
+     "bam.nr-data.net",
+     5
+    ],
+    [
+     "js-agent.newrelic.com",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ]
+  }
+ },
+ "product": {
+  "label": "product",
+  "url": "https://www.flipkart.com/samsung-galaxy-s25-fe-5g-jetblack-128-gb/p/itm90e887b150eea?pid=MOBHQCH6FPTX5FZ2&marketplace=FLIPKART&lid=LSTMOBHQCH6FPTX5FZ26HBEZT&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=CMT0ERYLADJL_IAD",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "private, no-cache, no-store, must-revalidate",
+   "content-encoding": "br",
+   "content-security-policy": "default-src 'self' https://*.flipkart.com https://*.flixcart.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:",
+   "set-cookie": "T,SN,at,K-ACTION,ud,bm_s,bm_so",
+   "x-akamai-transformed": "0 - 0 -",
+   "x-request-id": "BR-9ba6ff5e-ded0-4a6a-bbef-32267da6aeb0"
+  },
+  "wallLoadMs": 2165,
+  "finalUrl": "https://www.flipkart.com/samsung-galaxy-s25-fe-5g-jetblack-128-gb/p/itm90e887b150eea?pid=MOBHQCH6FPTX5FZ2&marketplace=FLIPKART&lid=LSTMOBHQCH6FPTX5FZ26HBEZT&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=CMT0ERYLADJL_IAD",
+  "perf": {
+   "ttfb": 1092,
+   "dcl": 1772,
+   "load": 2159,
+   "fcp": 1276,
+   "lcp": 1408,
+   "lcpEl": "IMG.",
+   "cls": null,
+   "htmlTransfer": 201355,
+   "htmlDecoded": 1877440,
+   "resByInitiator": {
+    "link": 8,
+    "script": 18,
+    "img": 74,
+    "fetch": 17,
+    "xmlhttprequest": 6
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 137,
+   "kb": 9918
+  },
+  "shot": "flipkart-product-desktop.png",
+  "aboveFold": "Login Login More Cart Home / Mobiles & Accessories / Mobiles / Samsung Mobiles / Galaxy S25 FE 5G (Jetblack, 128 GB) Key Highlights Key Highlights Key Highlights Key Highlights Key Highlights +16 Mivi One 5G (Burgundy, 128 GB) 35% 25,999 ₹16,999 AD Mivi One 5G (Blue, 128 GB) 32% 21,999 ₹14,999 AD Mivi One 5G (Green, 128 GB) 31% 23,999 ₹16,499 AD Mivi One 5G (Burgundy, 128 GB) 35% 25,999 ₹16,999 AD",
+  "analysis": {
+   "title": "Samsung Galaxy S25 FE 5G (128 GB Storage, 8 GB RAM) Online at Best Price On Flipkart.com",
+   "url": "https://www.flipkart.com/samsung-galaxy-s25-fe-5g-jetblack-128-gb/p/itm90e887b150eea?pid=MOBHQCH6FPTX5FZ2&marketplace=FLIPKART&lid=LSTMOBHQCH6FPTX5FZ26HBEZT&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=CMT0ERYLADJL_IAD",
+   "lang": "en-IN",
+   "dir": "",
+   "tech": [
+    "React",
+    "Webpack",
+    "Loadable components",
+    "New Relic",
+    "Service worker"
+   ],
+   "scriptHosts": [
+    [
+     "static-assets-web.flixcart.com",
+     6
+    ],
+    [
+     "www.flipkart.com",
+     2
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width,minimum-scale=1,user-scalable=no",
+    "theme-color": "#CFEBFE"
+   },
+   "ldjson": [
+    "Product"
+   ],
+   "preconnect": [
+    "1.rome.api.flipkart.com",
+    "2.rome.api.flipkart.com",
+    "static-assets-web.flixcart.com",
+    "rukminim2.flixcart.com"
+   ],
+   "preload": [
+    "font:Inter-Regular.woff2",
+    "font:Inter-SemiBold.woff2",
+    "font:Inter-Bold.woff2",
+    "image:-original-imahrju566uwzv7g.jpeg?q=20",
+    "image:"
+   ],
+   "fonts": [
+    [
+     "inter_bold",
+     1922
+    ],
+    [
+     "inter_regular",
+     1546
+    ],
+    [
+     "Roboto",
+     597
+    ],
+    [
+     "inter_semi_bold",
+     284
+    ],
+    [
+     "inter_extra_bold",
+     10
+    ]
+   ],
+   "loadedFonts": [
+    "Roboto 400",
+    "inter_regular 400",
+    "inter_bold 700",
+    "inter_extra_bold 800",
+    "inter_semi_bold 600"
+   ],
+   "textColors": [
+    [
+     "rgb(51, 51, 51)",
+     2280
+    ],
+    [
+     "rgb(255, 255, 255)",
+     874
+    ],
+    [
+     "rgb(112, 112, 112)",
+     540
+    ],
+    [
+     "rgb(19, 63, 185)",
+     184
+    ],
+    [
+     "rgb(17, 98, 242)",
+     146
+    ],
+    [
+     "rgb(135, 135, 135)",
+     104
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     8821
+    ],
+    [
+     "rgb(241, 242, 244)",
+     2592
+    ],
+    [
+     "rgb(241, 243, 246)",
+     2115
+    ],
+    [
+     "rgba(0, 0, 0, 0.06)",
+     1501
+    ],
+    [
+     "rgb(216, 239, 254)",
+     483
+    ],
+    [
+     "rgb(245, 245, 245)",
+     477
+    ],
+    [
+     "rgba(0, 0, 0, 0.68)",
+     149
+    ],
+    [
+     "rgb(238, 247, 255)",
+     30
+    ],
+    [
+     "rgb(250, 246, 222)",
+     26
+    ],
+    [
+     "rgb(42, 85, 229)",
+     8
+    ]
+   ],
+   "ctas": [],
+   "search": [
+    {
+     "placeholder": "Search for Products, Brands and More",
+     "name": "q",
+     "w": 622,
+     "h": 40,
+     "top": 12,
+     "hasForm": true,
+     "selects": [],
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "rgb(61, 61, 61)",
+     "autocomplete": "off",
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "Flipkart marketplace dropdown",
+    "FlipkartA one-stop Shopping",
+    "MinutesEverything in Minutes",
+    "GroceryAt wholesale prices",
+    "TravelAll your travel needs",
+    "Search Icon",
+    "Login",
+    "New customer?Sign Up",
+    "My Profile",
+    "Flipkart Plus Zone",
+    "Orders",
+    "Wishlist",
+    "Become a Seller",
+    "Rewards",
+    "Gift Cards",
+    "Notification Preferences",
+    "24x7 Customer Care",
+    "Advertise",
+    "Download App",
+    "Login",
+    "More",
+    "Become a Seller",
+    "Notification Settings",
+    "24x7 Customer Care",
+    "Advertise on Flipkart",
+    "Cart"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 900,
+     "tag": "div",
+     "cls": "",
+     "title": "Samsung Galaxy S25 FE 5G (Jetblack, 128 GB) (8 GB RAM)",
+     "imgs": 85,
+     "links": 152
+    },
+    {
+     "top": 3613,
+     "h": 375,
+     "tag": "footer",
+     "cls": "wzLzb3",
+     "title": "",
+     "imgs": 9,
+     "links": 31
+    }
+   ],
+   "docHeight": 900,
+   "domNodes": 3091,
+   "imgCount": 85,
+   "lazyImgs": 84,
+   "bodyTextSample": "Login Login More Cart Home / Mobiles & Accessories / Mobiles / Samsung Mobiles / Galaxy S25 FE 5G (Jetblack, 128 GB) Key Highlights Key Highlights Key Highlights Key Highlights Key Highlights +16 Mivi One 5G (Burgundy, 128 GB) 35% 25,999 ₹16,999 AD Mivi One 5G (Blue, 128 GB) 32% 21,999 ₹14,999 AD Mivi One 5G (Green, 128 GB) 31% 23,999 ₹16,499 AD Mivi One 5G (Burgundy, 128 GB) 35% 25,999 ₹16,999 AD Mivi One 5G (Blue, 128 GB) 32% 21,999 ₹14,999 AD Selected Color: Jetblack Variant: 128 GB + 8 GB 128 GB + 8 GB ↓51% 89,999 ₹44,499 256 GB + 8 GB ↓51% 99,999 ₹48,999 Visit brand store Samsung Galaxy S"
+  },
+  "netTotal": {
+   "reqs": 137,
+   "kb": 9918,
+   "byType": {
+    "Font": 3,
+    "Document": 1,
+    "Stylesheet": 3,
+    "Image": 82,
+    "Script": 18,
+    "Preflight": 6,
+    "Fetch": 16,
+    "XHR": 6
+   },
+   "kbByType": {
+    "Font": 29,
+    "Document": 201,
+    "Stylesheet": 10,
+    "Image": 469,
+    "Script": 3464,
+    "Preflight": 0,
+    "Fetch": 5742,
+    "XHR": 4
+   },
+   "failed": 2,
+   "thirdPartyHosts": [
+    [
+     "rukminim2.flixcart.com",
+     56
+    ],
+    [
+     "static-assets-web.flixcart.com",
+     53
+    ],
+    [
+     "bam.nr-data.net",
+     5
+    ],
+    [
+     "js-agent.newrelic.com",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ]
+  }
+ }
+}

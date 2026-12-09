@@ -1,0 +1,850 @@
+{
+ "url": "https://www.lelabofragrances.com/santal-33.html",
+ "status": 200,
+ "imgs": [
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/1674_ONE_SIZE_IMAGE_01_18504_1821297937.jpg",
+   "srcset": "",
+   "w": 1500,
+   "h": 1500,
+   "alt": "VIOLETTE 30"
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/1635_ONE_SIZE_IMAGE_01_15414_-14777587.jpg",
+   "srcset": "",
+   "w": 1500,
+   "h": 1500,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/1675_ONE_SIZE_IMAGE_01_18505_42974821.jpg",
+   "srcset": "",
+   "w": 1500,
+   "h": 1500,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/1639_ONE_SIZE_IMAGE_01_15422_156933757.jpeg",
+   "srcset": "",
+   "w": 960,
+   "h": 960,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/1637_ONE_SIZE_IMAGE_01_15417_-1978431018.jpg",
+   "srcset": "",
+   "w": 1500,
+   "h": 1500,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/1676_ONE_SIZE_IMAGE_01_18510_-1688143467.jpg",
+   "srcset": "",
+   "w": 1500,
+   "h": 1500,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/1657_ONE_SIZE_IMAGE_01_15948_-1732391517.png",
+   "srcset": "",
+   "w": 494,
+   "h": 488,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/44_LARGE_IMAGE_01_17671_1845756139.jpg",
+   "srcset": "",
+   "w": 2000,
+   "h": 528,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/content/44_SMALL_IMAGE_01_17672_-1266937520.jpg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/050PS33100__PRODUCT_01--IMG_600--SANTAL33--1662374742.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/100PS33100__PRODUCT_01--IMG_600--SANTAL33--658479761.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/500PS33100__PRODUCT_01--IMG_600--SANTAL33--553109599.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/015PS33100__PRODUCT_01--IMG_600--SANTAL33-58893656.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J43J010000__PRODUCT_01--IMG_600--SANTAL33--1876191599.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J09B01R000__PRODUCT_01--IMG_600--SANTAL33--1278285499.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J0DY01R000__PRODUCT_01--IMG_600--SANTAL33--2147239024.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J1DN010000__PRODUCT_01--IMG_600--SANTAL33-240079216.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J1DP010000__PRODUCT_01--IMG_600--SANTAL33-1491831017.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J494010000__PRODUCT_01--IMG_600--SANTAL33--34378701.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J0SJ010000__PRODUCT_01--IMG_600--SANTAL33--2019519944.jpeg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J07D010000__PRODUCT_01--IMG_600--SANTAL33-870233175.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J0AZ010000__PRODUCT_01--IMG_600--SANTAL33--63386028.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J0B8010000__PRODUCT_01--IMG_600--SANTAL33-334067690.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J0BJ010000__PRODUCT_01--IMG_600--SANTAL33-206927281.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J09G010000__PRODUCT_01--IMG_600--SANTAL33--1762254270.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J0FD010000__PRODUCT_01--IMG_600--SANTAL33--1596990529.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J3H101R000__PRODUCT_01--IMG_600--SANTAL33--1302530833.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J3H201R000__PRODUCT_01--IMG_600--SANTAL33--534821744.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J0SX010000__PRODUCT_01--IMG_600--SANTAL33-856052894.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/S33A13EDP15__PRODUCT_01--IMG_600--SANTAL33ANOTHER13SET--1938873122.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/S33EDPLOT50237__PRODUCT_01--IMG_600--SANTAL33EAUDEPARFUMBODYSET--1764433961.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/S33EDPHC1530__PRODUCT_01--IMG_600--SANTAL33EAUDEPARFUMHANDSET--1759761067.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/S33S26250245__PRODUCT_01--IMG_600--SANTAL33SANTAL26SET--267453291.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/S33HC2237__PRODUCT_01--IMG_600--SANTAL33HANDCARESET-392729165.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/S33PBC2237__PRODUCT_01--IMG_600--SANTAL33SET--759887118.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/S33PHRC2237__PRODUCT_01--IMG_600--SANTAL33HAIRCARESET-372264248.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J3LE010000__PRODUCT_01--IMG_600--SANTAL33--1914701135.jpg",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": ""
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J25DY60000__PRODUCT_01--IMG_360--DISCOVERYSET-1314127832.jpg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "discovery set"
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/BYOEDPHC1530GSP__PRODUCT_01--IMG_360--EAUDEPARFUMHANDCAREGIFTSET--1851374468.jpg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "eau de parfum & hand care gift set"
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J1QL01R000__PRODUCT_01--IMG_360--PAPYRUS20--1018884560.jpg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "papyrus 20"
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/skus/J27BY60000__PRODUCT_01--IMG_360--DISCOVERYSET-1147466693.jpg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "discovery set"
+  },
+  {
+   "src": "https://bat.bing.com/action/0?ti=5317242&tm=gtm002&Ver=2&mid=27225eb0-d1b5-4e54-a170-a9abdb27b62e&bo=1&sid=756b74f0f3f711f1ba58fb6eb2216be3&vid=756be040f3f711f1b30213864fd22b35&vids=1&msclkid=N&uach=pv%3D10.0&pi=0&lg=en-US&sw=1440&sh=900&sc=24&nwd=1&tl=SANTAL%2033%20%7C%20Le%20Labo%20Fragrances&p=https%3A%2F%2Fwww.lelabofragrances.com%2Fsantal-33.html&r=&lt=3091&evt=pageLoad&sv=2&cdb=AQER&rn=393798",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/84bcbfa6-9d87-4573-b6f8-acfb1a7839a8/5a94f78d-8780-409c-8783-3c23821b5043/9743ad80-f509-4620-b861-b0667ec71d5b/Be.Cognizant.url.jpg",
+   "srcset": "",
+   "w": 336,
+   "h": 150,
+   "alt": "Company Logo"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+   "srcset": "",
+   "w": 568,
+   "h": 53,
+   "alt": "Powered by Onetrust"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/logonew.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/logonew.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-search-dark.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-search-dark.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-close.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-envelope.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-account.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-bag.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-account.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-search-dark.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-arrow-down.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/pointer.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/B-Corp-Logo-100.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/Youtube-Logo-100.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/IG-Logo-100.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/triman.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-close-large.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/sprite/ico-search-dark.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.lelabofragrances.com/css/images/logonewwhite.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://lelabo.ips.photos/lelabo-java/images/cms/5_ONE_SIZE_IMAGE_01_7360_-193507998.jpg",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  }
+ ],
+ "links": [
+  "https://www.lelabofragrances.com/classic-collection.html",
+  "https://www.lelabofragrances.com/santal-33.html",
+  "https://www.lelabofragrances.com/another-13.html",
+  "https://www.lelabofragrances.com/th-matcha-26.html",
+  "https://www.lelabofragrances.com/th-noir-29.html",
+  "https://www.lelabofragrances.com/rose-31.html",
+  "https://www.lelabofragrances.com/bergamote-22.html",
+  "https://www.lelabofragrances.com/lavande-31.html",
+  "https://www.lelabofragrances.com/classic-collection/eucalyptus-20.html",
+  "https://www.lelabofragrances.com/classic-collection/violette-30",
+  "https://www.lelabofragrances.com/baie-19.html",
+  "https://www.lelabofragrances.com/lys-41.html",
+  "https://www.lelabofragrances.com/classic-collection/jasmin-17.html",
+  "https://www.lelabofragrances.com/fleur-doranger-27.html",
+  "https://www.lelabofragrances.com/tonka-25.html",
+  "https://www.lelabofragrances.com/neroli-36.html",
+  "https://www.lelabofragrances.com/vetiver-46.html",
+  "https://www.lelabofragrances.com/patchouli-24.html",
+  "https://www.lelabofragrances.com/ambrette-9.html",
+  "https://www.lelabofragrances.com/ylang-49.html",
+  "https://www.lelabofragrances.com/labdanum-18.html",
+  "https://www.lelabofragrances.com/eau-de-parfum.html",
+  "https://www.lelabofragrances.com/discovery.html",
+  "https://www.lelabofragrances.com/fine-fragrances/discovery-set",
+  "https://www.lelabofragrances.com/body-lotion.html",
+  "https://www.lelabofragrances.com/shower-gel.html",
+  "https://www.lelabofragrances.com/travel-tubes.html",
+  "https://www.lelabofragrances.com/perfuming-shampoo.html",
+  "https://www.lelabofragrances.com/perfuming-conditioner.html",
+  "https://www.lelabofragrances.com/fine-fragrances/perfuming-hand-soap-lotion",
+  "https://www.lelabofragrances.com/fine-fragrances/perfuming-hand-cream",
+  "https://www.lelabofragrances.com/body-oil.html",
+  "https://www.lelabofragrances.com/body-bar.html",
+  "https://www.lelabofragrances.com/liquid-balm.html",
+  "https://www.lelabofragrances.com/travel-set.html",
+  "https://www.lelabofragrances.com/fine-fragrances/sets",
+  "https://www.lelabofragrances.com/refills.html",
+  "https://www.lelabofragrances.com/refills/classic-collection.html",
+  "https://www.lelabofragrances.com/refills/city-exclusive-collection.html",
+  "https://www.lelabofragrances.com/refills/by-size/50-ml.html",
+  "https://www.lelabofragrances.com/refills/by-size/100-ml.html",
+  "https://www.lelabofragrances.com/home-creations.html",
+  "https://www.lelabofragrances.com/home-collection/papyrus-20",
+  "https://www.lelabofragrances.com/santal-26.html",
+  "https://www.lelabofragrances.com/ambroxyde-17.html",
+  "https://www.lelabofragrances.com/palo-santo-14.html",
+  "https://www.lelabofragrances.com/home-creations/cypres-21.html",
+  "https://www.lelabofragrances.com/encens-9.html",
+  "https://www.lelabofragrances.com/petit-grain-21.html",
+  "https://www.lelabofragrances.com/laurier-62.html",
+  "https://www.lelabofragrances.com/cade-26.html",
+  "https://www.lelabofragrances.com/figue-15.html",
+  "https://www.lelabofragrances.com/cedre-11.html",
+  "https://www.lelabofragrances.com/calone-17.html",
+  "https://www.lelabofragrances.com/verveine-32.html",
+  "https://www.lelabofragrances.com/pin-12.html",
+  "https://www.lelabofragrances.com/classic-candle.html",
+  "https://www.lelabofragrances.com/home-fragrance.html",
+  "https://www.lelabofragrances.com/concrete-candle.html",
+  "https://www.lelabofragrances.com/votives.html",
+  "https://www.lelabofragrances.com/home-creations/diffuser.html",
+  "https://www.lelabofragrances.com/home-creations/incense",
+  "https://www.lelabofragrances.com/santal-26-1218.html",
+  "https://www.lelabofragrances.com/home-creations/candle-care",
+  "https://www.lelabofragrances.com/home-creations/sets",
+  "https://www.lelabofragrances.com/body--hair--face.html",
+  "https://www.lelabofragrances.com/body.html",
+  "https://www.lelabofragrances.com/hand-soap.html",
+  "https://www.lelabofragrances.com/hand-lotion.html",
+  "https://www.lelabofragrances.com/body-hair-face/body/hand-gel",
+  "https://www.lelabofragrances.com/hand-pomade.html",
+  "https://www.lelabofragrances.com/body-shower-gel.html",
+  "https://www.lelabofragrances.com/shower-oil.html",
+  "https://www.lelabofragrances.com/body-cream.html",
+  "https://www.lelabofragrances.com/hair.html",
+  "https://www.lelabofragrances.com/shampoo.html",
+  "https://www.lelabofragrances.com/conditioner.html",
+  "https://www.lelabofragrances.com/hair-mask.html",
+  "https://www.lelabofragrances.com/face.html",
+  "https://www.lelabofragrances.com/face-lotion.html",
+  "https://www.lelabofragrances.com/lip-balm.html",
+  "https://www.lelabofragrances.com/face-mask.html",
+  "https://www.lelabofragrances.com/face-scrub.html",
+  "https://www.lelabofragrances.com/body-hair-face/sets.html",
+  "https://www.lelabofragrances.com/body-hair-face/sets/hand-care.html",
+  "https://www.lelabofragrances.com/body-hair-face/sets/hand-and-lip.html",
+  "https://www.lelabofragrances.com/body-hair-face/sets/shower.html",
+  "https://www.lelabofragrances.com/body-hair-face/sets/travel.html",
+  "https://www.lelabofragrances.com/hinoki.html",
+  "https://www.lelabofragrances.com/basil.html",
+  "https://www.lelabofragrances.com/mandarin.html",
+  "https://www.lelabofragrances.com/unscented.html",
+  "https://www.lelabofragrances.com/mens-grooming.html",
+  "https://www.lelabofragrances.com/oddities.html",
+  "https://www.lelabofragrances.com/gifts.html",
+  "https://www.lelabofragrances.com/gifts/personalized-gifts.html",
+  "https://www.lelabofragrances.com/gifts/gift-sets.html",
+  "https://www.lelabofragrances.com/gifts/travel.html",
+  "https://www.lelabofragrances.com/gifts/gifts-by-price-us",
+  "https://www.lelabofragrances.com/gifts/gifts-by-price-uk",
+  "https://www.lelabofragrances.com/front/app/cart/purchaseGiftCard",
+  "https://www.lelabofragrances.com/discovery-program.html",
+  "https://www.lelabofragrances.com/discovery_1597259337877.html",
+  "https://www.lelabofragrances.com/fine-fragrance.html",
+  "https://www.lelabofragrances.com/discovery-sets.html",
+  "https://www.lelabofragrances.com/discovery/discovery-sets/classic-collection",
+  "https://www.lelabofragrances.com/classic-candles.html",
+  "https://www.lelabofragrances.com/discovery-sets/perfuming-hand-cream",
+  "https://www.lelabofragrances.com/films.html",
+  "https://www.lelabofragrances.com/about-us.html",
+  "https://www.lelabofragrances.com/about-us.html#manifesto",
+  "https://www.lelabofragrances.com/about-us.html#labs",
+  "https://www.lelabofragrances.com/about-us.html#souls",
+  "https://www.lelabofragrances.com/about-us.html#craftspeople",
+  "https://www.lelabofragrances.com/about-us.html#collections",
+  "https://www.lelabofragrances.com/about-us.html#roots",
+  "https://www.lelabofragrances.com/our-creations.html",
+  "https://www.lelabofragrances.com/our-creations.html#classiccollection",
+  "https://www.lelabofragrances.com/our-creations.html#cityexclusivecollection",
+  "https://www.lelabofragrances.com/our-creations.html#homecollection",
+  "https://www.lelabofragrances.com/our-creations.html#bodyhairface",
+  "https://www.lelabofragrances.com/our-creations.html#grooming",
+  "https://www.lelabofragrances.com/le-journal.html",
+  "https://www.lejournalsociety.com/",
+  "https://www.lelabofragrances.com/front/app/account/home",
+  "https://www.lelabofragrances.com/front/app/cart/update",
+  "https://www.lelabofragrances.com/front/app/order/search",
+  "https://www.lelabofragrances.com/shipping-and-handling.html",
+  "https://www.lelabofragrances.com/faq/gift-packaging.html",
+  "https://www.lelabofragrances.com/",
+  "https://www.lelabofragrances.com/santal-33.html#",
+  "https://www.lelabofragrances.com/santal-33-147.html?size=50ml",
+  "https://www.lelabofragrances.com/santal-33-147.html?size=100ml",
+  "https://www.lelabofragrances.com/santal-33-147.html?size=500ml",
+  "https://www.lelabofragrances.com/santal-33-147.html?size=15ml",
+  "https://www.lelabofragrances.com/santal-33-1212.html",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/liquid-balm",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/travel-tube-refill-set.html",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-hand-soap",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-hand-lotion",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-hand-cream/55-ml",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-hand-cream/30-ml",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-shampoo",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-conditioner",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-body-lotion",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-body-oil",
+  "https://www.lelabofragrances.com/santal-33-164.html",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-shower-gel",
+  "https://www.lelabofragrances.com/refills/classic-collection/santal-33/50-ml.html",
+  "https://www.lelabofragrances.com/refills/classic-collection/santal-33/100-ml.html",
+  "https://www.lelabofragrances.com/classic-collection/santal-33/body-hair-travel-set",
+  "https://www.lelabofragrances.com/fine-fragrances/sets/santal-33-another-13-eau-de-parfum",
+  "https://www.lelabofragrances.com/fine-fragrances/sets/santal-33-eau-de-parfum-body",
+  "https://www.lelabofragrances.com/fine-fragrances/sets/santal-33-eau-de-parfum-hand",
+  "https://www.lelabofragrances.com/fine-fragrances/sets/santal-33-and-santal-26",
+  "https://www.lelabofragrances.com/fine-fragrances/sets/santal-33-hand-care",
+  "https://www.lelabofragrances.com/fine-fragrances/sets/santal-33-body-care",
+  "https://www.lelabofragrances.com/fine-fragrances/sets/santal-33-hair-care",
+  "https://www.lelabofragrances.com/santal-33-1093.html",
+  "https://www.lelabofragrances.com/santal-33.html#footer-navigation-1",
+  "https://www.lelabofragrances.com/le-labo-refill-program.html",
+  "https://www.lelabofragrances.com/our-impact",
+  "https://www.lelabofragrances.com/responsible-practices",
+  "https://www.lelabofragrances.com/santal-33.html#footer-navigation-2",
+  "https://www.lelabofragrances.com/front/app/lead/add/contactus",
+  "https://www.lelabofragrances.com/same-day-delivery.html",
+  "https://www.lelabofragrances.com/same-day-delivery-and-next-day-delivery-uk",
+  "https://www.lelabofragrances.com/return-and-refund.html",
+  "https://www.lelabofragrances.com/faq.html",
+  "https://www.lelabofragrances.com/front/app/lead/add/corporate",
+  "https://www.lelabofragrances.com/register-diffuser/",
+  "https://www.lelabofragrances.com/santal-33.html#footer-navigation-3",
+  "https://www.lelabofragrances.com/privacy-policy.html",
+  "https://privacyportal-cdn.onetrust.com/dsarwebform/84bcbfa6-9d87-4573-b6f8-acfb1a7839a8/d6294dc1-b732-45f5-8980-a49051301422.html",
+  "https://www.lelabofragrances.com/terms-and-conditions.html",
+  "https://www.lelabofragrances.com/terms-and-conditions-sale.html",
+  "https://www.lelabofragrances.com/afterpay.html",
+  "https://www.lelabofragrances.com/clearpay.html",
+  "https://www.lelabofragrances.com/consumer-health-data-privacy-statement.html",
+  "https://www.lelabofragrances.com/Manufacturer-Details/Manufacturer-Details.html",
+  "https://www.lelabofragrances.com/santal-33.html#footer-navigation-4",
+  "https://www.lelabofragrances.com/store-search.html",
+  "https://www.lelabofragrances.com/in-store-pickup.html",
+  "https://www.lelabofragrances.com/phone-orders.html",
+  "https://www.lelabofragrances.com/_1581618320885.html",
+  "https://www.bcorporation.net/en-us/find-a-b-corp/company/le-labo-holding-l-l-c",
+  "https://www.youtube.com/@lelabofragrances",
+  "https://instagram.com/lelabofragrances",
+  "https://www.elcildiffere.fr/",
+  "https://www.lelabofragrances.com/discovery-sets/classic-collection/discovery-set/2026?size=3x7ml",
+  "https://www.lelabofragrances.com/gifts/gift-sets/hand-care-eau-de-parfum-hand-cream-pouch",
+  "https://www.lelabofragrances.com/home-collection/papyrus-20/classic-candle?size=245g",
+  "https://www.lelabofragrances.com/discovery-sets/hand-pomade/discovery-set/3-55-2026?size=3x55ml",
+  "https://www.lelabofragrances.com/santal-33.html#popup-max-cart-items",
+  "https://www.lelabofragrances.com/santal-33.html#popup-order-limit",
+  "https://www.lelabofragrances.com/santal-33.html#popup-alert-msg",
+  "https://privacyportal.onetrust.com/webform/84bcbfa6-9d87-4573-b6f8-acfb1a7839a8/d6294dc1-b732-45f5-8980-a49051301422",
+  "https://www.onetrust.com/products/cookie-consent/"
+ ]
+}

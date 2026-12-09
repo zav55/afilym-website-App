@@ -1,0 +1,526 @@
+{
+ "key": "shopee",
+ "robotsGroup": "*",
+ "when": "2026-12-06T15:02:38.080Z",
+ "homeAllowed": {
+  "ok": true,
+  "rule": null
+ },
+ "desktop": {
+  "label": "home-desktop",
+  "url": "https://shopee.ph/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "alt-svc": "h3=\":443\"; ma=2592000",
+   "cache-control": "no-cache",
+   "content-encoding": "gzip",
+   "content-security-policy": "frame-ancestors 'self' *.wallet.airpay.ph *.shopee.kr *.airpay.ph *.shopeemobile.com *.shopee.ph *.shopee.cn *.shopee.io",
+   "server": "SGW",
+   "strict-transport-security": "max-age=31536000"
+  },
+  "wallLoadMs": 2265,
+  "finalUrl": "https://shopee.ph/verify/captcha?anti_bot_tracking_id=gqRjZGVrxHSFomtptTE0MjUxOnRyYWNraW5nX2lkX2tleaJrdtEAAqRhbGdv0gAAAGSjZGVrwKJjdMRAAAAADEQIaecnC5IODcQkMoykmHc93aEsTI2bd-GELMnkLa_aUc2NgQ99A6DA0u5JHWQI_HIkXsgK8xgDWTmPPapjaXBoZXJ0ZXh0xQOTAAAADLbBoktFw4hKYa1Df1rT04mYi5B9-cAvJWRBiLdzLV6oQePBtNwB2-eo-0Ygy9dxqslSC8vDhhSIYdADl90M1VKPZOKnpF-3hd133KaU3pdl4b0NVHU6VNnKUZ7Jv2wI4O9BdFzb39rHbWAtXO6pB_cfu5NgyIqFSQqgJg56SI-m1Ge1HSGNbgfMeEBlfBRTGnGaXLyWXmaAB10dUZAbLRdPpb3kKJL9cO6duKj8WvxNmctG_dDWr7RAKiyOtCr4SoglegOx8tXI2OQtO3t_D6IrirJ23DuM_OLIZABnqneHpwDV3jnfFBXesiMM5OxUmfrL-WLjf_zA4ExqaDmJ40cLsXjK57HA9J3Gk0N-LAYyeA-VRIXyIYAduUnnEhHxq-faT3Zo2zMDEALJxc78hh_u8U2pBQg5UrSPvkl-bKaO_JmbHbs7NLxrqmOOBvqTfAQzoBONpgioi3S7OsB86NoZc_u1hOZuPHHTj2VMksxW43S-kgmPLvto7DRP9TzsKUQK1E6Kiyoa8EueRQ9bTYIERXCuipaiGZerOOkAF4HKy4Jgfs10q2c2MdM36g0rL3jYNJndQzzgxOOEL4Km0UNQ0hey0Dqwr2Foi0eCd-yOjyd2rzgG2odpAkVTinyzVoUjMajbytcf1ZUUOSwnpafD5v79nepERY0Fkldi3IE_iGFwjhGf304GLdlG7Jpn_P4n-GyqpT5LioP0e3LpL5kzmgOicTJt_8LiRw_D9LsmWZ-7VL9UlDDc86Z-dFYQkX3aB9bjAipGPkTY-_rtrbwVVw6PFTcsOMMk_JvDZFhJboedH2X8lg7ewhiMw6l2Ut24kHfe1uqPTgUnQa1-qHvuew7tJII4mlYThUN9mw1MbCo6RPiW9DrFu5qDN-gKbtYoGsiBYz4J5HkagwhtyrXOwnz9p77eiENI_9JF4UxCBv29Sgv4jIAQ7EozxZ8dPoasPU7lF8j06SnIKfovKFHqvMlwUnn7KhtgdF6foq6_o7IMH7AjCppXiOQuveXcKf6wY35mmlv0-N2_pUVyL5-GOhi4bZwusNpV0wrRYH-UUUcmWwyTOte_r7kDhOSp9lhq5U77e21Lhlprd5Ca6MW0mYN3LICswZLNDKLk2kQozyffqf8DcGt8cDaWIvkTCVQlOwyHHLJIzGzAVKJmUQkvQJ0Lak3CByiacFl0XD2WGGUeILpOOpt3uhwDgAtr&app_key=Recommendation.PC&client_id=1&next=https%3A%2F%2Fshopee.ph%2Fverify%2Ftraffic%3F%3Fclient_id%3D%26next%3Dhttps%253A%252F%252Fshopee.ph%252F%26redirect_type%3D2%26should_replace_history%3Dtrue&redirect_type=2&scene=crawler_item&should_replace_history=true",
+  "perf": {
+   "ttfb": 987,
+   "dcl": 1342,
+   "load": 2259,
+   "fcp": 3824,
+   "lcp": 4816,
+   "lcpEl": "DIV.APoSGo",
+   "cls": 0.037,
+   "htmlTransfer": 26130,
+   "htmlDecoded": 168021,
+   "resByInitiator": {
+    "link": 54,
+    "script": 54,
+    "fetch": 59,
+    "img": 47,
+    "xmlhttprequest": 3,
+    "css": 2,
+    "beacon": 3,
+    "iframe": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 244,
+   "kb": 4158
+  },
+  "shot": "shopee-home-desktop.png",
+  "aboveFold": "Skip to main content Need Help?",
+  "analysis": {
+   "title": "Shopee Philippines‎ | Buy and Sell on Mobile or Online",
+   "url": "https://shopee.ph/verify/captcha?anti_bot_tracking_id=gqRjZGVrxHSFomtptTE0MjUxOnRyYWNraW5nX2lkX2tleaJrdtEAAqRhbGdv0gAAAGSjZGVrwKJjdMRAAAAADEQIaecnC5IODcQkMoykmHc93aEsTI2bd-GELMnkLa_aUc2NgQ99A6DA0u5JHWQI_HIkXsgK8xgDWTmPPapjaXBoZXJ0ZXh0xQOTAAAADLbBoktFw4hKYa1Df1rT04mYi5B9-cAvJWRBiLdzLV6oQePBtNwB2-eo-0Ygy9dxqslSC8vDhhSIYdADl90M1VKPZOKnpF-3hd133KaU3pdl4b0NVHU6VNnKUZ7Jv2wI4O9BdFzb39rHbWAtXO6pB_cfu5NgyIqFSQqgJg56SI-m1Ge1HSGNbgfMeEBlfBRTGnGaXLyWXmaAB10dUZAbLRdPpb3kKJL9cO6duKj8WvxNmctG_dDWr7RAKiyOtCr4SoglegOx8tXI2OQtO3t_D6IrirJ23DuM_OLIZABnqneHpwDV3jnfFBXesiMM5OxUmfrL-WLjf_zA4ExqaDmJ40cLsXjK57HA9J3Gk0N-LAYyeA-VRIXyIYAduUnnEhHxq-faT3Zo2zMDEALJxc78hh_u8U2pBQg5UrSPvkl-bKaO_JmbHbs7NLxrqmOOBvqTfAQzoBONpgioi3S7OsB86NoZc_u1hOZuPHHTj2VMksxW43S-kgmPLvto7DRP9TzsKUQK1E6Kiyoa8EueRQ9bTYIERXCuipaiGZerOOkAF4HKy4Jgfs10q2c2MdM36g0rL3jYNJndQzzgxOOEL4Km0UNQ0hey0Dqwr2Foi0eCd-yOjyd2rzgG2odpAkVTinyzVoUjMajbytcf1ZUUOSwnpafD5v79nepERY0Fkldi3IE_iGFwjhGf304GLdlG7Jpn_P4n-GyqpT5LioP0e3LpL5kzmgOicTJt_8LiRw_D9LsmWZ-7VL9UlDDc86Z-dFYQkX3aB9bjAipGPkTY-_rtrbwVVw6PFTcsOMMk_JvDZFhJboedH2X8lg7ewhiMw6l2Ut24kHfe1uqPTgUnQa1-qHvuew7tJII4mlYThUN9mw1MbCo6RPiW9DrFu5qDN-gKbtYoGsiBYz4J5HkagwhtyrXOwnz9p77eiENI_9JF4UxCBv29Sgv4jIAQ7EozxZ8dPoasPU7lF8j06SnIKfovKFHqvMlwUnn7KhtgdF6foq6_o7IMH7AjCppXiOQuveXcKf6wY35mmlv0-N2_pUVyL5-GOhi4bZwusNpV0wrRYH-UUUcmWwyTOte_r7kDhOSp9lhq5U77e21Lhlprd5Ca6MW0mYN3LICswZLNDKLk2kQozyffqf8DcGt8cDaWIvkTCVQlOwyHHLJIzGzAVKJmUQkvQJ0Lak3CByiacFl0XD2WGGUeILpOOpt3uhwDgAtr&app_key=Recommendation.PC&client_id=1&next=https%3A%2F%2Fshopee.ph%2Fverify%2Ftraffic%3F%3Fclient_id%3D%26next%3Dhttps%253A%252F%252Fshopee.ph%252F%26redirect_type%3D2%26should_replace_history%3Dtrue&redirect_type=2&scene=crawler_item&should_replace_history=true",
+   "lang": "en",
+   "dir": "ltr",
+   "tech": [
+    "React",
+    "Webpack",
+    "GTM dataLayer",
+    "Meta Pixel",
+    "Sentry",
+    "Service worker"
+   ],
+   "scriptHosts": [
+    [
+     "deo.shopeemobile.com",
+     8
+    ],
+    [
+     "www.googletagmanager.com",
+     3
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ]
+   ],
+   "meta": {
+    "viewport": "width=1240,shrink-to-fit=no",
+    "theme-color": "#f53d2d",
+    "description": "Discover Shopee marketplace. Buy and sell in less than 30 sec, anytime, anywhere. Shopee Guarantee | Free Shipping | Daily Discover"
+   },
+   "ldjson": [
+    "WebSite"
+   ],
+   "preconnect": [
+    "down-ph.img.susercontent.com",
+    "deo.shopeemobile.com"
+   ],
+   "preload": [
+    "style:bundle.31aafa4fcd6bee6d.2023.css",
+    "script:webpack-runtime.786917bd761c51c1.2023.js",
+    "script:entry-modules.20d25f0c2e3a356f.2023.js",
+    "script:bundle.ba53d9e29111fb27.2023.js",
+    "script:cart-panel-context.75dea659ecf118d4.2023",
+    "script:4.10.1.js",
+    "script:0.0.0-snapshot-20260806084915.js",
+    "script:5.3.4.js",
+    "script:19.2.1.js",
+    "script:19.2.1.js",
+    "script:7.2.9.js",
+    "script:1.0.10--shopee.8.js"
+   ],
+   "fonts": [
+    [
+     "Roboto",
+     131
+    ]
+   ],
+   "loadedFonts": [
+    "Roboto 300",
+    "Roboto 400",
+    "Roboto 700",
+    "Roboto 500"
+   ],
+   "textColors": [
+    [
+     "rgba(0, 0, 0, 0.54)",
+     70
+    ],
+    [
+     "rgba(0, 0, 0, 0.65)",
+     22
+    ],
+    [
+     "rgba(0, 0, 0, 0.87)",
+     20
+    ],
+    [
+     "rgb(238, 77, 45)",
+     10
+    ],
+    [
+     "rgb(255, 255, 255)",
+     9
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     1396
+    ],
+    [
+     "rgb(238, 77, 45)",
+     4
+    ],
+    [
+     "rgba(0, 0, 0, 0.65)",
+     2
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Skip to main content",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgba(0, 0, 0, 0.87)",
+     "radius": "4px",
+     "h": 32,
+     "fw": "400",
+     "border": "1px rgba(0, 0, 0, 0.26)"
+    },
+    {
+     "t": "Try Again",
+     "bg": "rgb(238, 77, 45)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "h": 42,
+     "fw": "400",
+     "border": ""
+    }
+   ],
+   "search": [],
+   "navLinks": [],
+   "sections": [
+    {
+     "top": 0,
+     "h": 900,
+     "tag": "div",
+     "cls": "",
+     "title": "Please Try Again Later",
+     "imgs": 0,
+     "links": 2
+    }
+   ],
+   "docHeight": 900,
+   "domNodes": 155,
+   "imgCount": 0,
+   "lazyImgs": 0,
+   "bodyTextSample": "Skip to main content Need Help? Please Try Again Later Verification can't be completed. Please try again after a few minutes. Try Again"
+  },
+  "netTotal": {
+   "reqs": 249,
+   "kb": 4440,
+   "byType": {
+    "Document": 2,
+    "Script": 77,
+    "Stylesheet": 19,
+    "Fetch": 66,
+    "Image": 55,
+    "Other": 13,
+    "Font": 4,
+    "Preflight": 4,
+    "XHR": 3,
+    "Ping": 3
+   },
+   "kbByType": {
+    "Document": 26,
+    "Script": 2222,
+    "Stylesheet": 89,
+    "Fetch": 452,
+    "Image": 1257,
+    "Other": 35,
+    "Font": 354,
+    "Preflight": 0,
+    "XHR": 4,
+    "Ping": 2
+   },
+   "failed": 9,
+   "thirdPartyHosts": [
+    [
+     "deo.shopeemobile.com",
+     144
+    ],
+    [
+     "down-ph.img.susercontent.com",
+     41
+    ],
+    [
+     "www.googletagmanager.com",
+     3
+    ],
+    [
+     "www.google.com",
+     3
+    ],
+    [
+     "mpc2-prod-23-is5qnl632q-ue.a.run.app",
+     3
+    ],
+    [
+     "www.facebook.com",
+     3
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "ad.doubleclick.net",
+     2
+    ],
+    [
+     "",
+     1
+    ],
+    [
+     "content.garena.com",
+     1
+    ],
+    [
+     "analytics.google.com",
+     1
+    ],
+    [
+     "stats.g.doubleclick.net",
+     1
+    ],
+    [
+     "9554009.fls.doubleclick.net",
+     1
+    ]
+   ]
+  }
+ },
+ "mobile": {
+  "label": "home-mobile",
+  "url": "https://shopee.ph/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "alt-svc": "h3=\":443\"; ma=2592000",
+   "cache-control": "no-cache",
+   "content-encoding": "gzip",
+   "content-security-policy": "frame-ancestors 'self' *.wallet.airpay.ph *.shopee.kr *.airpay.ph *.shopeemobile.com *.shopee.ph *.shopee.cn *.shopee.io",
+   "server": "SGW",
+   "strict-transport-security": "max-age=31536000"
+  },
+  "wallLoadMs": 1624,
+  "finalUrl": "https://shopee.ph/verify/traffic/error?home_url=https%3A%2F%2Fshopee.ph&is_logged_in=false&tracking_id=31485459bf2-8cbb-4ddf-a943-1d9f32f45d5f",
+  "perf": {
+   "ttfb": 891,
+   "dcl": 1024,
+   "load": 1621,
+   "fcp": 1016,
+   "lcp": 4152,
+   "lcpEl": "IMG.P39yUt lazyload B_5wQ4 aq39Hf",
+   "cls": 0.082,
+   "htmlTransfer": 30316,
+   "htmlDecoded": 216786,
+   "resByInitiator": {
+    "link": 38,
+    "script": 28,
+    "fetch": 35,
+    "xmlhttprequest": 3,
+    "img": 13,
+    "beacon": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 124,
+   "kb": 2073
+  },
+  "shot": "shopee-home-mobile.png",
+  "aboveFold": "Page Unavailable Sorry, something went wrong. Please log in and try again, or you can go back to Home Page. Datetime: 2026-12-06T15:02:52Z ID: 31485459bf2-8cbb-4ddf-a943-1d9f32f45d5f Log InBack to Home Page",
+  "analysis": {
+   "title": "Shopee Philippines‎ | Buy and Sell on Mobile or Online",
+   "url": "https://shopee.ph/verify/traffic/error?home_url=https%3A%2F%2Fshopee.ph&is_logged_in=false&tracking_id=31485459bf2-8cbb-4ddf-a943-1d9f32f45d5f",
+   "lang": "en",
+   "dir": "ltr",
+   "tech": [
+    "React",
+    "Webpack",
+    "GTM dataLayer",
+    "Meta Pixel",
+    "Sentry",
+    "Service worker"
+   ],
+   "scriptHosts": [
+    [
+     "deo.shopeemobile.com",
+     9
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,viewport-fit=cover",
+    "theme-color": "#ee4d2d",
+    "description": "Discover Shopee marketplace. Buy and sell in less than 30 sec, anytime, anywhere. Shopee Guarantee | Free Shipping | Daily Discover"
+   },
+   "ldjson": [
+    "WebSite"
+   ],
+   "preconnect": [
+    "down-ph.img.susercontent.com",
+    "deo.shopeemobile.com"
+   ],
+   "preload": [
+    "style:devtool.e217b0c3b63d25ee.2023.css",
+    "style:bundle.0b9234057ec25f18.2023.css",
+    "script:webpack-runtime.d61ea997064b7be0.2023.js",
+    "script:devtool.f43c8911de8c1caf.2023.js",
+    "script:entry-modules.33b8c249d649205e.2023.js",
+    "script:bundle.a6a7d5457484b473.2023.js",
+    "script:cart-panel-context.c7208c36a8ce8dc6.2023",
+    "script:19.2.1.js",
+    "script:0.3.16.js",
+    "script:19.2.1.js",
+    "script:19.2.1.js",
+    "script:5.3.4.js"
+   ],
+   "fonts": [
+    [
+     "SHPBurmese",
+     200
+    ]
+   ],
+   "loadedFonts": [],
+   "textColors": [
+    [
+     "rgba(0, 0, 0, 0.54)",
+     161
+    ],
+    [
+     "rgb(238, 77, 45)",
+     17
+    ],
+    [
+     "rgba(0, 0, 0, 0.65)",
+     16
+    ],
+    [
+     "rgb(255, 255, 255)",
+     6
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     11
+    ],
+    [
+     "rgb(238, 77, 45)",
+     10
+    ],
+    [
+     "rgba(0, 0, 0, 0.65)",
+     2
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Log In",
+     "bg": "rgb(238, 77, 45)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "h": 36,
+     "fw": "400",
+     "border": ""
+    },
+    {
+     "t": "Back to Home Page",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(238, 77, 45)",
+     "radius": "2px",
+     "h": 38,
+     "fw": "400",
+     "border": "1px rgb(238, 77, 45)"
+    }
+   ],
+   "search": [],
+   "navLinks": [],
+   "sections": [],
+   "docHeight": 844,
+   "domNodes": 139,
+   "imgCount": 0,
+   "lazyImgs": 0,
+   "bodyTextSample": "Page Unavailable Sorry, something went wrong. Please log in and try again, or you can go back to Home Page. Datetime: 2026-12-06T15:02:52Z ID: 31485459bf2-8cbb-4ddf-a943-1d9f32f45d5f Log InBack to Home Page"
+  },
+  "netTotal": {
+   "reqs": 126,
+   "kb": 2073,
+   "byType": {
+    "Document": 1,
+    "Script": 53,
+    "Stylesheet": 8,
+    "Fetch": 35,
+    "Other": 6,
+    "Preflight": 2,
+    "XHR": 3,
+    "Image": 14,
+    "Ping": 1
+   },
+   "kbByType": {
+    "Document": 30,
+    "Script": 1871,
+    "Stylesheet": 27,
+    "Fetch": 85,
+    "Other": 14,
+    "Preflight": 0,
+    "XHR": 4,
+    "Image": 42,
+    "Ping": 1
+   },
+   "failed": 9,
+   "thirdPartyHosts": [
+    [
+     "deo.shopeemobile.com",
+     80
+    ],
+    [
+     "down-ph.img.susercontent.com",
+     12
+    ],
+    [
+     "connect.facebook.net",
+     3
+    ],
+    [
+     "www.google.com",
+     3
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "",
+     1
+    ],
+    [
+     "content.garena.com",
+     1
+    ],
+    [
+     "ad.doubleclick.net",
+     1
+    ],
+    [
+     "analytics.google.com",
+     1
+    ],
+    [
+     "stats.g.doubleclick.net",
+     1
+    ],
+    [
+     "mpc2-prod-23-is5qnl632q-ue.a.run.app",
+     1
+    ],
+    [
+     "www.facebook.com",
+     1
+    ]
+   ]
+  }
+ },
+ "candidates": {
+  "cat": [],
+  "prod": []
+ },
+ "category": {
+  "skipped": "no robots-allowed category link found on homepage"
+ },
+ "product": {
+  "skipped": "no robots-allowed product link found on homepage"
+ }
+}

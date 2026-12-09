@@ -1,0 +1,338 @@
+[
+ {
+  "id": "w1",
+  "c": "women",
+  "cname": "Women",
+  "t": "Noor Lawn Suit",
+  "p": 6490,
+  "desc": "a three-piece women's lawn suit in soft peach: a straight knee-length kameez with delicate cream thread embroidery on the neckline and sleeves, matching straight trousers, and a light cream chiffon dupatta with a thin peach border",
+  "img": [
+   "p-w1-1.jpg",
+   "p-w1-2.jpg",
+   "p-w1-3.jpg",
+   "p-w1-4.jpg"
+  ]
+ },
+ {
+  "id": "w2",
+  "c": "women",
+  "cname": "Women",
+  "t": "Saba Cotton Kurta",
+  "p": 3290,
+  "desc": "a women's straight-cut cream cotton kurta, knee length, with a narrow hand block-printed border in muted burnt orange along the hem and sleeves, a round neck with a small front slit",
+  "img": [
+   "p-w2-1.jpg",
+   "p-w2-2.jpg",
+   "p-w2-3.jpg",
+   "p-w2-4.jpg"
+  ]
+ },
+ {
+  "id": "w3",
+  "c": "women",
+  "cname": "Women",
+  "t": "Mehr Chiffon Dupatta",
+  "p": 2190,
+  "desc": "a sand-coloured soft chiffon dupatta with scattered small peach thread-embroidered flowers and a fine scalloped edge",
+  "img": [
+   "p-w3-1.jpg",
+   "p-w3-2.jpg",
+   "p-w3-3.jpg",
+   "p-w3-4.jpg"
+  ]
+ },
+ {
+  "id": "w4",
+  "c": "women",
+  "cname": "Women",
+  "t": "Everyday Wide-Leg Trousers",
+  "p": 2490,
+  "desc": "women's wide-leg trousers in cream cotton twill with an elasticated waist and side pockets, ankle length",
+  "img": [
+   "p-w4-1.jpg",
+   "p-w4-2.jpg",
+   "p-w4-3.jpg",
+   "p-w4-4.jpg"
+  ]
+ },
+ {
+  "id": "w5",
+  "c": "women",
+  "cname": "Women",
+  "t": "Sahar Linen Co-ord Set",
+  "p": 5490,
+  "desc": "a women's two-piece linen co-ord set in warm sand: a relaxed long button-front shirt with rolled sleeves and matching straight trousers",
+  "img": [
+   "p-w5-1.jpg",
+   "p-w5-2.jpg",
+   "p-w5-3.jpg",
+   "p-w5-4.jpg"
+  ]
+ },
+ {
+  "id": "m1",
+  "c": "men",
+  "cname": "Men",
+  "t": "Classic Cotton Kurta",
+  "p": 3990,
+  "desc": "a men's classic cream cotton kurta, knee length, with a band collar, a half placket with small cream buttons and side pockets, crisp and well pressed",
+  "img": [
+   "p-m1-1.jpg",
+   "p-m1-2.jpg",
+   "p-m1-3.jpg",
+   "p-m1-4.jpg"
+  ]
+ },
+ {
+  "id": "m2",
+  "c": "men",
+  "cname": "Men",
+  "t": "Linen Kurta",
+  "p": 4490,
+  "desc": "a men's relaxed kurta in warm sand-coloured linen with visible natural linen texture, band collar, hidden button placket, slightly shorter modern length",
+  "img": [
+   "p-m2-1.jpg",
+   "p-m2-2.jpg",
+   "p-m2-3.jpg",
+   "p-m2-4.jpg"
+  ]
+ },
+ {
+  "id": "m3",
+  "c": "men",
+  "cname": "Men",
+  "t": "Textured Waistcoat",
+  "p": 5990,
+  "desc": "a men's slim-fit waistcoat in deep warm charcoal-brown textured fabric with a band collar, five covered buttons and two welt pockets",
+  "img": [
+   "p-m3-1.jpg",
+   "p-m3-2.jpg",
+   "p-m3-3.jpg",
+   "p-m3-4.jpg"
+  ]
+ },
+ {
+  "id": "m4",
+  "c": "men",
+  "cname": "Men",
+  "t": "Peshawari Chappal",
+  "p": 4990,
+  "desc": "a pair of men's handmade Peshawari chappals in tan leather with a stitched sole, an open toe strap and a back strap with a small buckle",
+  "img": [
+   "p-m4-1.jpg",
+   "p-m4-2.jpg",
+   "p-m4-3.jpg",
+   "p-m4-4.jpg"
+  ]
+ },
+ {
+  "id": "a1",
+  "c": "accessories",
+  "cname": "Watches & accessories",
+  "t": "Day Watch, Tan Leather",
+  "p": 7990,
+  "desc": "a minimal men's and women's wristwatch with a 38 mm polished steel case, a cream dial with thin dark hour markers and slim hands, no numbers, and a tan leather strap",
+  "img": [
+   "p-a1-1.jpg",
+   "p-a1-2.jpg",
+   "p-a1-3.jpg",
+   "p-a1-4.jpg"
+  ]
+ },
+ {
+  "id": "a2",
+  "c": "accessories",
+  "cname": "Watches & accessories",
+  "t": "Mesh Steel Watch",
+  "p": 9490,
+  "desc": "a minimal wristwatch with a 40 mm brushed steel case, a warm sand-coloured dial with fine baton markers, and a fine steel mesh bracelet",
+  "img": [
+   "p-a2-1.jpg",
+   "p-a2-2.jpg",
+   "p-a2-3.jpg",
+   "p-a2-4.jpg"
+  ]
+ },
+ {
+  "id": "a3",
+  "c": "accessories",
+  "cname": "Watches & accessories",
+  "t": "Leather Card Wallet",
+  "p": 2490,
+  "desc": "a slim tan leather card wallet with three card slots on the front, neat cream stitching along the edges, with two plain cards tucked in",
+  "img": [
+   "p-a3-1.jpg",
+   "p-a3-2.jpg",
+   "p-a3-3.jpg",
+   "p-a3-4.jpg"
+  ]
+ },
+ {
+  "id": "a4",
+  "c": "accessories",
+  "cname": "Watches & accessories",
+  "t": "Canvas Everyday Tote",
+  "p": 1990,
+  "desc": "a large cream heavy cotton canvas tote bag with sturdy tan leather handles and a small inside pocket",
+  "img": [
+   "p-a4-1.jpg",
+   "p-a4-2.jpg",
+   "p-a4-3.jpg",
+   "p-a4-4.jpg"
+  ]
+ },
+ {
+  "id": "b1",
+  "c": "beauty",
+  "cname": "Beauty",
+  "t": "Daily Glow Serum",
+  "p": 2490,
+  "desc": "a 30 ml frosted glass serum bottle with a cream dropper top and a plain blank cream label, filled with a light golden serum",
+  "img": [
+   "p-b1-1.jpg",
+   "p-b1-2.jpg",
+   "p-b1-3.jpg",
+   "p-b1-4.jpg"
+  ]
+ },
+ {
+  "id": "b2",
+  "c": "beauty",
+  "cname": "Beauty",
+  "t": "Soft Cream Moisturiser",
+  "p": 1990,
+  "desc": "a 50 ml round cream-coloured ceramic-look jar with a matte muted burnt-orange lid and a blank label, holding a thick white cream",
+  "img": [
+   "p-b2-1.jpg",
+   "p-b2-2.jpg",
+   "p-b2-3.jpg",
+   "p-b2-4.jpg"
+  ]
+ },
+ {
+  "id": "b3",
+  "c": "beauty",
+  "cname": "Beauty",
+  "t": "Lip & Cheek Tint",
+  "p": 1490,
+  "desc": "a set of three small round glass pots of creamy lip and cheek tint in soft peach, rose and terracotta shades, each with a matte cream lid",
+  "img": [
+   "p-b3-1.jpg",
+   "p-b3-2.jpg",
+   "p-b3-3.jpg",
+   "p-b3-4.jpg"
+  ]
+ },
+ {
+  "id": "b4",
+  "c": "beauty",
+  "cname": "Beauty",
+  "t": "Oud & Rose Attar",
+  "p": 2990,
+  "desc": "a 12 ml small amber glass perfume oil bottle with a roller ball and a faceted gold-tone cap, with a blank cream label",
+  "img": [
+   "p-b4-1.jpg",
+   "p-b4-2.jpg",
+   "p-b4-3.jpg",
+   "p-b4-4.jpg"
+  ]
+ },
+ {
+  "id": "b5",
+  "c": "beauty",
+  "cname": "Beauty",
+  "t": "Gentle Face Wash",
+  "p": 1290,
+  "desc": "a 100 ml soft-touch cream squeeze tube of face wash with a muted burnt-orange flip cap and a blank label",
+  "img": [
+   "p-b5-1.jpg",
+   "p-b5-2.jpg",
+   "p-b5-3.jpg",
+   "p-b5-4.jpg"
+  ]
+ },
+ {
+  "id": "h1",
+  "c": "home",
+  "cname": "Home",
+  "t": "Stoneware Mug Pair",
+  "p": 2490,
+  "desc": "a pair of handmade stoneware mugs with a speckled cream glaze, an unglazed sandy base and a rounded handle",
+  "img": [
+   "p-h1-1.jpg",
+   "p-h1-2.jpg",
+   "p-h1-3.jpg",
+   "p-h1-4.jpg"
+  ]
+ },
+ {
+  "id": "h2",
+  "c": "home",
+  "cname": "Home",
+  "t": "Linen Cushion Cover",
+  "p": 1790,
+  "desc": "a square 45 cm cushion cover in soft peach washed linen with a thin cream piped edge, on a plump cushion",
+  "img": [
+   "p-h2-1.jpg",
+   "p-h2-2.jpg",
+   "p-h2-3.jpg",
+   "p-h2-4.jpg"
+  ]
+ },
+ {
+  "id": "h3",
+  "c": "home",
+  "cname": "Home",
+  "t": "Amber Glass Candle",
+  "p": 1990,
+  "desc": "a scented candle in a ribbed amber glass tumbler with a cream wax top and a cotton wick, with a blank label",
+  "img": [
+   "p-h3-1.jpg",
+   "p-h3-2.jpg",
+   "p-h3-3.jpg",
+   "p-h3-4.jpg"
+  ]
+ },
+ {
+  "id": "t1",
+  "c": "tech",
+  "cname": "Tech accessories",
+  "t": "Wireless Earbuds",
+  "p": 5990,
+  "desc": "a pair of cream-white wireless earbuds with a matte finish in a small rounded open charging case",
+  "img": [
+   "p-t1-1.jpg",
+   "p-t1-2.jpg",
+   "p-t1-3.jpg",
+   "p-t1-4.jpg"
+  ]
+ },
+ {
+  "id": "t2",
+  "c": "tech",
+  "cname": "Tech accessories",
+  "t": "10,000 mAh Power Bank",
+  "p": 3990,
+  "desc": "a slim rounded-rectangle power bank in matte sand colour with a small row of indicator lights and a USB-C port",
+  "img": [
+   "p-t2-1.jpg",
+   "p-t2-2.jpg",
+   "p-t2-3.jpg",
+   "p-t2-4.jpg"
+  ]
+ },
+ {
+  "id": "t3",
+  "c": "tech",
+  "cname": "Tech accessories",
+  "t": "Braided USB-C Cable",
+  "p": 990,
+  "desc": "a 1.5 metre braided USB-C charging cable in cream and sand woven fabric, neatly coiled, with matte metal connectors",
+  "img": [
+   "p-t3-1.jpg",
+   "p-t3-2.jpg",
+   "p-t3-3.jpg",
+   "p-t3-4.jpg"
+  ]
+ }
+]

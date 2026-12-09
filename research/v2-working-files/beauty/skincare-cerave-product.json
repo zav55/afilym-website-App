@@ -1,0 +1,694 @@
+{
+ "url": "https://www.cerave.com/skincare/moisturizers/moisturizing-cream",
+ "status": 200,
+ "imgs": [
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe logo"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/shared/baseline/cerave-logo-top.svg?w=0&hash=239AA06EAC9D269F3D17D7645863F4C0",
+   "srcset": "",
+   "w": 300,
+   "h": 104,
+   "alt": "CeraVe logo"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Cerave NBA Asset 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "01 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Shampoo Conditioner Nav Image 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "09 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Group Image With IMC Banner Desktop 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "12 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "07 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "13 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "03 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "14 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "04 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Image Cerave Dune"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/11/pdp_cerave_dune_amazon_store_tile_hydration_700x785_v1.jpg?rev=7be7762a039d48dea008f96dcf6595aa&w=900&hash=12B0D6FBD538D994B5A9E3FB5BB8FBA9",
+   "srcset": "",
+   "w": 900,
+   "h": 1009,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Image Cerave Dune"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Image Cerave Dune"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Skincare Moisturizers Moisturizing Cream"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/dermquote/dr---tiffany-clay/drtiffanyclaysheadshot700x700.jpg?rev=dd94b385ea564ae198dbc3568bb0c25a&w=300&hash=F714D6C2E4CB217698E1BD2D7021C40A",
+   "srcset": "",
+   "w": 300,
+   "h": 300,
+   "alt": "CeraVe"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/shared/baseline/cerave-logo-top.svg?w=0&hash=239AA06EAC9D269F3D17D7645863F4C0",
+   "srcset": "",
+   "w": 300,
+   "h": 104,
+   "alt": "CeraVe logo"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/product_dec2020/moisturizing-cream/700x700c/moisturizingcream700x700_01.jpg?rev=42559cbd1aab45afa814ecbb8bfc254c",
+   "srcset": "",
+   "w": 700,
+   "h": 700,
+   "alt": "CeraVe-Moisturizing-Cream"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/feature/hero/program-certification-stamp.svg",
+   "srcset": "",
+   "w": 101,
+   "h": 100,
+   "alt": "Program Certified Stamp"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/feature/common/icons/icon_-_clean_air_and_climate_protection.svg",
+   "srcset": "",
+   "w": 31,
+   "h": 20,
+   "alt": "Clean Air & Climate Protection"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/feature/common/icons/icon_-_material_health.svg",
+   "srcset": "",
+   "w": 19,
+   "h": 24,
+   "alt": "Material Health"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/feature/common/icons/icon_-_product-circularity.svg",
+   "srcset": "",
+   "w": 27,
+   "h": 24,
+   "alt": "Product Circularity"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/feature/common/icons/icon_-_social-fairness.svg",
+   "srcset": "",
+   "w": 23,
+   "h": 22,
+   "alt": "Social Fairness"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/feature/common/icons/icon_-_water_and_soil_stewardship.svg",
+   "srcset": "",
+   "w": 17,
+   "h": 24,
+   "alt": "Water & Soil Stewardship"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/product-benefit-cards/d-gentle-on-skin.png?rev=d9b16cc080af435f9b9f6bb9d353fd5c&w=175&hash=F46AAC1283C3F679DBE0D55B60DE4839",
+   "srcset": "",
+   "w": 175,
+   "h": 175,
+   "alt": "Gentle on Skin"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/product-benefit-cards/d-nea-seal-of-acceptance.png?rev=1db309fdf10e40ad9158fe36f03ada6e&w=175&hash=2C4FB941559191019520C3D26F0EB6F1",
+   "srcset": "",
+   "w": 175,
+   "h": 175,
+   "alt": "NEA Seal of Acceptance™"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/product-benefit-cards/d-wont-clog-pores.png?rev=08956d191c8a43d1b92d9f59eed97867&w=175&hash=D9C7F8575105834BF975C7137A6AD43B",
+   "srcset": "",
+   "w": 175,
+   "h": 174,
+   "alt": "Non-Comedogenic"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/benefits-icon-2024/lor2551_hsa-fsa_icon_r1-02.png?rev=486029d3d223463c88c5ffb0b501b698&w=175&hash=5B735D10207D2A14EAFB6F44402E7288",
+   "srcset": "",
+   "w": 175,
+   "h": 174,
+   "alt": "HSA/FSA Eligible"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/moisturizing-cream/videos-thumbnails/2022/2022-09/cerave_howtouse_700x700_moisturizing-cream_v1.jpg?rev=1918d9e309ac46b395462474d2876255&w=1000&hash=EC41BBD53953A8FC85424BAA5715CD14",
+   "srcset": "",
+   "w": 1000,
+   "h": 1000,
+   "alt": "Moisturizing Cream"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Skincare Solution Finder"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/moisturizing-cream/moisturizing-cream-12oz-front.jpg?rev=a6959c87b34f4e7c803db48d2effdaec&w=500&hash=151B6476E507AAE717F2D451C7B4BE92",
+   "srcset": "",
+   "w": 500,
+   "h": 625,
+   "alt": "Moisturizing Cream 12oz FRONT"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/daily-moisturizing-lotion/2025/daily-moisturizing-lotion_front.jpg?rev=289f877c25bd49c28b66385e8e16ce22&w=500&hash=3E742DCA06A0937E6CD4D60388C6B0B3",
+   "srcset": "",
+   "w": 500,
+   "h": 625,
+   "alt": "Daily Moisturizing Lotion FRONT"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/05/iml/12oz/700x785/09-iml-12oz-pdp-700x785-v1.jpg?rev=12e577d453cb434483501d421c4703c6&w=500&hash=1B9399DD60BF67BF7640607D78FD7729",
+   "srcset": "",
+   "w": 500,
+   "h": 561,
+   "alt": "09 IML 12oz PDP 700x785 V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/healing-ointment/2025/healing-ointment_front.jpg?rev=c41d50fa05b34fa59e5affe3b389b681&w=500&hash=CEAF3BA5180B8A360CC43E0357F8163C",
+   "srcset": "",
+   "w": 500,
+   "h": 625,
+   "alt": "Healing Ointment FRONT"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/cleansers/hydrating-cleanser-bar/hydrating-cleanser-bar_front.jpg?rev=a4ef8224c20c4c25a09105689721e841&w=600&hash=14855A464CD9E682B3FF6E537B4D3388",
+   "srcset": "",
+   "w": 600,
+   "h": 750,
+   "alt": "hydrating-cleanser-bar"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/cleansers/hydrating-facial-cleanser/photos/2025/hydrating-facial-cleanser_front.jpg?rev=0dbda3ea882842279d59341505ad4a93&w=600&hash=11B39DC9CCF289C98452DE7205321543",
+   "srcset": "",
+   "w": 600,
+   "h": 750,
+   "alt": "Hydrating Facial Cleanser"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/daily-moisturizing-lotion/2025/daily-moisturizing-lotion_front.jpg?rev=289f877c25bd49c28b66385e8e16ce22&w=600&hash=E5CC61849C49AAC23FB5F942B4966E8A",
+   "srcset": "",
+   "w": 600,
+   "h": 750,
+   "alt": "daily-moisturizing-lotion"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/sunscreen/face/sheer-tint-medium/sheer-tint-medium_front.jpg?rev=a36dff9b500343d5b6f4164a6ad5b8b1&w=600&hash=F7558ECD6D1CF8F980D3D9F42B4188B6",
+   "srcset": "",
+   "w": 600,
+   "h": 750,
+   "alt": "CeraVe Sunscreen Face Hydrating Mineral Sunscreen Spf Face Sheer Tint"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe Logo"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/privacyoptions123x59.png",
+   "srcset": "",
+   "w": 123,
+   "h": 59,
+   "alt": ""
+  },
+  {
+   "src": "https://i.jebbit.com/images/undefined/business-images/3fsqo01QUc4JjfxQeoBw_Cerave_Companion_Bottle_Logo.png",
+   "srcset": "",
+   "w": 750,
+   "h": 750,
+   "alt": ""
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/b8ec011c-8bf5-4ec6-98df-990d37350f78/0e8938e8-b74b-472c-8d75-29e8de8c850f/af9dd5cb-f28c-46fe-bc00-a9175c06759d/CeraVe-logo-140x50.png",
+   "srcset": "",
+   "w": 140,
+   "h": 50,
+   "alt": "Company Logo"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+   "srcset": "",
+   "w": 568,
+   "h": 53,
+   "alt": "Powered by Onetrust"
+  },
+  {
+   "src": "",
+   "srcset": "/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/moisturizing-cream/moisturizing-cream-12oz-front.jpg?rev=a6959c87b34f4e7c803db48d2effdaec&w=500&hash=151B6476E507AAE717F2D451C7B4BE92",
+   "w": 0,
+   "h": 0,
+   "alt": "<source>"
+  },
+  {
+   "src": "",
+   "srcset": "/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/daily-moisturizing-lotion/2025/daily-moisturizing-lotion_front.jpg?rev=289f877c25bd49c28b66385e8e16ce22&w=500&hash=3E742DCA06A0937E6CD4D60388C6B0B3",
+   "w": 0,
+   "h": 0,
+   "alt": "<source>"
+  },
+  {
+   "src": "",
+   "srcset": "/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/05/iml/12oz/700x785/09-iml-12oz-pdp-700x785-v1.jpg?rev=12e577d453cb434483501d421c4703c6&w=500&hash=1B9399DD60BF67BF7640607D78FD7729",
+   "w": 0,
+   "h": 0,
+   "alt": "<source>"
+  },
+  {
+   "src": "",
+   "srcset": "/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/healing-ointment/2025/healing-ointment_front.jpg?rev=c41d50fa05b34fa59e5affe3b389b681&w=500&hash=CEAF3BA5180B8A360CC43E0357F8163C",
+   "w": 0,
+   "h": 0,
+   "alt": "<source>"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/11/pdp_cerave_dune_amazon_store_tile_hydration_700x700_v1.jpg?rev=a4bcf2f7af694b23bdc928f5d20a2c29&w=90&hash=61B08E45484B51C01479A79CC162F40B",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/11/pdp_cerave_dune_amazon_store_tile_mc_derm_claim_700x700_v1alt.jpg?rev=5344620a9c22416d83d3f0232a0fded0&w=90&hash=7DF294DAD587D7BBE05C908E2E933577",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/products-v4/moisturizing-cream/cerave_moisturizing_cream_16oz_jar_back-700x700-v3.jpg?rev=3a4d7c2f2ff34eb3b5074b20284c1305&w=90&hash=68B591F5A182571C4441E9F54882368A",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/products/moisturizing-cream/700x700/cerave-moisturizing-cream-19oz-16oz-12oz-189oz.jpg?rev=c8b2c560b9dd45b6b3a0814cb12c6932&w=90&hash=F40970CCD582AA4E86AE0003579AC9E0",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/product_dec2020/moisturizing-cream/700x700c/moisturizingcream700x700_01.jpg?rev=42559cbd1aab45afa814ecbb8bfc254c&w=90&hash=CA0A1B4B64F7D7AB199C89D9419EFF06",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/moisturizers/moisturizing-cream/videos-thumbnails/2022/2022-09/cerave_howtouse_700x700_moisturizing-cream_v1.jpg?rev=1918d9e309ac46b395462474d2876255&w=90&hash=F0D9D0415E4E222A0D47F90DC0FEC94A",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/banner-icons/desktopfilad.jpg?rev=a2525650092442348464d23af5fbfd80&w=1535&hash=CBA99877B9B7EAAE3F49CAC69CF5F8F6",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  }
+ ],
+ "links": [
+  "https://www.cerave.com/samples/dune-moisturizing-cream",
+  "https://www.cerave.com/",
+  "https://www.cerave.com/contact",
+  "https://www.cerave.com/faqs",
+  "https://www.cerave.com/coupons-new",
+  "https://www.cerave.com/find-a-dermatologist",
+  "https://www.lorealdermatologicalbeauty.us/",
+  "https://www.cerave.com/skincare/new-products",
+  "https://www.cerave.com/skincare/moisturizers/brightening-vitamin-c-lotion",
+  "https://www.cerave.com/skincare/facial-serums/skin-renewing-super-boost-serum",
+  "https://www.cerave.com/skincare/ointment/healing-ointment-lip-balm",
+  "https://www.cerave.com/skincare/cleansers/makeup-melter",
+  "https://www.cerave.com/skincare/cleansers/micellar-water",
+  "https://www.cerave.com/skincare/moisturizers/facial-moisturizers/hydrating-hyaluronic-acid-water-gel",
+  "https://www.cerave.com/sunscreen/invisible-mineral-sunscreen",
+  "https://www.cerave.com/skincare/best-sellers",
+  "https://www.cerave.com/skincare/cleansers/foaming-facial-cleanser",
+  "https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser",
+  "https://www.cerave.com/skincare/cleansers/acne-salicylic-acid-cleanser",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream",
+  "https://www.cerave.com/nba",
+  "https://www.cerave.com/skincare",
+  "https://www.cerave.com/skincare/cleansers/facial-cleansers",
+  "https://www.cerave.com/skincare/facial-serums",
+  "https://www.cerave.com/skincare/moisturizers/facial-moisturizers",
+  "https://www.cerave.com/skincare/cleansers/body-cleansers",
+  "https://www.cerave.com/skincare/moisturizers/body-moisturizers",
+  "https://www.cerave.com/skincare/moisturizers/eye-creams",
+  "https://www.cerave.com/skincare/makeup-removers",
+  "https://www.cerave.com/sunscreen",
+  "https://www.cerave.com/sunscreen/moisturizers-with-spf",
+  "https://www.cerave.com/skincare/baby",
+  "https://www.cerave.com/skincare/ointment",
+  "https://www.cerave.com/skincare/acne",
+  "https://www.cerave.com/skincare/anti-aging",
+  "https://www.cerave.com/skincare/cracked-or-chafed-skin",
+  "https://www.cerave.com/skincare/diabetic-skin",
+  "https://www.cerave.com/skincare/eczema",
+  "https://www.cerave.com/skincare/itchy-skin",
+  "https://www.cerave.com/skincare/psoriasis",
+  "https://www.cerave.com/skincare/rough-and-bumpy",
+  "https://www.cerave.com/skincare/combination-skin",
+  "https://www.cerave.com/skincare/dry-skin",
+  "https://www.cerave.com/skincare/normal-skin",
+  "https://www.cerave.com/skincare/oily-skin",
+  "https://www.cerave.com/skincare/sensitive-skin",
+  "https://www.cerave.com/skincare/benzoyl-peroxide",
+  "https://www.cerave.com/skincare/dimethicone",
+  "https://www.cerave.com/skincare/hyaluronic-acid",
+  "https://www.cerave.com/skincare/lactic-acid",
+  "https://www.cerave.com/skincare/niacinamide",
+  "https://www.cerave.com/skincare/petrolatum",
+  "https://www.cerave.com/skincare/pramoxine-hydrochloride",
+  "https://www.cerave.com/skincare/retinol",
+  "https://www.cerave.com/skincare/salicylic-acid-products",
+  "https://www.cerave.com/skincare/titanium-dioxide",
+  "https://www.cerave.com/skincare/urea",
+  "https://www.cerave.com/ingredients-in-cerave/vitamin-c",
+  "https://www.cerave.com/skincare/zinc-oxide",
+  "https://www.cerave.com/haircare",
+  "https://www.cerave.com/haircare/shampoo",
+  "https://www.cerave.com/haircare/conditioner",
+  "https://www.cerave.com/haircare/anti-dandruff",
+  "https://www.cerave.com/haircare/gentle",
+  "https://www.cerave.com/haircare/oil-control",
+  "https://www.cerave.com/skin-smarts/hair-and-scalp-expertise/what-causes-dandruff",
+  "https://www.cerave.com/skin-smarts/hair-and-scalp-expertise/how-often-should-you-wash-your-hair",
+  "https://www.cerave.com/skin-smarts",
+  "https://www.cerave.com/skin-smarts/skincare-tips-advice",
+  "https://www.cerave.com/skin-smarts/skincare-routines",
+  "https://www.cerave.com/skin-smarts/hair-and-scalp-expertise",
+  "https://www.cerave.com/skin-smarts/skincare-for-baby",
+  "https://www.cerave.com/skin-smarts/strength-of-ceramides",
+  "https://www.cerave.com/ingredients-in-cerave",
+  "https://www.cerave.com/skincare-quizzes",
+  "https://www.cerave.com/skin-smarts/skin-concerns",
+  "https://www.cerave.com/skin-smarts/skin-concerns/acne",
+  "https://www.cerave.com/skin-smarts/skin-concerns/diabetic-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/dry-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/eczema",
+  "https://www.cerave.com/skin-smarts/skin-concerns/itchy-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/psoriasis",
+  "https://www.cerave.com/skin-smarts/skin-concerns/rough-bumpy-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/sensitive-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/sun-protection",
+  "https://www.cerave.com/skin-smarts/skincare-tips-advice/tween-teen-skincare-guidance",
+  "https://www.cerave.com/skin-smarts/skincare-tips-advice/what-skin-type-do-i-have",
+  "https://www.cerave.com/skincidents",
+  "https://www.cerave.com/about-cerave",
+  "https://www.cerave.com/about-cerave/developed-with-dermatologists",
+  "https://www.cerave.com/authors",
+  "https://www.cerave.com/about-cerave/the-ceramides-difference",
+  "https://www.cerave.com/about-cerave/cerave-20th-anniversary",
+  "https://www.cerave.com/quizzes/find-my-haircare-routine-quiz",
+  "https://www.cerave.com/quizzes/find-my-acne-routine-quiz",
+  "https://www.cerave.com/quizzes/find-my-facial-cleanser-quiz",
+  "https://www.cerave.com/quizzes/find-my-facial-moisturizer-quiz",
+  "https://www.cerave.com/quizzes/find-my-body-moisturizer-quiz",
+  "https://www.cerave.com/quizzes/find-my-cerave-routine",
+  "https://www.cerave.com/skin-smarts/skincare-routines/a-mens-facial-skincare-routine-for-all-skin-types",
+  "https://www.cerave.com/skin-smarts/skincare-routines/a-body-care-routine-for-dry-skin",
+  "https://www.cerave.com/skin-smarts/skincare-routines/a-gentle-skincare-routine-for-oily-skin",
+  "https://www.cerave.com/where-to-buy",
+  "https://www.cerave.com/skincare/moisturizers",
+  "https://www.cerave.com/where-to-buy?id=moistrzcrm",
+  "https://www.cerave.com/moisturizing-cream-sample-2024",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream#product-description",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream#benefits",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream#key-ingredients",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream#how-to-use",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream#faq",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream#review-and-questions",
+  "https://www.cerave.com/ingredients-in-cerave/hyaluronic-acid",
+  "https://www.cerave.com/ingredients-in-cerave/dimethicone",
+  "https://www.cerave.com/skincare/moisturizers/daily-moisturizing-lotion",
+  "https://www.cerave.com/skincare/moisturizers/intensive-moisturizing-lotion",
+  "https://www.cerave.com/skincare/moisturizers/healing-ointment",
+  "https://www.cerave.com/skin-smarts/strength-of-ceramides/what-are-ceramides",
+  "https://www.cerave.com/ingredients-in-cerave/petrolatum",
+  "https://www.cerave.com/skin-smarts/skin-concerns/itchy-skin/evaluating-your-itchy-skin-is-it-an-allergic-reaction-of-something-more-serious",
+  "https://www.cerave.com/skin-smarts/skincare-tips-advice/best-moisturizer-dermatologist-recommended",
+  "https://www.cerave.com/skin-smarts/skincare-for-baby/3-reasons-why-your-babys-skin-may-be-dry-and-how-to-care-for-it",
+  "https://www.cerave.com/skincare/baby/baby-moisturizing-cream",
+  "https://www.cerave.com/skincare/cleansers/hydrating-cleanser-bar",
+  "https://www.cerave.com/sunscreen/face/hydrating-mineral-sunscreen-spf-30-face-sheer-tint-medium",
+  "https://www.cerave.com/countries-regions",
+  "https://www.cerave.com/healthcare-professionals",
+  "https://skincare.com/",
+  "https://www.facebook.com/ceraveusa",
+  "https://twitter.com/cerave",
+  "https://www.instagram.com/cerave/",
+  "https://mcqg7tb-yjgl2414mz73fvhqnjg1.pub.sfmc-content.com/yh0cl4pkpnc",
+  "https://www.cerave.com/terms-and-conditions",
+  "http://mcqg7tb-yjgl2414mz73fvhqnjg1.pub.sfmc-content.com/b0gxbwykj0k",
+  "https://www.cerave.com/privacy-policy",
+  "https://mcqg7tb-yjgl2414mz73fvhqnjg1.pub.sfmc-content.com/f1hi0yqv3yg",
+  "https://www.cerave.com/sitemap",
+  "https://www.cerave.com/accessibility-statement",
+  "https://www.cerave.com/notice-at-collection-point",
+  "https://www.cerave.com/sms-terms-of-use",
+  "https://www.cerave.com/user-content-permission-terms",
+  "https://www.cerave.com/consumer-health-data-notice",
+  "https://www.cerave.com/tiktok-shop-terms-and-conditions",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream#footer",
+  "https://www.cerave.com/your-privacy-choices",
+  "https://youradchoices.com/control",
+  "https://www.jebbit.com/privacy",
+  "https://jebbit.com/",
+  "https://www.onetrust.com/solutions/consent-and-preferences/?utm_source=cmp&utm_medium=cmpbanner"
+ ]
+}

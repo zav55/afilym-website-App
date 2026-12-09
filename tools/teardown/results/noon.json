@@ -1,0 +1,169 @@
+{
+ "key": "noon",
+ "robotsGroup": "*",
+ "when": "2026-12-06T15:02:57.580Z",
+ "homeAllowed": {
+  "ok": true,
+  "rule": null
+ },
+ "desktop": {
+  "label": "home-desktop",
+  "url": "https://www.noon.com/uae-en/",
+  "ok": true,
+  "status": 502,
+  "headers": {},
+  "wallLoadMs": 30625,
+  "finalUrl": "https://www.noon.com/uae-en/",
+  "perf": {
+   "ttfb": 30612,
+   "dcl": 30621,
+   "load": 30622,
+   "fcp": 30628,
+   "lcp": 30628,
+   "lcpEl": "PRE.",
+   "cls": 0,
+   "htmlTransfer": 323,
+   "htmlDecoded": 23,
+   "resByInitiator": {},
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 1,
+   "kb": 0
+  },
+  "shot": "noon-home-desktop.png",
+  "aboveFold": "upstream request failed",
+  "analysis": {
+   "title": "",
+   "url": "https://www.noon.com/uae-en/",
+   "lang": "",
+   "dir": "",
+   "tech": [],
+   "scriptHosts": [],
+   "meta": {},
+   "ldjson": [],
+   "preconnect": [],
+   "preload": [],
+   "fonts": [
+    [
+     "monospace",
+     23
+    ]
+   ],
+   "loadedFonts": [],
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     23
+    ]
+   ],
+   "bgColors": [],
+   "ctas": [],
+   "search": [],
+   "navLinks": [],
+   "sections": [],
+   "docHeight": 900,
+   "domNodes": 5,
+   "imgCount": 0,
+   "lazyImgs": 0,
+   "bodyTextSample": "upstream request failed"
+  },
+  "netTotal": {
+   "reqs": 1,
+   "kb": 0,
+   "byType": {
+    "Document": 1
+   },
+   "kbByType": {
+    "Document": 0
+   },
+   "failed": 0,
+   "thirdPartyHosts": []
+  }
+ },
+ "mobile": {
+  "label": "home-mobile",
+  "url": "https://www.noon.com/uae-en/",
+  "ok": true,
+  "status": 502,
+  "headers": {},
+  "wallLoadMs": 31308,
+  "finalUrl": "https://www.noon.com/uae-en/",
+  "perf": {
+   "ttfb": 31294,
+   "dcl": 31305,
+   "load": 31305,
+   "fcp": 31312,
+   "lcp": 31312,
+   "lcpEl": "PRE.",
+   "cls": 0,
+   "htmlTransfer": 323,
+   "htmlDecoded": 23,
+   "resByInitiator": {},
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 1,
+   "kb": 0
+  },
+  "shot": "noon-home-mobile.png",
+  "aboveFold": "upstream request failed",
+  "analysis": {
+   "title": "",
+   "url": "https://www.noon.com/uae-en/",
+   "lang": "",
+   "dir": "",
+   "tech": [],
+   "scriptHosts": [],
+   "meta": {},
+   "ldjson": [],
+   "preconnect": [],
+   "preload": [],
+   "fonts": [
+    [
+     "monospace",
+     23
+    ]
+   ],
+   "loadedFonts": [],
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     23
+    ]
+   ],
+   "bgColors": [],
+   "ctas": [],
+   "search": [],
+   "navLinks": [],
+   "sections": [],
+   "docHeight": 2121,
+   "domNodes": 5,
+   "imgCount": 0,
+   "lazyImgs": 0,
+   "bodyTextSample": "upstream request failed"
+  },
+  "netTotal": {
+   "reqs": 1,
+   "kb": 0,
+   "byType": {
+    "Document": 1
+   },
+   "kbByType": {
+    "Document": 0
+   },
+   "failed": 0,
+   "thirdPartyHosts": []
+  }
+ },
+ "candidates": {
+  "cat": [],
+  "prod": []
+ },
+ "category": {
+  "skipped": "no robots-allowed category link found on homepage"
+ },
+ "product": {
+  "skipped": "no robots-allowed product link found on homepage"
+ }
+}

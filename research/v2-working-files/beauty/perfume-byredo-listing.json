@@ -1,0 +1,1293 @@
+{
+ "url": "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/perfumes",
+ "status": 200,
+ "imgs": [
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/menu-black.svg",
+   "srcset": "",
+   "w": 25,
+   "h": 14,
+   "alt": "Menu icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/close-black.svg",
+   "srcset": "",
+   "w": 150,
+   "h": 150,
+   "alt": ""
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/search.svg",
+   "srcset": "",
+   "w": 150,
+   "h": 150,
+   "alt": "Search icon"
+  },
+  {
+   "src": "https://byredo.com/cdn-cgi/image/width=948,format=webp,quality=70/https://www.byredo.com/media/catalog/category/BYREDO_HOLIDAY_1400x1400_MAX_QUALITY_2_.jpg?width=1080",
+   "srcset": "https://byredo.com/cdn-cgi/image/width=948,format=webp,quality=70/https://www.byredo.com/media/catalog/category/BYREDO_HOLIDAY_1400x1400_MAX_QUALITY_2_.jpg?width=1080 1x, https://byredo.com/cdn-cgi/image/width=948,format=webp,quality=70/https://www.byredo.com/media/catalog/category/BYREDO_HOLIDAY_1400x1400_MAX_QUALITY_2_.jpg?width=1920 2x",
+   "w": 948,
+   "h": 948,
+   "alt": "Group shot of different Byredo Eau de Parfum"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/filter.svg",
+   "srcset": "",
+   "w": 240,
+   "h": 150,
+   "alt": "Filter icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/grid-2cols-black.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Grid icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/grid-1col-gray.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Grid icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_2602030024_1_front_50ml.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_2602030024_1_front_50ml.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_2602030024_1_front_50ml.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Eau de Parfum Future Memories"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Future Memories to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_edp_50ml_altoastral_front_2800_x800jpg_.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_edp_50ml_altoastral_front_2800_x800jpg_.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_edp_50ml_altoastral_front_2800_x800jpg_.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Eau de Parfum Alto Astral"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_fragrance_edp_50ml_light_detail_1_2800x2800px_copy.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_fragrance_edp_50ml_light_detail_1_2800x2800px_copy.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_fragrance_edp_50ml_light_detail_1_2800x2800px_copy.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Eau de Parfum Alto Astral"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Alto Astral to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_mojave_ghost.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_mojave_ghost.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_mojave_ghost.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Body mist Mojave Ghost"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_mojave_ghost.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_mojave_ghost.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_mojave_ghost.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Body mist Mojave Ghost"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Mojave Ghost to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000124_1_full_no.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000124_1_full_no.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000124_1_full_no.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Travel size La Sélection Florale"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000124_2_no_no.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000124_2_no_no.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000124_2_no_no.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Travel size La Sélection Florale"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add La Sélection Florale to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_absolu_gypsy_water_50ml_1_.jpg?width=1200",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_absolu_gypsy_water_50ml_1_.jpg?width=1200 1x, https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_absolu_gypsy_water_50ml_1_.jpg?width=3840 2x",
+   "w": 1200,
+   "h": 1200,
+   "alt": "Absolu de Parfum Gypsy Water Absolu de Parfum"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_2509295183_gypsy_water_50ml_1_.jpg?width=1200",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_2509295183_gypsy_water_50ml_1_.jpg?width=1200 1x, https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_2509295183_gypsy_water_50ml_1_.jpg?width=3840 2x",
+   "w": 1200,
+   "h": 1200,
+   "alt": "Absolu de Parfum Gypsy Water Absolu de Parfum"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Gypsy Water Absolu de Parfum to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/0/0/0065202803_1_full_no.jpg?width=1200",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/0/0/0065202803_1_full_no.jpg?width=1200 1x, https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/0/0/0065202803_1_full_no.jpg?width=3840 2x",
+   "w": 1200,
+   "h": 1200,
+   "alt": "Roll on Blanche"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/0/0/0065202803_2_no_no.jpg?width=1200",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/0/0/0065202803_2_no_no.jpg?width=1200 1x, https://www.byredo.com/cdn-cgi/image/width=1200,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/0/0/0065202803_2_no_no.jpg?width=3840 2x",
+   "w": 1200,
+   "h": 1200,
+   "alt": "Roll on Blanche"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Blanche to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_fragrance_absolu_50ml_bda_absolu_100ml_mojaveghost_front_2800x2800px_copy.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_fragrance_absolu_50ml_bda_absolu_100ml_mojaveghost_front_2800x2800px_copy.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_fragrance_absolu_50ml_bda_absolu_100ml_mojaveghost_front_2800x2800px_copy.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Absolu de Parfum Bal d'Afrique Absolu de Parfum"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_bs_04_2800x2800_1.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_bs_04_2800x2800_1.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_bs_04_2800x2800_1.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Absolu de Parfum Bal d'Afrique Absolu de Parfum"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Bal d'Afrique Absolu de Parfum to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_boisobscur_asset01.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_boisobscur_asset01.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_boisobscur_asset01.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Perfume extract Bois Obscur"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_boisobscur_asset02.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_boisobscur_asset02.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_boisobscur_asset02.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Perfume extract Bois Obscur"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Bois Obscur to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_alto_astral_1_.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_alto_astral_1_.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_alto_astral_1_.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Body mist Alto Astral"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_alto_astral.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_alto_astral.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_alto_astral.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Body mist Alto Astral"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Alto Astral to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100134_1_full_no.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100134_1_full_no.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100134_1_full_no.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Eau de Parfum Super Cedar"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100134_3_no_no.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100134_3_no_no.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/100134_3_no_no.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Eau de Parfum Super Cedar"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Super Cedar to wishlist"
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/47FEsdmR301ZikL0TE37Gx/e913706a9238cb89e430a148e8afb9ea/BYREDO_HOLIDAY_26_HERO_CAMPAIGN_HERO_1_HOMEPAGE_UNBRANDED_1920x1080__1_.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "srcset": "",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Gifts and bottle of perfumes"
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/7mmQ7Oa8QzlKga4bVcBfcB/27789e76edcc75cf15be775514f00b4a/BYREDO_HOLIDAY_26_PRODUCT_FOCUS_STILL_49_HOMEPAGE_UNBRANDED_1920x1080__3_.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "srcset": "",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Perfumes in red background"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_ronml.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_ronml.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_ronml.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Body mist Rose Of No Man's Land"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_ronml.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_ronml.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_ronml.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Body mist Rose Of No Man's Land"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Rose Of No Man's Land to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_vanilleantique__asset01.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_vanilleantique__asset01.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_vanilleantique__asset01.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Perfume extract Vanille Antique"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_vanilleantique__asset02.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_vanilleantique__asset02.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_vanilleantique__asset02.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Perfume extract Vanille Antique"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Vanille Antique to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000304_1_full_no.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000304_1_full_no.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/1/0/10000304_1_full_no.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Discovery Set Discovery Set Florale"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo-discoveryset-packshot-florale-ecom-2800x2800.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo-discoveryset-packshot-florale-ecom-2800x2800.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo-discoveryset-packshot-florale-ecom-2800x2800.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Discovery Set Discovery Set Florale"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Discovery Set Florale to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_rougechaotique_asset01.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_rougechaotique_asset01.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_rougechaotique_asset01.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Perfume extract Rouge Chaotique"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_rougechaotique_asset02.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_rougechaotique_asset02.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_rougechaotique_asset02.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Perfume extract Rouge Chaotique"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Rouge Chaotique to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_cuirsellier_asset01_1_.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_cuirsellier_asset01_1_.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_cuirsellier_asset01_1_.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Perfume extract Cuir Sellier"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_cuirsellier_asset02.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_cuirsellier_asset02.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_70ml_cuirsellier_asset02.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Perfume extract Cuir Sellier"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Cuir Sellier to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_blanche_27_2800x2800_copy.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_blanche_27_2800x2800_copy.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_blanche_27_2800x2800_copy.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Absolu de Parfum Blanche Absolu de Parfum"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_blanche_17_2800x2800_copy_1.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_blanche_17_2800x2800_copy_1.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_25_absolu_blanche_17_2800x2800_copy_1.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Absolu de Parfum Blanche Absolu de Parfum"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Blanche Absolu de Parfum to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_blanche.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_blanche.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_019_blanche.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Body mist Blanche"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_blanche.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_blanche.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byredo_251023_018_blanche.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Body mist Blanche"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Blanche to wishlist"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_bda_front_0037.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_bda_front_0037.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_bda_front_0037.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Eau de Parfum Bal d'Afrique"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_bda_detail-1_0171.jpg?width=750",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_bda_detail-1_0171.jpg?width=750 1x, https://www.byredo.com/cdn-cgi/image/width=720,format=webp,quality=70/https://www.byredo.com/media/catalog/product/cache/538055185084634e259189a2a72f806b/b/y/byr_ecom_26_fragrance_edp_50ml_bda_detail-1_0171.jpg?width=1920 2x",
+   "w": 720,
+   "h": 720,
+   "alt": "Eau de Parfum Bal d'Afrique"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/bookmark-none.svg",
+   "srcset": "",
+   "w": 13,
+   "h": 19,
+   "alt": "Add Bal d'Afrique to wishlist"
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/4wDiecg4u33DqKwJ5lROy0/bf84c5a7ad829b2c6cf6a15999922fac/ASSET_150_EVG_ECOM_SPOTVIEW_1400x1400_IMAGE_noLogo_noCTA.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "srcset": "",
+   "w": 1920,
+   "h": 1920,
+   "alt": ""
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/2zOXlOFJUa90mm1efPMVxm/0014213d44c090736cbc847bcabc8bad/ASSET_390_EVG_ECOM_HOMEPAGE_1080x1350_IMAGE_noLogo_noTagline.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "srcset": "",
+   "w": 1920,
+   "h": 2400,
+   "alt": ""
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/4R8c44QVzamxmU8mZobDEv/65326ede8eaf47127bbca7c58fe34cfc/SERVICES_2026_4x5_NoLogo_05.jpg?q=70&fm=avif&w=1920",
+   "srcset": "",
+   "w": 1920,
+   "h": 2400,
+   "alt": ""
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/5QZkCZ7Ci4Yls51Rcq85NW/eb6d540f0b1b1394b571406d9ddc9104/SERVICES_2026_4x5_NoLogo_10__1_.jpg?q=70&fm=avif&w=1920",
+   "srcset": "",
+   "w": 1920,
+   "h": 2400,
+   "alt": ""
+  },
+  {
+   "src": "https://www.byredo.com/images/byredo-logo.svg",
+   "srcset": "",
+   "w": 684,
+   "h": 144,
+   "alt": "Byredo Company Logo"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/arrow-right-black.svg",
+   "srcset": "",
+   "w": 283,
+   "h": 150,
+   "alt": "Right arrow icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/accessibility.svg",
+   "srcset": "",
+   "w": 54,
+   "h": 21,
+   "alt": "My accessibility icon"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/us-flag.svg",
+   "srcset": "",
+   "w": 20,
+   "h": 20,
+   "alt": "us_en"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/close-black.svg",
+   "srcset": "",
+   "w": 150,
+   "h": 150,
+   "alt": ""
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ch-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Switzerland flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ch-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Switzerland flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ch-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Switzerland flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/uk-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "United Kingdom flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/se-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Sweden flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/us-flag.svg",
+   "srcset": "",
+   "w": 20,
+   "h": 20,
+   "alt": "United States flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ca-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Canada flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ca-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Canada flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ja-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Japan flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/sg-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Singapore flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/th-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Thailand flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/zh-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "ZH flag"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/0b8c0de3-963b-475b-8fa4-14787efe913b/01928bc8-08fd-7334-ab2f-63238455005e/eff79929-486f-43e2-8aba-93c8339772c4/byredo_logo.png",
+   "srcset": "",
+   "w": 600,
+   "h": 200,
+   "alt": "Company Logo"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+   "srcset": "",
+   "w": 568,
+   "h": 53,
+   "alt": "Powered by Onetrust"
+  },
+  {
+   "src": "",
+   "srcset": "https://images.eu.ctfassets.net/ud20h5tscuj7/5lYYbFbeXYQrIb0JtHT8rM/3de80b371c73bdc6fcd7e7e5373f4e9f/BYREDO_HOLYDAY_26_HERO_CAMPAIGN_HERO_1_HOMEPAGE_UNBRANDED_1080x1350.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "w": 0,
+   "h": 0,
+   "alt": "<source>"
+  },
+  {
+   "src": "",
+   "srcset": "https://images.eu.ctfassets.net/ud20h5tscuj7/r73wkPmyQmlrchzKgrEJF/ee1e286b70716dd369e49c677e9bdd01/BYREDO_HOLIDAY_26_PRODUCT_FOCUS_STILL_49_HOMEPAGE_UNBRANDED_1080x1350__1_.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "w": 0,
+   "h": 0,
+   "alt": "<source>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  }
+ ],
+ "links": [
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/perfumes#main-content",
+  "https://www.byredo.com/us_en/login",
+  "https://www.byredo.com/us_en/my-account/wishlist",
+  "https://www.byredo.com/us_en/c/holiday-selection",
+  "https://www.byredo.com/us_en/p/la-grande-decouverte-26",
+  "https://www.byredo.com/us_en/holiday-campaign",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/mojave-ghost",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/bal-d-afrique",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/gypsy-water",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/blanche",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/rose-of-no-man-s-land",
+  "https://www.byredo.com/us_en/c/perfume",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/view-all-collection",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/view-all-collection/new-arrivals-perfume",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/discovery-set",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/absolu-de-parfum",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/body-mist",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/travel-editions",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/perfume-extracts",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/hair-perfumes",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/roll-on-perfumed-oils",
+  "https://www.byredo.com/us_en/c/home-fragrance",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/view-all-collection",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/view-all-collection/new-arrivals-home",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/categories",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/categories/candles",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/categories/room-sprays",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/categories/candle-accessories",
+  "https://www.byredo.com/us_en/c/body-care",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/view-all-collection",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/view-all-collection/new-arrivals-hand-body-care",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products/hand-lotion",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products/hand-wash",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products/hand-cream",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products/rinse-free-hand-wash",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-body-care-products",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-body-care-products/body-lotion",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-body-care-products/body-cream",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-body-care-products/body-wash",
+  "https://www.byredo.com/us_en/c/makeup",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/view-all",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/view-all/new-arrivals-makeup",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips/lipstick",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips/liquid-lipstick",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips/lip-balm",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips/lip-pencil",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes/mascara",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes/eyeshadow",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes/eyeliner",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes/pencil",
+  "https://www.byredo.com/us_en/c/byproduct",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/view-all",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/view-all/latest-drop",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/byproduct-home",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/byproduct-home/home-textile",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/byproduct-home/tea",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/fashion",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/fashion/leather-goods",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/fashion/apparel",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/fashion/jewellery",
+  "https://www.byredo.com/us_en/c/discover/new-arrivals",
+  "https://www.byredo.com/us_en/holiday-gift-selection",
+  "https://www.byredo.com/us_en/ljus-campaign",
+  "https://www.byredo.com/us_en/c/city-stories-collection",
+  "https://www.byredo.com/us_en/the-library-of-the-senses",
+  "https://www.byredo.com/us_en/about",
+  "https://www.byredo.com/us_en/gift-finder",
+  "https://www.byredo.com/us_en/byredo-services",
+  "https://www.byredo.com/us_en/help",
+  "https://stores.byredo.com/",
+  "https://www.byredo.com/us_en",
+  "https://www.byredo.com/us_en/p/future-memories-eau-de-parfum?sku=0065240347",
+  "https://www.byredo.com/us_en/p/alto-astral-eau-de-parfum",
+  "https://www.byredo.com/us_en/p/mojave-ghost-body-mist-100ml",
+  "https://www.byredo.com/us_en/p/la-selection-florale-eau-de-parfum-3x12ml",
+  "https://www.byredo.com/us_en/p/gypsy-water-absolu-de-parfum",
+  "https://www.byredo.com/us_en/p/blanche-roll-on-perfumed-oil",
+  "https://www.byredo.com/us_en/p/bal-dafrique-absolu-de-parfum",
+  "https://www.byredo.com/us_en/p/bois-obscur-night-veils-perfume-extract-70ml",
+  "https://www.byredo.com/us_en/p/alto-astral-body-mist-100ml",
+  "https://www.byredo.com/us_en/p/super-cedar-eau-de-parfum",
+  "https://www.byredo.com/holiday-gift-selection",
+  "https://www.byredo.com/us_en/p/rose-of-no-mans-land-body-mist-100ml",
+  "https://www.byredo.com/us_en/p/vanille-antique-night-veils-perfume-extract-70ml",
+  "https://www.byredo.com/us_en/p/discovery-set-floral-eau-de-parfum-6x2ml",
+  "https://www.byredo.com/us_en/p/rouge-chaotique-night-veils-perfume-extract-70ml",
+  "https://www.byredo.com/us_en/p/cuir-sellier-night-veils-perfume-extract-70ml",
+  "https://www.byredo.com/us_en/p/blanche-absolu-de-parfum",
+  "https://www.byredo.com/us_en/p/blanche-body-mist-100ml",
+  "https://www.byredo.com/us_en/p/bal-d-afrique-eau-de-parfum",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/perfumes?page=2",
+  "https://www.byredo.com/us_en/byredo-services#byredo-gift-wrapping",
+  "https://www.byredo.com/us_en/terms-of-use",
+  "https://www.byredo.com/us_en/terms-and-conditions",
+  "https://www.byredo.com/us_en/privacy-policy",
+  "https://policies.google.com/privacy",
+  "https://policies.google.com/terms",
+  "https://www.byredo.com/us_en/frequently-asked-questions",
+  "https://www.byredo.com/us_en/shipping",
+  "https://www.byredo.com/us_en/returns",
+  "https://www.byredo.com/us_en/track-my-order",
+  "https://byredo-privacy.my.onetrust.com/ui/#/preferences/multipage/login/64d6cbb4-c636-4244-81e4-aff7c7d4d7b1?language=en",
+  "https://www.byredo.com/us_en/cookie-policy",
+  "https://www.byredo.com/us_en/accessibility-statement",
+  "https://www.levelaccess.com/a/byredo?utm_source=byredohomepage&utm_medium=iconlarge&utm_term=eachannelpage&utm_content=header&utm_campaign=byredo",
+  "https://www.byredo.com/us_en/site-map",
+  "https://www.byredo.com/us_en/byredo-services#free-shipping",
+  "https://www.byredo.com/us_en/byredo-services#free-returns",
+  "https://www.byredo.com/us_en/byredo-services#free-samples",
+  "https://www.byredo.com/us_en/try-it-first",
+  "https://www.byredo.com/us_en/byredo-services#gift-wrapping",
+  "https://www.byredo.com/us_en/byredo-services#gift-card",
+  "https://www.byredo.com/us_en/byredo-services#personalized-message",
+  "https://www.byredo.com/us_en/byredo-services#secure-payments",
+  "https://www.facebook.com/byredo/",
+  "https://www.instagram.com/officialbyredo/",
+  "https://www.linkedin.com/company/byredo/",
+  "https://www.tiktok.com/@byredo",
+  "https://pinterest.com/officialbyredo/",
+  "https://levelaccess.com/a/byredo",
+  "https://www.byredo.com/eu_en/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/eu_fr/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/eu_de/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/eu_it/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/eu_es/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/ch_en/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/ch_fr/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/ch_de/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/uk_en/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/se_en/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/ca_en/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/ca_fr/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/ja_jp/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/sg_en/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/th_th/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/zh_tw/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/cookie-policy",
+  "https://www.onetrust.com/solutions/consent-and-preferences/"
+ ]
+}

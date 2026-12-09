@@ -1,0 +1,6 @@
+GOTO ERR page.goto: Timeout 60000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.longines.com/en-us/watches/master/master-collection", waiting until "domcontentloaded"[22m
+
+{"mode":"m","title":"Longines Master Collection | Elegant Watches | LONGINES US","final":"https://www.longines.com/en-us/watches/master/master-collection","text":"Skip to main content Accessibility settings Open Search Go to My Account Go to Cart Open Menu Watches Master MASTER COLLECTION MASTER COLLECTION CHRONOGRAPH MASTER COLLECTION MOONPHASE THE LONGINES MASTER COLLECTION GMT MASTER COLLECTION CHRONO MONOPUSHER Conquest HYDROCONQUEST HYDROCONQUEST GMT CON"}
+imgs 415

@@ -1,0 +1,17 @@
+{
+ "url": "https://www.aesop.com/",
+ "status": 403,
+ "imgs": [
+  {
+   "src": "https://www.aesop.com/favicon.ico",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Icon for www.aesop.com"
+  }
+ ],
+ "links": [
+  "https://www.cloudflare.com/?utm_source=challenge&utm_campaign=m",
+  "https://www.cloudflare.com/privacypolicy/"
+ ]
+}

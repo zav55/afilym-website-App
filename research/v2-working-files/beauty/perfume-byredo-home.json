@@ -1,0 +1,394 @@
+{
+ "url": "https://www.byredo.com/us_en",
+ "status": 200,
+ "imgs": [
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/menu-white.svg",
+   "srcset": "",
+   "w": 25,
+   "h": 14,
+   "alt": "Menu icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/close-black.svg",
+   "srcset": "",
+   "w": 150,
+   "h": 150,
+   "alt": ""
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/search.svg",
+   "srcset": "",
+   "w": 150,
+   "h": 150,
+   "alt": "Search icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/sound-off.svg",
+   "srcset": "",
+   "w": 18,
+   "h": 19,
+   "alt": "Sound off icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/pause.svg",
+   "srcset": "",
+   "w": 105,
+   "h": 150,
+   "alt": "Pause icon"
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/4AhR8IpdzIXMaAPkbjGj9T/d3925048be09a3f43fe4c2bf85397d87/BYREDO-HOLIDAY-2026-STILL-LIFE-PRODUCT-UNBRANDED-1920x1080-11__1_.jpg?q=70&fm=avif&w=1440",
+   "srcset": "",
+   "w": 1440,
+   "h": 810,
+   "alt": "La Grande Découverte set displayed on a wooden pedestal featuring 2 ml fragrances"
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/QLgxZvcSdgms48laKZvIO/423fc929074ed14c77257c9e9d96d9b0/BYREDO_HOLIDAY_26_SUPPORTING_CAMPAIGN_STILLS_5_HOMEPAGE_UNBRANDED_1920x1080.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "srcset": "",
+   "w": 1920,
+   "h": 1080,
+   "alt": ""
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/5k5rWIj44129uUlS5zEiIz/a3e36f4c997ecc6aac0aced5d47266a5/BYREDO_HOLIDAY_26_PRODUCT_FOCUS_STILL_39_HOMEPAGE_UNBRANDED_1920x1080__1_.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "srcset": "",
+   "w": 1920,
+   "h": 1080,
+   "alt": ""
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/4RZxRoZudrD6MKIj02PZps/f86666b2e79e8a8ad61a571b69c4401d/BYREDO-HOLIDAY-2026-STILL-LIFE-PRODUCT-UNBRANDED-1920x1080-13__1_.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "srcset": "",
+   "w": 1920,
+   "h": 1080,
+   "alt": ""
+  },
+  {
+   "src": "https://images.eu.ctfassets.net/ud20h5tscuj7/2l70mQBzavi8ojFjKKFvV4/49d2a35ce149151885e78400ddb906e3/BYREDO_HOLIDAY_26_PRODUCT_FOCUS_STILL_28_HOMEPAGE_UNBRANDED_1920x1080.jpg?q=70&fm=avif&w=1920&fit=fill",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/shopping-cart.svg",
+   "srcset": "",
+   "w": 12,
+   "h": 14,
+   "alt": "Cart icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/check.svg",
+   "srcset": "",
+   "w": 14,
+   "h": 10,
+   "alt": "Check icon"
+  },
+  {
+   "src": "https://www.byredo.com/cdn-cgi/image/width=500,format=webp,fit=crop,gravity=bottom,format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byredo_holiday26_haircaregiftset_0831_mojave_ghost.jpg?width=256",
+   "srcset": "https://www.byredo.com/cdn-cgi/image/width=500,format=webp,fit=crop,gravity=bottom,format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byredo_holiday26_haircaregiftset_0831_mojave_ghost.jpg?width=256 1x, https://www.byredo.com/cdn-cgi/image/width=500,format=webp,fit=crop,gravity=bottom,format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byredo_holiday26_haircaregiftset_0831_mojave_ghost.jpg?width=384 2x",
+   "w": 500,
+   "h": 500,
+   "alt": ""
+  },
+  {
+   "src": "https://www.byredo.com/images/byredo-logo.svg",
+   "srcset": "",
+   "w": 684,
+   "h": 144,
+   "alt": "Byredo Company Logo"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/arrow-right-black.svg",
+   "srcset": "",
+   "w": 283,
+   "h": 150,
+   "alt": "Right arrow icon"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/accessibility.svg",
+   "srcset": "",
+   "w": 54,
+   "h": 21,
+   "alt": "My accessibility icon"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/us-flag.svg",
+   "srcset": "",
+   "w": 20,
+   "h": 20,
+   "alt": "us_en"
+  },
+  {
+   "src": "https://www.byredo.com/icons/custom-icons/close-black.svg",
+   "srcset": "",
+   "w": 150,
+   "h": 150,
+   "alt": ""
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/eu-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Europe flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ch-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Switzerland flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ch-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Switzerland flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ch-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Switzerland flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/uk-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "United Kingdom flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/se-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Sweden flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/us-flag.svg",
+   "srcset": "",
+   "w": 20,
+   "h": 20,
+   "alt": "United States flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ca-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Canada flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ca-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Canada flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/ja-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Japan flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/sg-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Singapore flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/th-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "Thailand flag"
+  },
+  {
+   "src": "https://www.byredo.com/images/flags/zh-flag.svg",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": "ZH flag"
+  },
+  {
+   "src": "",
+   "srcset": "https://images.eu.ctfassets.net/ud20h5tscuj7/2OdMiS4zZQ5y2ezBiZKpFP/70701afc5d36aa13f67b3eded9c13916/BYREDO-HOLIDAY-2026-STILL-LIFE-PRODUCT-UNBRANDED-1080x1080-11__1_.jpg?q=70&fm=avif&w=480 480w, https://images.eu.ctfassets.net/ud20h5tscuj7/2OdMiS4zZQ5y2ezBiZKpFP/70701afc5d36aa13f67b3eded9c13916/BYREDO-HOLIDAY-2026-STILL-LIFE-PRODUCT-UNBRANDED-1080x1080-11__1_.jpg?q=70&fm=avif&w=640 640w, https://images.eu.ctfassets.net/ud20h5tscuj7/2OdMiS4zZQ5y2ezBiZKpFP/70701afc5d36aa13f67b3eded9c13916/BYREDO-HOLIDAY-2026-STILL-LIFE-PRODUCT-UNBRANDED-1080x1080-11__1_.jpg?q=70&fm=avif&w=768 768w, https://imag",
+   "w": 0,
+   "h": 0,
+   "alt": "<source>"
+  },
+  {
+   "src": "",
+   "srcset": "https://images.eu.ctfassets.net/ud20h5tscuj7/4AhR8IpdzIXMaAPkbjGj9T/d3925048be09a3f43fe4c2bf85397d87/BYREDO-HOLIDAY-2026-STILL-LIFE-PRODUCT-UNBRANDED-1920x1080-11__1_.jpg?q=70&fm=avif&w=480 480w, https://images.eu.ctfassets.net/ud20h5tscuj7/4AhR8IpdzIXMaAPkbjGj9T/d3925048be09a3f43fe4c2bf85397d87/BYREDO-HOLIDAY-2026-STILL-LIFE-PRODUCT-UNBRANDED-1920x1080-11__1_.jpg?q=70&fm=avif&w=640 640w, https://images.eu.ctfassets.net/ud20h5tscuj7/4AhR8IpdzIXMaAPkbjGj9T/d3925048be09a3f43fe4c2bf85397d87/BYREDO-HOLIDAY-2026-STILL-LIFE-PRODUCT-UNBRANDED-1920x1080-11__1_.jpg?q=70&fm=avif&w=768 768w, https://imag",
+   "w": 0,
+   "h": 0,
+   "alt": "<source>"
+  },
+  {
+   "src": "https://www.byredo.com/images/placeholder-300.png",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  }
+ ],
+ "links": [
+  "https://www.byredo.com/us_en#main-content",
+  "https://www.byredo.com/us_en/login",
+  "https://www.byredo.com/us_en/my-account/wishlist",
+  "https://www.byredo.com/us_en/c/holiday-selection",
+  "https://www.byredo.com/us_en/p/la-grande-decouverte-26",
+  "https://www.byredo.com/us_en/holiday-campaign",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/mojave-ghost",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/bal-d-afrique",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/gypsy-water",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/blanche",
+  "https://www.byredo.com/us_en/c/perfume/best-sellers/rose-of-no-man-s-land",
+  "https://www.byredo.com/us_en/c/perfume",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/view-all-collection",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/view-all-collection/new-arrivals-perfume",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/perfumes",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/discovery-set",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/absolu-de-parfum",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/body-mist",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/travel-editions",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/perfume-extracts",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/hair-perfumes",
+  "https://www.byredo.com/us_en/c/perfume/personal-fragrances/categories/roll-on-perfumed-oils",
+  "https://www.byredo.com/us_en/c/home-fragrance",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/view-all-collection",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/view-all-collection/new-arrivals-home",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/categories",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/categories/candles",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/categories/room-sprays",
+  "https://www.byredo.com/us_en/c/home-fragrance/home-fragrances/categories/candle-accessories",
+  "https://www.byredo.com/us_en/c/body-care",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/view-all-collection",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/view-all-collection/new-arrivals-hand-body-care",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products/hand-lotion",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products/hand-wash",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products/hand-cream",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-hand-care-products/rinse-free-hand-wash",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-body-care-products",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-body-care-products/body-lotion",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-body-care-products/body-cream",
+  "https://www.byredo.com/us_en/c/body-care/categories-hand-and-body-care/categories-body-care-products/body-wash",
+  "https://www.byredo.com/us_en/c/makeup",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/view-all",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/view-all/new-arrivals-makeup",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips/lipstick",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips/liquid-lipstick",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips/lip-balm",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/lips/lip-pencil",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes/mascara",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes/eyeshadow",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes/eyeliner",
+  "https://www.byredo.com/us_en/c/makeup/make-up-products/eyes/pencil",
+  "https://www.byredo.com/us_en/c/byproduct",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/view-all",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/view-all/latest-drop",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/byproduct-home",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/byproduct-home/home-textile",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/byproduct-home/tea",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/fashion",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/fashion/leather-goods",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/fashion/apparel",
+  "https://www.byredo.com/us_en/c/byproduct/byproduct-permanent-collection/fashion/jewellery",
+  "https://www.byredo.com/us_en/c/discover/new-arrivals",
+  "https://www.byredo.com/us_en/holiday-gift-selection",
+  "https://www.byredo.com/us_en/ljus-campaign",
+  "https://www.byredo.com/us_en/c/city-stories-collection",
+  "https://www.byredo.com/us_en/the-library-of-the-senses",
+  "https://www.byredo.com/us_en/about",
+  "https://www.byredo.com/us_en/gift-finder",
+  "https://www.byredo.com/us_en/byredo-services",
+  "https://www.byredo.com/us_en/help",
+  "https://stores.byredo.com/",
+  "https://www.byredo.com/us_en",
+  "https://www.byredo.com/us_en/p/holiday-les-cheveux-mojave-ghost",
+  "https://www.byredo.com/us_en/terms-of-use",
+  "https://www.byredo.com/us_en/terms-and-conditions",
+  "https://www.byredo.com/us_en/privacy-policy",
+  "https://policies.google.com/privacy",
+  "https://policies.google.com/terms",
+  "https://www.byredo.com/us_en/frequently-asked-questions",
+  "https://www.byredo.com/us_en/shipping",
+  "https://www.byredo.com/us_en/returns",
+  "https://www.byredo.com/us_en/track-my-order",
+  "https://byredo-privacy.my.onetrust.com/ui/#/preferences/multipage/login/64d6cbb4-c636-4244-81e4-aff7c7d4d7b1?language=en",
+  "https://www.byredo.com/us_en/cookie-policy",
+  "https://www.byredo.com/us_en/accessibility-statement",
+  "https://www.levelaccess.com/a/byredo?utm_source=byredohomepage&utm_medium=iconlarge&utm_term=eachannelpage&utm_content=header&utm_campaign=byredo",
+  "https://www.byredo.com/us_en/site-map",
+  "https://www.byredo.com/us_en/byredo-services#free-shipping",
+  "https://www.byredo.com/us_en/byredo-services#free-returns",
+  "https://www.byredo.com/us_en/byredo-services#free-samples",
+  "https://www.byredo.com/us_en/try-it-first",
+  "https://www.byredo.com/us_en/byredo-services#gift-wrapping",
+  "https://www.byredo.com/us_en/byredo-services#gift-card",
+  "https://www.byredo.com/us_en/byredo-services#personalized-message",
+  "https://www.byredo.com/us_en/byredo-services#secure-payments",
+  "https://www.facebook.com/byredo/",
+  "https://www.instagram.com/officialbyredo/",
+  "https://www.linkedin.com/company/byredo/",
+  "https://www.tiktok.com/@byredo",
+  "https://pinterest.com/officialbyredo/",
+  "https://levelaccess.com/a/byredo",
+  "https://www.byredo.com/eu_en",
+  "https://www.byredo.com/eu_fr",
+  "https://www.byredo.com/eu_de",
+  "https://www.byredo.com/eu_it",
+  "https://www.byredo.com/eu_es",
+  "https://www.byredo.com/ch_en",
+  "https://www.byredo.com/ch_fr",
+  "https://www.byredo.com/ch_de",
+  "https://www.byredo.com/uk_en",
+  "https://www.byredo.com/se_en",
+  "https://www.byredo.com/ca_en",
+  "https://www.byredo.com/ca_fr",
+  "https://www.byredo.com/ja_jp",
+  "https://www.byredo.com/sg_en",
+  "https://www.byredo.com/th_th",
+  "https://www.byredo.com/zh_tw"
+ ]
+}

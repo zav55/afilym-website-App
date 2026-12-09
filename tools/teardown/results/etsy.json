@@ -1,0 +1,231 @@
+{
+ "key": "etsy",
+ "robotsGroup": "*",
+ "when": "2026-12-06T14:57:36.038Z",
+ "homeAllowed": {
+  "ok": true,
+  "rule": null
+ },
+ "desktop": {
+  "label": "home-desktop",
+  "url": "https://www.etsy.com/",
+  "ok": true,
+  "status": 403,
+  "headers": {
+   "alt-svc": "h3=\":443\"; ma=7200",
+   "cache-control": "max-age=0, private, no-cache, no-store, must-revalidate",
+   "server": "DataDome",
+   "set-cookie": "datadome,exp_ebid",
+   "via": "1.1 varnish",
+   "x-cache": "MISS",
+   "x-cache-hits": "0",
+   "x-fastly-backend-reqs": "163",
+   "x-served-by": "cache-chi-klot8100094-CHI"
+  },
+  "wallLoadMs": 1256,
+  "finalUrl": "https://www.etsy.com/",
+  "perf": {
+   "ttfb": 456,
+   "dcl": 576,
+   "load": 1250,
+   "fcp": 0,
+   "lcp": 0,
+   "lcpEl": "",
+   "cls": 0,
+   "htmlTransfer": 1076,
+   "htmlDecoded": 776,
+   "resByInitiator": {
+    "script": 1,
+    "iframe": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 7,
+   "kb": 41
+  },
+  "shot": "etsy-home-desktop.png",
+  "aboveFold": "",
+  "analysis": {
+   "title": "etsy.com",
+   "url": "https://www.etsy.com/",
+   "lang": "en",
+   "dir": "",
+   "tech": [],
+   "scriptHosts": [
+    [
+     "ct.captcha-delivery.com",
+     1
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1.0"
+   },
+   "ldjson": [],
+   "preconnect": [],
+   "preload": [],
+   "fonts": [],
+   "loadedFonts": [],
+   "textColors": [],
+   "bgColors": [],
+   "ctas": [],
+   "search": [],
+   "navLinks": [],
+   "sections": [],
+   "docHeight": 900,
+   "domNodes": 9,
+   "imgCount": 0,
+   "lazyImgs": 0,
+   "bodyTextSample": ""
+  },
+  "netTotal": {
+   "reqs": 7,
+   "kb": 41,
+   "byType": {
+    "Document": 2,
+    "Script": 1,
+    "Stylesheet": 2,
+    "Font": 1,
+    "Image": 1
+   },
+   "kbByType": {
+    "Document": 9,
+    "Script": 5,
+    "Stylesheet": 3,
+    "Font": 16,
+    "Image": 8
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "static.captcha-delivery.com",
+     4
+    ],
+    [
+     "ct.captcha-delivery.com",
+     1
+    ],
+    [
+     "geo.captcha-delivery.com",
+     1
+    ]
+   ]
+  }
+ },
+ "mobile": {
+  "label": "home-mobile",
+  "url": "https://www.etsy.com/",
+  "ok": true,
+  "status": 403,
+  "headers": {
+   "alt-svc": "h3=\":443\"; ma=7200",
+   "cache-control": "max-age=0, private, no-cache, no-store, must-revalidate",
+   "server": "DataDome",
+   "set-cookie": "datadome,exp_ebid",
+   "via": "1.1 varnish",
+   "x-cache": "MISS",
+   "x-cache-hits": "0",
+   "x-fastly-backend-reqs": "115",
+   "x-served-by": "cache-phx1710119-PHX"
+  },
+  "wallLoadMs": 703,
+  "finalUrl": "https://www.etsy.com/",
+  "perf": {
+   "ttfb": 225,
+   "dcl": 339,
+   "load": 701,
+   "fcp": 0,
+   "lcp": 0,
+   "lcpEl": "",
+   "cls": 0,
+   "htmlTransfer": 1076,
+   "htmlDecoded": 776,
+   "resByInitiator": {
+    "script": 1,
+    "iframe": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 7,
+   "kb": 41
+  },
+  "shot": "etsy-home-mobile.png",
+  "aboveFold": "",
+  "analysis": {
+   "title": "etsy.com",
+   "url": "https://www.etsy.com/",
+   "lang": "en",
+   "dir": "",
+   "tech": [],
+   "scriptHosts": [
+    [
+     "ct.captcha-delivery.com",
+     1
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1.0"
+   },
+   "ldjson": [],
+   "preconnect": [],
+   "preload": [],
+   "fonts": [],
+   "loadedFonts": [],
+   "textColors": [],
+   "bgColors": [],
+   "ctas": [],
+   "search": [],
+   "navLinks": [],
+   "sections": [],
+   "docHeight": 844,
+   "domNodes": 9,
+   "imgCount": 0,
+   "lazyImgs": 0,
+   "bodyTextSample": ""
+  },
+  "netTotal": {
+   "reqs": 7,
+   "kb": 41,
+   "byType": {
+    "Document": 2,
+    "Script": 1,
+    "Stylesheet": 2,
+    "Font": 1,
+    "Image": 1
+   },
+   "kbByType": {
+    "Document": 9,
+    "Script": 5,
+    "Stylesheet": 3,
+    "Font": 16,
+    "Image": 8
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "static.captcha-delivery.com",
+     4
+    ],
+    [
+     "ct.captcha-delivery.com",
+     1
+    ],
+    [
+     "geo.captcha-delivery.com",
+     1
+    ]
+   ]
+  }
+ },
+ "candidates": {
+  "cat": [],
+  "prod": []
+ },
+ "category": {
+  "skipped": "no robots-allowed category link found on homepage"
+ },
+ "product": {
+  "skipped": "no robots-allowed product link found on homepage"
+ }
+}

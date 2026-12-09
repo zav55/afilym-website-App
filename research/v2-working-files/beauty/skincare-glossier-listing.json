@@ -1,0 +1,613 @@
+{
+ "url": "https://www.glossier.com/collections/skincare",
+ "status": 200,
+ "imgs": [
+  {
+   "src": "https://www.glossier.com/cdn/shop/files/gift-guide-header.png?v=1791292013&width=300",
+   "srcset": "//www.glossier.com/cdn/shop/files/gift-guide-header.png?v=1791292013&width=300 300w",
+   "w": 1185,
+   "h": 220,
+   "alt": ""
+  },
+  {
+   "src": "https://www.glossier.com/cdn/shop/t/1494/assets/search-icon.svg?v=17597307012293460771796136194",
+   "srcset": "",
+   "w": 16,
+   "h": 16,
+   "alt": "Search"
+  },
+  {
+   "src": "https://www.glossier.com/cdn/shop/files/gift-guide-header.png?v=1791292013&width=300",
+   "srcset": "//www.glossier.com/cdn/shop/files/gift-guide-header.png?v=1791292013&width=300 300w",
+   "w": 1185,
+   "h": 220,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-gift-guide-1up-ingrid-desktop.jpg?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 3060,
+   "h": 5238,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-gift-guide-1up-ingrid-mobile.jpg?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1521,
+   "h": 3348,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-mjc177ml-carousel-1.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "milky jelly cleanser"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-mjc177ml-carousel-1.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "milky jelly cleanser"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1120-mjc-carousel-02.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 916,
+   "h": 1148,
+   "alt": "milky jelly cleanser gel texture"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-futuredew-carousel-01.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "futuredew bottle"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-futuredew-carousel-01.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "futuredew bottle"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-futuredew-09.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "Sarah wears Futuredew."
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-0814-after-baume-carousel-1.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "after baume"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-0814-after-baume-carousel-1.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "after baume"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-1120-after-baume-carousel-02.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 916,
+   "h": 1148,
+   "alt": "after baume texture on skin"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-priming-moisturizer-rich-carousel-1.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "priming moisturizer rich jar"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-priming-moisturizer-rich-carousel-1.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 1374,
+   "h": 1722,
+   "alt": "priming moisturizer rich jar"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/products/glossier-priming-moisturizer-rich-carousel-02.png?auto=compress,format&cs=srgb&w={width}",
+   "srcset": "",
+   "w": 916,
+   "h": 1148,
+   "alt": "priming moisturizer rich on skin"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=sr",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-01.png?auto=compress,format&cs=sr",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-the-skincare-icons-carousel-02.png?auto=compress,format&cs=sr",
+   "w": 340,
+   "h": 425,
+   "alt": "Sabrina moisturizes with After Baume."
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compre",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-super-bounce-carousel-01.png?auto=compre",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/products/glossier-super-bounce-carousel-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/products/glossier-super-bounce-carousel-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/products/glossier-super-bounce-carousel-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/products/glossier-super-bounce-carousel-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/products/glossier-super-bounce-carousel-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/products/glossier-super-bounce-carousel-02.png?auto=compress,format&cs=srgb&w=900 900w, ",
+   "w": 340,
+   "h": 425,
+   "alt": "model Chloe uses Super Bounce."
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&",
+   "w": 340,
+   "h": 425,
+   "alt": "super pure bottle"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-super-pure-carousel-01.png?auto=compress,format&",
+   "w": 340,
+   "h": 425,
+   "alt": "super pure bottle"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/products/glossier-super-pure-carousel-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/products/glossier-super-pure-carousel-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/products/glossier-super-pure-carousel-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/products/glossier-super-pure-carousel-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/products/glossier-super-pure-carousel-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/products/glossier-super-pure-carousel-02.png?auto=compress,format&cs=srgb&w=900 900w, https://gl",
+   "w": 340,
+   "h": 425,
+   "alt": "super pure on skin"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&",
+   "w": 340,
+   "h": 425,
+   "alt": "super glow bottle"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-super-glow-carousel-01.png?auto=compress,format&",
+   "w": 340,
+   "h": 425,
+   "alt": "super glow bottle"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/products/glossier-super-glow-carousel-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/products/glossier-super-glow-carousel-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/products/glossier-super-glow-carousel-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/products/glossier-super-glow-carousel-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/products/glossier-super-glow-carousel-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/products/glossier-super-glow-carousel-02.png?auto=compress,format&cs=srgb&w=900 900w, https://gl",
+   "w": 340,
+   "h": 425,
+   "alt": "close up of model applying Super Glow"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossie",
+   "w": 340,
+   "h": 425,
+   "alt": "priming moisurizer balance"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-pmb-carousel-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossie",
+   "w": 340,
+   "h": 425,
+   "alt": "priming moisurizer balance"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/products/glossier-priming-moisturizer-balance-carousel-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/products/glossier-priming-moisturizer-balance-carousel-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/products/glossier-priming-moisturizer-balance-carousel-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/products/glossier-priming-moisturizer-balance-carousel-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/products/glossier-priming-moisturizer-balance-carousel-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/products/glossier-priming-mo",
+   "w": 340,
+   "h": 425,
+   "alt": "priming moisturizer balance on skin"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossie",
+   "w": 340,
+   "h": 425,
+   "alt": "invisible shield spf 50"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-spf-carousel-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossie",
+   "w": 340,
+   "h": 425,
+   "alt": "invisible shield spf 50"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-invisible-shield-carousel-05_f41559c5-623f-440a-8a26-7be5a61ad3ec.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-invisible-shield-carousel-05_f41559c5-623f-440a-8a26-7be5a61ad3ec.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-invisible-shield-carousel-05_f41559c5-623f-440a-8a26-7be5a61ad3ec.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-invisible-shield-carousel-05_f41559c5-623f-440a-8a26-7be5a61ad3ec.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-invisible-shield-carousel-05_f41559c5-623f-440a-8a26-7be5a61ad3ec.png?auto=comp",
+   "w": 340,
+   "h": 425,
+   "alt": "invisible shield spf 50"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=900 900w, ",
+   "w": 340,
+   "h": 425,
+   "alt": "futuredew solid"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-01.png?auto=compress,format&cs=srgb&w=900 900w, ",
+   "w": 340,
+   "h": 425,
+   "alt": "futuredew solid"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-futuredew-solid-carousel-02.png?auto=compress,format&cs=srgb&w=900 900w, ",
+   "w": 340,
+   "h": 425,
+   "alt": "Vakare wears Futuredew Solid."
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&",
+   "w": 340,
+   "h": 425,
+   "alt": "Full Orbit"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-full-orbit-carousel-01.png?auto=compress,format&",
+   "w": 340,
+   "h": 425,
+   "alt": "Full Orbit"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-fullorbit-carousel-03.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-fullorbit-carousel-03.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-fullorbit-carousel-03.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-fullorbit-carousel-03.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-fullorbit-carousel-03.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-fullorbit-carousel-03.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.ne",
+   "w": 340,
+   "h": 425,
+   "alt": "Lightweight gel-cream texture"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=sr",
+   "w": 340,
+   "h": 425,
+   "alt": "Bottle of Milky Jelly"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-skincare-milky-oil-carousel-01.png?auto=compress,format&cs=sr",
+   "w": 340,
+   "h": 425,
+   "alt": "Bottle of Milky Jelly"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/products/glossier-milkyoil-carousel-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/products/glossier-milkyoil-carousel-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/products/glossier-milkyoil-carousel-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/products/glossier-milkyoil-carousel-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/products/glossier-milkyoil-carousel-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/products/glossier-milkyoil-carousel-02.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-pro",
+   "w": 340,
+   "h": 425,
+   "alt": "Selena massages Milky Oil onto her eye."
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/fil",
+   "w": 340,
+   "h": 425,
+   "alt": "Milky jelly cleansing balm"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/fil",
+   "w": 340,
+   "h": 425,
+   "alt": "Milky jelly cleansing balm"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-02.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-02.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-02.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-02.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-02.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-mjc-balm-carousel-02.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/fil",
+   "w": 340,
+   "h": 425,
+   "alt": "Milky jelly cleansing balm"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=900 900w, https",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-1.png?auto=compress,format&cs=srgb&w=900 900w, https",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-2.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-2.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-2.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-2.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-2.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-all-balms-pdp-2.png?auto=compress,format&cs=srgb&w=900 900w, https",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-sticker-ingrid-desktop.jpg?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-sticker-ingrid-desktop.jpg?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-sticker-ingrid-desktop.jpg?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-sticker-ingrid-desktop.jpg?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-sticker-ingrid-desktop.jpg?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-sticker-ingrid-desktop.jpg?auto=compre",
+   "w": 340,
+   "h": 581,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-b",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-1.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-b",
+   "w": 340,
+   "h": 425,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-baked-pdp-carousel-2.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/glossier-holiday-26-bdc-just-b",
+   "w": 340,
+   "h": 425,
+   "alt": "Joy wears Just Baked Balm Dotcom."
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/i_love_ny_variant_swatch_4.png?auto=compress,format&cs=srgb&w=72",
+   "srcset": "https://glossier-prod.imgix.net/files/i_love_ny_variant_swatch_4.png?auto=compress,format&cs=srgb&w=72 72w",
+   "w": 34,
+   "h": 34,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=1080 1080w, https://glossier-prod.",
+   "w": 340,
+   "h": 425,
+   "alt": "gift card"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/gift-card-01.png?auto=compress,format&cs=srgb&w=1080 1080w, https://glossier-prod.",
+   "w": 340,
+   "h": 425,
+   "alt": "gift card"
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/products/glossier-beautybag-carousel-03.png?auto=compress,format&cs=srgb&w=360",
+   "srcset": "https://glossier-prod.imgix.net/products/glossier-beautybag-carousel-03.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/products/glossier-beautybag-carousel-03.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/products/glossier-beautybag-carousel-03.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/products/glossier-beautybag-carousel-03.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/products/glossier-beautybag-carousel-03.png?auto=compress,format&cs=srgb&w=900 900w, https://glossie",
+   "w": 340,
+   "h": 426,
+   "alt": "beauty bag with Cloud Paint, Boy Brow and Lash Slick inside"
+  },
+  {
+   "src": "https://www.glossier.com/cdn/shop/t/1494/assets/privacyoptions.svg?v=171470633322278385451796136194",
+   "srcset": "",
+   "w": 300,
+   "h": 140,
+   "alt": ""
+  },
+  {
+   "src": "https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=540",
+   "srcset": "https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=180 180w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=360 360w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=540 540w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=720 720w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&w=900 900w, https://glossier-prod.imgix.net/files/smile-wave-holiday.png?auto=compress,format&cs=srgb&",
+   "w": 454,
+   "h": 242,
+   "alt": ""
+  },
+  {
+   "src": "https://tvspix.com/t.png?&t=1796837699310&l=tvscientific-pix-o-d35d1aa9-c24f-4495-a391-24166740d2a6&u3=https%3A%2F%2Fwww.glossier.com%2Fcollections%2Fskincare",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": ""
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/501b1e1c-3afa-46a5-9532-37d720241ba6/651014cc-5f74-4b84-85c3-23c8e9a9ccf5/42fac2f7-17bf-4cb9-a209-77a2395067e4/Frame_1-2.png",
+   "srcset": "",
+   "w": 316,
+   "h": 84,
+   "alt": "Glossier"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+   "srcset": "",
+   "w": 568,
+   "h": 53,
+   "alt": "Powered by Onetrust"
+  },
+  {
+   "src": "https://www.ojrq.net/p/?return=&cid=7573&tpsync=no&auth=",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": ""
+  },
+  {
+   "src": "https://bat.bing.com/action/0?ti=5525025&tm=gtm002&Ver=2&mid=3a8472f7-1c9f-4806-82d0-51eac0dee55b&bo=1&sid=e2095770f3f611f1b28e47ee81e2bfd4&vid=e20b4950f3f611f1ad1f0f1e14bb1f17&vids=1&msclkid=N&uach=pv%3D10.0&pi=0&lg=en-US&sw=1440&sh=900&sc=24&nwd=1&tl=All%20Skincare%20%E2%80%93%20Glossier&p=https%3A%2F%2Fwww.glossier.com%2Fcollections%2Fskincare&r=&lt=21125&evt=pageLoad&sv=2&cdb=AQET&rn=218854",
+   "srcset": "",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/onetrust-close-icon.svg?v=1679946715",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/onetrust-close-icon.svg?v=1679946715",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  }
+ ],
+ "links": [
+  "https://www.glossier.com/collections/skincare#main",
+  "https://www.glossier.com/pages/holiday-gift-guide",
+  "https://www.glossier.com/pages/international",
+  "https://www.glossier.com/",
+  "https://www.glossier.com/collections/fragrance",
+  "https://www.glossier.com/collections/makeup",
+  "https://www.glossier.com/collections/skincare",
+  "https://www.glossier.com/collections/balms",
+  "https://www.glossier.com/collections/body",
+  "https://www.glossier.com/collections/glossiwear",
+  "https://www.glossier.com/collections/sets",
+  "https://www.glossier.com/collections/all",
+  "https://www.glossier.com/pages/locations",
+  "https://www.glossier.com/account/login",
+  "https://www.glossier.com/collections/best-sellers",
+  "https://www.glossier.com/products/gift-card",
+  "https://www.glossier.com/products/glossier-you",
+  "https://www.glossier.com/products/glossier-you-doux",
+  "https://www.glossier.com/products/glossier-you-soie",
+  "https://www.glossier.com/products/glossier-you-reve",
+  "https://www.glossier.com/products/glossier-you-fleur",
+  "https://www.glossier.com/collections/fragrance-sets",
+  "https://www.glossier.com/collections/face",
+  "https://www.glossier.com/collections/lip",
+  "https://www.glossier.com/collections/brow",
+  "https://www.glossier.com/collections/eye",
+  "https://www.glossier.com/collections/cheek",
+  "https://www.glossier.com/collections/makeup-sets",
+  "https://www.glossier.com/collections/moisturizers",
+  "https://www.glossier.com/collections/cleansers",
+  "https://www.glossier.com/collections/treatments",
+  "https://www.glossier.com/products/invisible-shield-spf50",
+  "https://www.glossier.com/collections/skincare-sets",
+  "https://www.glossier.com/products/glossier-you?parent_collection=fragrance",
+  "https://www.glossier.com/products/glossier-you-doux?parent_collection=fragrance",
+  "https://www.glossier.com/products/glossier-you-soie?parent_collection=fragrance",
+  "https://www.glossier.com/products/glossier-you-reve?parent_collection=fragrance",
+  "https://www.glossier.com/products/glossier-you-fleur?parent_collection=fragrance",
+  "https://www.glossier.com/collections/fragrance-sets?parent_collection=fragrance",
+  "https://www.glossier.com/collections/fragrance?parent_collection=fragrance",
+  "https://www.glossier.com/collections/face?parent_collection=makeup",
+  "https://www.glossier.com/collections/lip?parent_collection=makeup",
+  "https://www.glossier.com/collections/brow?parent_collection=makeup",
+  "https://www.glossier.com/collections/eye?parent_collection=makeup",
+  "https://www.glossier.com/collections/cheek?parent_collection=makeup",
+  "https://www.glossier.com/collections/makeup-sets?parent_collection=makeup",
+  "https://www.glossier.com/collections/makeup?parent_collection=makeup",
+  "https://www.glossier.com/collections/moisturizers?parent_collection=skincare",
+  "https://www.glossier.com/collections/cleansers?parent_collection=skincare",
+  "https://www.glossier.com/collections/treatments?parent_collection=skincare",
+  "https://www.glossier.com/products/invisible-shield-spf50?parent_collection=skincare",
+  "https://www.glossier.com/collections/skincare-sets?parent_collection=skincare",
+  "https://www.glossier.com/collections/skincare?parent_collection=skincare",
+  "https://www.glossier.com/a/pages/custom-skincare-set",
+  "https://www.glossier.com/products/boy-brow",
+  "https://www.glossier.com/products/creme-de-you",
+  "https://www.glossier.com/products/cloud-paint-plush-blush",
+  "https://www.glossier.com/products/milky-jelly-cleanser?variant=44415832752373",
+  "https://www.glossier.com/products/futuredew?variant=43781981995253",
+  "https://www.glossier.com/products/glossier-after-baume?variant=44416231604469",
+  "https://www.glossier.com/products/priming-moisturizer-rich?variant=43781983076597",
+  "https://www.glossier.com/products/the-skincare-icons?variant=48439942971637",
+  "https://www.glossier.com/products/super-bounce?variant=43781982355701",
+  "https://www.glossier.com/products/super-pure?variant=43781981733109",
+  "https://www.glossier.com/products/super-glow?variant=43781982093557",
+  "https://www.glossier.com/products/priming-moisturizer-balance?variant=43781981602037",
+  "https://www.glossier.com/products/invisible-shield-spf50?variant=44784129736949",
+  "https://www.glossier.com/products/futuredew-solid?variant=46269534863605",
+  "https://www.glossier.com/products/full-orbit?variant=44181679898869",
+  "https://www.glossier.com/products/milky-oil?variant=43781982224629",
+  "https://www.glossier.com/products/milky-jelly-cleansing-balm?variant=46313447653621",
+  "https://www.glossier.com/products/every-single-balm-set?variant=67991139647733",
+  "https://www.glossier.com/products/balm-dotcom?variant=67662472970485",
+  "https://www.glossier.com/products/gift-card?variant=43781989007605",
+  "https://www.glossier.com/products/milky-jelly-cleanser",
+  "https://www.glossier.com/products/milky-jelly-cleanser?variant=44415832785141",
+  "https://www.glossier.com/products/futuredew",
+  "https://www.glossier.com/products/glossier-after-baume",
+  "https://www.glossier.com/products/priming-moisturizer-rich",
+  "https://www.glossier.com/products/super-bounce",
+  "https://www.glossier.com/products/super-pure",
+  "https://www.glossier.com/products/super-glow",
+  "https://www.glossier.com/products/priming-moisturizer-balance",
+  "https://www.glossier.com/products/futuredew-solid",
+  "https://www.glossier.com/products/full-orbit",
+  "https://www.glossier.com/products/milky-oil",
+  "https://www.glossier.com/products/milky-jelly-cleansing-balm",
+  "https://www.glossier.com/products/balm-dotcom",
+  "https://www.glossier.com/products/balm-dotcom?variant=67662857142517",
+  "https://www.glossier.com/products/balm-dotcom?variant=48390723731701",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731565859061",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731565891829",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731566121205",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731566088437",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731565924597",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731565990133",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731566022901",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731566153973",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731565826293",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731565957365",
+  "https://www.glossier.com/products/balm-dotcom?variant=46731566055669",
+  "https://www.glossier.com/products/gift-card?variant=43781989040373",
+  "https://www.glossier.com/products/gift-card?variant=43781989073141",
+  "https://www.glossier.com/products/gift-card?variant=43781989105909",
+  "https://www.glossier.com/products/gift-card?variant=43781989138677",
+  "https://www.glossier.com/products/gift-card?variant=43781989171445",
+  "https://www.glossier.com/products/gift-card?variant=43781989204213",
+  "https://www.glossier.com/products/gift-card?variant=43781989236981",
+  "https://www.glossier.com/policies/privacy-policy",
+  "https://www.glossier.com/pages/contact-us",
+  "https://www.glossier.com/pages/tracking",
+  "https://help.glossier.com/en-US#category-135527",
+  "https://help.glossier.com/",
+  "https://www.glossier.com/pages/student-discount",
+  "https://help.glossier.com/en-US#category-135529",
+  "https://www.glossier.com/pages/responsible-disclosure",
+  "https://www.glossier.com/pages/authorized-retailers",
+  "https://www.glossier.com/pages/about",
+  "https://life.glossier.com/",
+  "https://intothegloss.com/",
+  "https://www.glossier.com/pages/glossier-events",
+  "https://www.glossier.com/pages/glossier-for-good",
+  "https://www.glossier.com/pages/membership",
+  "https://www.instagram.com/glossier/",
+  "https://www.pinterest.com/glossiernyc/",
+  "https://www.facebook.com/glossier",
+  "https://www.youtube.com/glossierTV",
+  "https://www.tiktok.com/@glossier",
+  "https://www.glossier.com/pages/glossier-us-state-privacy-notice",
+  "https://www.glossier.com/policies/terms-of-service",
+  "https://www.glossier.com/pages/accessibility",
+  "https://www.glossier.com/pages/supply-chain-transparency",
+  "https://glossier.com/",
+  "https://www.glossier.com/checkout?locale=en-US",
+  "https://privacyportal.onetrust.com/webform/501b1e1c-3afa-46a5-9532-37d720241ba6/0e365884-8958-44a2-b7b7-68fb6fa78e7e",
+  "https://intothegloss.com/pages/ccpa",
+  "https://www.glossier.com/privacy-policy",
+  "https://www.onetrust.com/products/cookie-consent/"
+ ]
+}

@@ -1,0 +1,1637 @@
+{
+ "key": "daraz",
+ "robotsGroup": "*",
+ "when": "2026-12-06T14:57:58.910Z",
+ "homeAllowed": {
+  "ok": true,
+  "rule": null
+ },
+ "desktop": {
+  "label": "home-desktop",
+  "url": "https://www.daraz.pk/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "max-age=60, s-maxage=120, no-cache, no-store",
+   "content-encoding": "gzip",
+   "server": "Tengine/Aserver",
+   "strict-transport-security": "max-age=31536000, max-age=31536000",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 14727,
+  "finalUrl": "https://www.daraz.pk/#?",
+  "perf": {
+   "ttfb": 3231,
+   "dcl": 6974,
+   "load": 14722,
+   "fcp": 5836,
+   "lcp": 6924,
+   "lcpEl": "IMG.",
+   "cls": 0,
+   "htmlTransfer": 75817,
+   "htmlDecoded": 421620,
+   "resByInitiator": {
+    "link": 12,
+    "img": 124,
+    "script": 33,
+    "css": 7,
+    "xmlhttprequest": 9,
+    "fetch": 2
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 205,
+   "kb": 3721
+  },
+  "shot": "daraz-home-desktop.png",
+  "aboveFold": "SAVE MORE ON APP SELL ON DARAZ HELP & SUPPORT LOGIN SIGN UP زبان تبدیل کریں SEARCH TRY DARAZ APP 4.8 Rated Download the App now Free Shipping Exclusive Vouchers Download the App Now! Flash Sale On Sale Now SHOP ALL PRODUCTS Silicone Gel Moisturizing Ultra-Soft Spa Socks for Repair Dry Cracked Feet and Ankles, Skincare, Spa Moisturizing Gel Socks, Spa Socks for cracked heels, Spa Gel Socks. Rs. 370",
+  "analysis": {
+   "title": "Online Shopping in Pakistan: Fashion, Electronics & Groceries - Daraz.pk",
+   "url": "https://www.daraz.pk/#?",
+   "lang": "",
+   "dir": "",
+   "tech": [
+    "React",
+    "Webpack",
+    "Alibaba mtop",
+    "Alibaba Aplus analytics",
+    "GTM dataLayer",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "g.lazcdn.com",
+     23
+    ],
+    [
+     "sg.mmstat.com",
+     15
+    ],
+    [
+     "g.alicdn.com",
+     4
+    ],
+    [
+     "fourier.taobao.com",
+     1
+    ]
+   ],
+   "meta": {
+    "description": "Pakistan's Best Online Shopping Store with 15+ Million Products at Resounding Discounts in Karachi, Lahore, Islamabad All Across Pakistan with Cash on Delivery "
+   },
+   "ldjson": [],
+   "preconnect": [
+    "g.lazcdn.com",
+    "lzd-img-global.slatic.net",
+    "acs-m.daraz.pk"
+   ],
+   "preload": [
+    "script:202980191.js",
+    "script:??itrace-jserror.iife.js,itrace-interfac",
+    "script:index-module.js",
+    "script:index.js",
+    "font:EuclidCircularA-Regular.woff2",
+    "font:EuclidCircularA-Medium.woff2",
+    "font:EuclidCircularA-Bold.woff2"
+   ],
+   "fonts": [
+    [
+     "NotoSans-Regular",
+     14801
+    ],
+    [
+     "Roboto-Regular",
+     232
+    ],
+    [
+     "Roboto",
+     8
+    ]
+   ],
+   "loadedFonts": [
+    "NotoSans-Regular normal",
+    "NotoSans-Regular 400",
+    "NotoSans-Regular 500",
+    "NotoSans-Regular 600",
+    "lazada normal",
+    "Roboto-Regular 400"
+   ],
+   "textColors": [
+    [
+     "rgb(136, 136, 136)",
+     6580
+    ],
+    [
+     "rgb(0, 0, 0)",
+     6136
+    ],
+    [
+     "rgb(33, 33, 33)",
+     466
+    ],
+    [
+     "rgb(245, 114, 36)",
+     399
+    ],
+    [
+     "rgb(96, 96, 96)",
+     391
+    ],
+    [
+     "rgb(15, 19, 109)",
+     386
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     3956
+    ],
+    [
+     "rgb(239, 240, 245)",
+     3059
+    ],
+    [
+     "rgb(246, 246, 246)",
+     352
+    ],
+    [
+     "rgb(71, 99, 238)",
+     340
+    ],
+    [
+     "rgb(248, 86, 6)",
+     207
+    ],
+    [
+     "rgb(245, 245, 245)",
+     7
+    ],
+    [
+     "rgb(255, 225, 210)",
+     2
+    ],
+    [
+     "rgb(221, 221, 221)",
+     1
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "SEARCH",
+     "bg": "rgb(255, 225, 210)",
+     "c": "rgb(0, 0, 0)",
+     "radius": "0px 2px 2px 0px",
+     "h": 45,
+     "fw": "400",
+     "border": ""
+    },
+    {
+     "t": "SHOP ALL PRODUCTS",
+     "bg": "rgba(0, 0, 0, 0)",
+     "c": "rgb(245, 114, 36)",
+     "radius": "2px",
+     "h": 37,
+     "fw": "500",
+     "border": "1px rgb(245, 114, 36)"
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "Search in Daraz",
+     "name": "q",
+     "w": 688,
+     "h": 45,
+     "top": 36,
+     "hasForm": true,
+     "selects": [],
+     "radius": "2px",
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(33, 33, 33)",
+     "autocomplete": null,
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "SELL ON DARAZ",
+    "LOGIN",
+    "SIGN UP",
+    "Manage My Account",
+    "My Orders",
+    "My Wishlist & Followed Stores",
+    "My Reviews",
+    "My Returns & Cancellations",
+    "Logout",
+    "SEARCH"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 119,
+     "tag": "div",
+     "cls": "#topActionHeaderWrapper lzd-header",
+     "title": "",
+     "imgs": 2,
+     "links": 21
+    },
+    {
+     "top": 119,
+     "h": 3778,
+     "tag": "section",
+     "cls": "#content ",
+     "title": "TRY DARAZ APP",
+     "imgs": 94,
+     "links": 83
+    },
+    {
+     "top": 1321,
+     "h": 2501,
+     "tag": "div",
+     "cls": "card-jfy-wrapper flex flex-row flex-wrap",
+     "title": "MoonsTouch Lip & Cheek Tint – 20ml – Natural Finish – Hydrat",
+     "imgs": 57,
+     "links": 48
+    },
+    {
+     "top": 3897,
+     "h": 1663,
+     "tag": "section",
+     "cls": "new-desktop-footer daraz-pc-theme-style",
+     "title": "Customer Care",
+     "imgs": 23,
+     "links": 220
+    },
+    {
+     "top": 3917,
+     "h": 273,
+     "tag": "div",
+     "cls": "lzd-footer-inner",
+     "title": "Customer Care",
+     "imgs": 4,
+     "links": 22
+    },
+    {
+     "top": 4434,
+     "h": 948,
+     "tag": "div",
+     "cls": "lzd-footer-inner",
+     "title": "How Daraz Transformed Online Shopping in Pakistan",
+     "imgs": 0,
+     "links": 189
+    }
+   ],
+   "docHeight": 5560,
+   "domNodes": 2444,
+   "imgCount": 119,
+   "lazyImgs": 23,
+   "bodyTextSample": "SAVE MORE ON APP SELL ON DARAZ HELP & SUPPORT LOGIN SIGN UP زبان تبدیل کریں SEARCH TRY DARAZ APP 4.8 Rated Download the App now Free Shipping Exclusive Vouchers Download the App Now! Flash Sale On Sale Now SHOP ALL PRODUCTS Silicone Gel Moisturizing Ultra-Soft Spa Socks for Repair Dry Cracked Feet and Ankles, Skincare, Spa Moisturizing Gel Socks, Spa Socks for cracked heels, Spa Gel Socks. Rs. 370 Rs. 1,400 -74% Makeup Containers Plastic Lipstick Organizer Storage for Cosmetic Brush/Eyeliner/Nail Polish Makeup Holder Rs. 189 Rs. 399 -53% Sticky Lint Roller & Refills 60 | 75 | 90 Sheets - Dust,"
+  },
+  "netTotal": {
+   "reqs": 282,
+   "kb": 3778,
+   "byType": {
+    "Document": 1,
+    "Image": 168,
+    "Font": 6,
+    "Script": 37,
+    "Stylesheet": 5,
+    "Preflight": 8,
+    "Other": 1,
+    "Fetch": 2,
+    "XHR": 9
+   },
+   "kbByType": {
+    "Document": 74,
+    "Image": 1276,
+    "Font": 140,
+    "Script": 2112,
+    "Stylesheet": 64,
+    "Preflight": 0,
+    "Other": 0,
+    "Fetch": 56,
+    "XHR": 55
+   },
+   "failed": 1,
+   "thirdPartyHosts": [
+    [
+     "sg.mmstat.com",
+     85
+    ],
+    [
+     "img.drz.lazcdn.com",
+     73
+    ],
+    [
+     "img.lazcdn.com",
+     44
+    ],
+    [
+     "g.lazcdn.com",
+     36
+    ],
+    [
+     "g.alicdn.com",
+     4
+    ],
+    [
+     "fourier.alibaba.com",
+     3
+    ],
+    [
+     "lzd-img-global.slatic.net",
+     2
+    ],
+    [
+     "ase.aidcgroup.net",
+     2
+    ],
+    [
+     "epss.alibaba-inc.com",
+     2
+    ],
+    [
+     "umlazada.alibaba.com",
+     2
+    ],
+    [
+     "gw.alicdn.com",
+     1
+    ],
+    [
+     "92161.ase.aidcgroup.net",
+     1
+    ],
+    [
+     "pagead2.googlesyndication.com",
+     1
+    ],
+    [
+     "fourier.taobao.com",
+     1
+    ]
+   ]
+  }
+ },
+ "mobile": {
+  "label": "home-mobile",
+  "url": "https://www.daraz.pk/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "max-age=60, s-maxage=120, no-cache, no-store",
+   "content-encoding": "gzip",
+   "server": "Tengine/Aserver",
+   "strict-transport-security": "max-age=31536000, max-age=31536000",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 10438,
+  "finalUrl": "https://www.daraz.pk/",
+  "perf": {
+   "ttfb": 1120,
+   "dcl": 1631,
+   "load": 10434,
+   "fcp": 1540,
+   "lcp": 3064,
+   "lcpEl": "DIV.smart-banner-inner",
+   "cls": 0.093,
+   "htmlTransfer": 73059,
+   "htmlDecoded": 259296,
+   "resByInitiator": {
+    "link": 6,
+    "img": 125,
+    "css": 5,
+    "script": 16,
+    "xmlhttprequest": 5,
+    "fetch": 2,
+    "beacon": 7
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 175,
+   "kb": 1679
+  },
+  "shot": "daraz-home-mobile.png",
+  "aboveFold": "watch for boys makeup kashmiri bangles bags for girls airpods Search Coins 20% OFF Free Delivery Official Mobiles Pharmacy Beauty Gaming New Arrivals Pay Utilities Promote & Earn Everyday Low Price Freebie Buy More Save More DarazMall Fashion Grocery Daraz Land Quick Recharge More Categories Shop More SAVE 26 Rs.889 Rs.1,200 41 sold SAVE 41 Rs.264 Rs.449 63 sold SAVE 19 Rs.2,181 Rs.2,696 108 sold ",
+  "analysis": {
+   "title": "Online Shopping in Pakistan: Fashion, Electronics & Groceries - Daraz.pk",
+   "url": "https://www.daraz.pk/",
+   "lang": "",
+   "dir": "",
+   "tech": [
+    "React",
+    "Alibaba mtop",
+    "Alibaba Aplus analytics",
+    "GTM dataLayer",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "g.lazcdn.com",
+     11
+    ],
+    [
+     "g.alicdn.com",
+     3
+    ],
+    [
+     "sg.mmstat.com",
+     3
+    ],
+    [
+     "fourier.taobao.com",
+     1
+    ]
+   ],
+   "meta": {
+    "description": "Pakistan's Best Online Shopping Store with 15+ Million Products at Resounding Discounts in Karachi, Lahore, Islamabad All Across Pakistan with Cash on Delivery ",
+    "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+   },
+   "ldjson": [],
+   "preconnect": [
+    "g.lazcdn.com",
+    "lzd-img-global.slatic.net",
+    "acs-m.daraz.pk"
+   ],
+   "preload": [
+    "script:index.js",
+    "script:index.js",
+    "font:EuclidCircularA-Regular.woff2",
+    "font:EuclidCircularA-Medium.woff2",
+    "font:EuclidCircularA-Bold.woff2",
+    "image:185c76605405e8e213ae6c9cb258d88c-750-150"
+   ],
+   "fonts": [
+    [
+     "NotoSans-Regular",
+     6567
+    ]
+   ],
+   "loadedFonts": [
+    "NotoSans-Regular normal",
+    "NotoSans-Regular 400",
+    "NotoSans-Regular 500",
+    "NotoSans-Regular 700"
+   ],
+   "textColors": [
+    [
+     "rgb(17, 17, 17)",
+     5800
+    ],
+    [
+     "rgb(133, 139, 156)",
+     311
+    ],
+    [
+     "rgb(254, 73, 96)",
+     303
+    ],
+    [
+     "rgba(133, 139, 156, 0.6)",
+     62
+    ],
+    [
+     "rgb(255, 255, 255)",
+     34
+    ],
+    [
+     "rgb(89, 95, 109)",
+     25
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     874
+    ],
+    [
+     "rgb(255, 182, 191)",
+     5
+    ],
+    [
+     "rgb(254, 73, 96)",
+     3
+    ],
+    [
+     "rgb(248, 86, 7)",
+     2
+    ],
+    [
+     "rgb(230, 232, 234)",
+     0
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Search",
+     "bg": "rgb(248, 86, 7)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "17.16px",
+     "h": 28,
+     "fw": "500",
+     "border": ""
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "",
+     "name": "",
+     "w": 263,
+     "h": 34,
+     "top": 86,
+     "hasForm": false,
+     "selects": [],
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "rgb(17, 17, 17)",
+     "autocomplete": null,
+     "camera": false
+    }
+   ],
+   "navLinks": [],
+   "sections": [
+    {
+     "top": 0,
+     "h": 78,
+     "tag": "div",
+     "cls": "smart-banner-inner",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 78,
+     "h": 766,
+     "tag": "section",
+     "cls": "#content ",
+     "title": "",
+     "imgs": 92,
+     "links": 0
+    },
+    {
+     "top": 130,
+     "h": 195,
+     "tag": "div",
+     "cls": "card-channel module-padding--normal",
+     "title": "",
+     "imgs": 18,
+     "links": 0
+    },
+    {
+     "top": 325,
+     "h": 238,
+     "tag": "div",
+     "cls": "card-fs module-padding--btm",
+     "title": "",
+     "imgs": 4,
+     "links": 0
+    },
+    {
+     "top": 563,
+     "h": 342,
+     "tag": "div",
+     "cls": "card-categories module-padding--btm",
+     "title": "Popular Categories For You",
+     "imgs": 8,
+     "links": 0
+    }
+   ],
+   "docHeight": 844,
+   "domNodes": 1303,
+   "imgCount": 92,
+   "lazyImgs": 0,
+   "bodyTextSample": "watch for boys makeup kashmiri bangles bags for girls airpods Search Coins 20% OFF Free Delivery Official Mobiles Pharmacy Beauty Gaming New Arrivals Pay Utilities Promote & Earn Everyday Low Price Freebie Buy More Save More DarazMall Fashion Grocery Daraz Land Quick Recharge More Categories Shop More SAVE 26 Rs.889 Rs.1,200 41 sold SAVE 41 Rs.264 Rs.449 63 sold SAVE 19 Rs.2,181 Rs.2,696 108 sold Popular Categories For You Scroll More Mounts Pasta, Noodle & Pizza Tools 3D Printers Freestanding Climbers Casserole Pots Hoodies & Sweatshirts Aftershave Dog & Cat Electric Clippers All Fast Deliver"
+  },
+  "netTotal": {
+   "reqs": 175,
+   "kb": 1679,
+   "byType": {
+    "Image": 136,
+    "Font": 3,
+    "Document": 1,
+    "Script": 18,
+    "Other": 1,
+    "Fetch": 2,
+    "XHR": 5,
+    "Ping": 7,
+    "Preflight": 3
+   },
+   "kbByType": {
+    "Image": 463,
+    "Font": 107,
+    "Document": 72,
+    "Script": 945,
+    "Other": 0,
+    "Fetch": 56,
+    "XHR": 33,
+    "Ping": 3,
+    "Preflight": 0
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "img.drz.lazcdn.com",
+     57
+    ],
+    [
+     "sg.mmstat.com",
+     39
+    ],
+    [
+     "img.lazcdn.com",
+     27
+    ],
+    [
+     "g.lazcdn.com",
+     14
+    ],
+    [
+     "px-intl.ucweb.com",
+     8
+    ],
+    [
+     "other.lazcdn.com",
+     5
+    ],
+    [
+     "g.alicdn.com",
+     3
+    ],
+    [
+     "fourier.alibaba.com",
+     3
+    ],
+    [
+     "ase.aidcgroup.net",
+     2
+    ],
+    [
+     "epss.alibaba-inc.com",
+     2
+    ],
+    [
+     "54752.ase.aidcgroup.net",
+     1
+    ],
+    [
+     "pagead2.googlesyndication.com",
+     1
+    ],
+    [
+     "fourier.taobao.com",
+     1
+    ],
+    [
+     "aout0k.tdum.alibaba.com",
+     1
+    ],
+    [
+     "ynuf.aliapp.org",
+     1
+    ]
+   ]
+  }
+ },
+ "candidates": {
+  "cat": [
+   "https://www.daraz.pk/mobile-apps/",
+   "https://www.daraz.pk/searchbox/"
+  ],
+  "prod": [
+   "https://www.daraz.pk/products/spa-i625962145-s2921935808.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.4464%3Bfs_item_discount_price%3A370%3Bitem_id%3A625962145%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A370.5%3Bmt%3Ahot%3Bpromo_price%3A370.5%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A85%3Babid%3A379274%3Bfs_item_price%3A1400%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afs%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A74%25%3Bcampaign_id%3A414258&scm=1007.51610.379274.0",
+   "https://www.daraz.pk/products/-i366312634-s1819629336.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.4368%3Bfs_item_discount_price%3A189%3Bitem_id%3A366312634%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A189%3Bmt%3Ahot%3Bpromo_price%3A189%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A18%3Babid%3A379274%3Bfs_item_price%3A399%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afs%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A53%25%3Bcampaign_id%3A414258&scm=1007.51610.379274.0",
+   "https://www.daraz.pk/products/sticky-lint-roller-refills-60-75-90-sheets-dust-hair-lint-remover-i267566955-s2235411139.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.432%3Bfs_item_discount_price%3A299%3Bitem_id%3A267566955%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A299%3Bmt%3Ahot%3Bpromo_price%3A299%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A9%3Babid%3A379274%3Bfs_item_price%3A500%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afs%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A40%25%3Bcampaign_id%3A414258&scm=1007.51610.379274.0",
+   "https://www.daraz.pk/products/22-i497298878-s2382946772.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.432%3Bfs_item_discount_price%3A569%3Bitem_id%3A497298878%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A569.05%3Bmt%3Ahot%3Bpromo_price%3A569.05%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A43%3Babid%3A379274%3Bfs_item_price%3A799%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afs%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A29%25%3Bcampaign_id%3A414258&scm=1007.51610.379274.0",
+   "https://www.daraz.pk/products/breathable-tummy-girdle-belt-sports-waist-trainer-hollow-corset-body-shaper-fitness-control-belly-belt-i674285175-s3181549393.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.432%3Bfs_item_discount_price%3A1096%3Bitem_id%3A674285175%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A1096%3Bmt%3Ahot%3Bpromo_price%3A1096%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A9%3Babid%3A379274%3Bfs_item_price%3A1999%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afs%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A45%25%3Bcampaign_id%3A415675&scm=1007.51610.379274.0",
+   "https://www.daraz.pk/products/-i368506901-s2143329530.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.432%3Bfs_item_discount_price%3A431%3Bitem_id%3A368506901%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A431%3Bmt%3Ahot%3Bpromo_price%3A431%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A9%3Babid%3A379274%3Bfs_item_price%3A1150%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afashion%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A63%25%3Bcampaign_id%3A415691&scm=1007.51610.379274.0",
+   "https://www.daraz.pk/products/20-7-i145728118-s1307980873.html?pvid=16fa8826-217e-4fbe-a108-789bfed96b5d&scm=1007.51705.413671.0",
+   "https://www.daraz.pk/products/-i413074053-s1970703891.html?pvid=16fa8826-217e-4fbe-a108-789bfed96b5d&search=jfy&scm=1007.51705.413671.0"
+  ]
+ },
+ "category": {
+  "label": "category",
+  "url": "https://www.daraz.pk/smartphones/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "max-age=0, s-maxage=120",
+   "content-encoding": "gzip",
+   "server": "Tengine/Aserver",
+   "set-cookie": "hng,hng.sig",
+   "strict-transport-security": "max-age=31536000, max-age=31536000",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 16106,
+  "finalUrl": "https://www.daraz.pk/smartphones/",
+  "perf": {
+   "ttfb": 3865,
+   "dcl": 6716,
+   "load": 16099,
+   "fcp": 6028,
+   "lcp": 11456,
+   "lcpEl": "IMG.",
+   "cls": 0.793,
+   "htmlTransfer": 14634,
+   "htmlDecoded": 57264,
+   "resByInitiator": {
+    "link": 9,
+    "script": 41,
+    "img": 43,
+    "fetch": 3,
+    "xmlhttprequest": 13,
+    "iframe": 1,
+    "css": 1,
+    "beacon": 2
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 148,
+   "kb": 3020
+  },
+  "shot": "daraz-category-desktop.png",
+  "aboveFold": "SAVE MORE ON APP SELL ON DARAZ HELP & SUPPORT LOGIN SIGN UP زبان تبدیل کریں SEARCH watch for boys makeup kashmiri bangles bags for girls airpods Categories Mobile Phones in Pakistan 2030 items found in Mobiles Sort By: Best Match View: Vivo Y85 4gb RAM 64gb Memory Charger and packing box Rs. 13,999 30% Off 667 sold (183) Sindh [Official PTA Approved] Vivo Y17 - 6.35 Inches HD+ Display - Dual Sim -",
+  "analysis": {
+   "title": "Mobile Price in Pakistan - Buy Smartphones Online - Daraz.pk",
+   "url": "https://www.daraz.pk/smartphones/",
+   "lang": "en",
+   "dir": "",
+   "tech": [
+    "React",
+    "Webpack",
+    "Alibaba mtop",
+    "Alibaba Aplus analytics",
+    "GTM dataLayer"
+   ],
+   "scriptHosts": [
+    [
+     "g.lazcdn.com",
+     24
+    ],
+    [
+     "g.alicdn.com",
+     4
+    ],
+    [
+     "o.alicdn.com",
+     2
+    ],
+    [
+     "sg.mmstat.com",
+     2
+    ],
+    [
+     "as.alipayobjects.com",
+     1
+    ],
+    [
+     "aeis.alicdn.com",
+     1
+    ],
+    [
+     "aeu.alicdn.com",
+     1
+    ],
+    [
+     "fourier.taobao.com",
+     1
+    ]
+   ],
+   "meta": {
+    "viewport": "width=device-width",
+    "description": "Check Out the Best Smartphone at the Best Price Online in Pakistan at Daraz PK. We Deliver High Quality Mobile Phones in Karachi, Islamabad, Lahore, and All Ove"
+   },
+   "ldjson": [
+    "Product",
+    "BreadcrumbList",
+    "ItemList"
+   ],
+   "preconnect": [],
+   "preload": [
+    "script:blank.js",
+    "script:index.js",
+    "script:desktop.js",
+    "style:desktop.css"
+   ],
+   "fonts": [
+    [
+     "-apple-system",
+     15880
+    ],
+    [
+     "Roboto-Regular",
+     11329
+    ],
+    [
+     "Roboto-Medium",
+     71
+    ],
+    [
+     "Roboto",
+     8
+    ],
+    [
+     "Arial",
+     3
+    ]
+   ],
+   "loadedFonts": [
+    "lzd-search-common-icon normal",
+    "Roboto-Regular normal",
+    "Roboto-Medium normal",
+    "lazada normal",
+    "Roboto-Regular 400"
+   ],
+   "textColors": [
+    [
+     "rgb(117, 117, 117)",
+     11477
+    ],
+    [
+     "rgb(24, 24, 24)",
+     8628
+    ],
+    [
+     "rgb(64, 64, 64)",
+     4148
+    ],
+    [
+     "rgb(255, 0, 102)",
+     1020
+    ],
+    [
+     "rgb(245, 114, 36)",
+     421
+    ],
+    [
+     "rgb(15, 19, 109)",
+     396
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     9023
+    ],
+    [
+     "rgb(248, 86, 6)",
+     180
+    ],
+    [
+     "rgb(255, 225, 210)",
+     2
+    ],
+    [
+     "rgb(247, 148, 88)",
+     1
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "SEARCH",
+     "bg": "rgb(255, 225, 210)",
+     "c": "rgb(64, 64, 64)",
+     "radius": "0px 2px 2px 0px",
+     "h": 45,
+     "fw": "400",
+     "border": ""
+    },
+    {
+     "t": "",
+     "bg": "rgb(247, 148, 88)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "3px",
+     "h": 30,
+     "fw": "400",
+     "border": "1px rgb(247, 148, 88)"
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "Search in Daraz",
+     "name": "q",
+     "w": 688,
+     "h": 45,
+     "top": 36,
+     "hasForm": true,
+     "selects": [],
+     "radius": "2px",
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(33, 33, 33)",
+     "autocomplete": null,
+     "camera": false
+    },
+    {
+     "placeholder": "",
+     "name": "",
+     "w": 186,
+     "h": 38,
+     "top": 233,
+     "hasForm": false,
+     "selects": [],
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "rgba(0, 0, 0, 0.88)",
+     "autocomplete": "off",
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "SELL ON DARAZ",
+    "LOGIN",
+    "SIGN UP",
+    "Manage My Account",
+    "My Orders",
+    "My Wishlist & Followed Stores",
+    "My Reviews",
+    "My Returns & Cancellations",
+    "Logout",
+    "SEARCH",
+    "watch for boys",
+    "makeup",
+    "kashmiri bangles",
+    "bags for girls",
+    "airpods"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 900,
+     "tag": "body",
+     "cls": "",
+     "title": "",
+     "imgs": 65,
+     "links": 913
+    },
+    {
+     "top": 198,
+     "h": 9160,
+     "tag": "div",
+     "cls": "FWSEp",
+     "title": "Mobile Phones in Pakistan",
+     "imgs": 40,
+     "links": 152
+    },
+    {
+     "top": 291,
+     "h": 4211,
+     "tag": "div",
+     "cls": "_17mcb",
+     "title": "",
+     "imgs": 40,
+     "links": 80
+    },
+    {
+     "top": 9378,
+     "h": 615,
+     "tag": "section",
+     "cls": "new-desktop-footer daraz-pc-theme-style",
+     "title": "Customer Care",
+     "imgs": 23,
+     "links": 31
+    },
+    {
+     "top": 9398,
+     "h": 273,
+     "tag": "div",
+     "cls": "lzd-footer-inner",
+     "title": "Customer Care",
+     "imgs": 4,
+     "links": 22
+    }
+   ],
+   "docHeight": 9993,
+   "domNodes": 5114,
+   "imgCount": 65,
+   "lazyImgs": 23,
+   "bodyTextSample": "SAVE MORE ON APP SELL ON DARAZ HELP & SUPPORT LOGIN SIGN UP زبان تبدیل کریں SEARCH watch for boys makeup kashmiri bangles bags for girls airpods Categories Mobile Phones in Pakistan 2030 items found in Mobiles Sort By: Best Match View: Vivo Y85 4gb RAM 64gb Memory Charger and packing box Rs. 13,999 30% Off 667 sold (183) Sindh [Official PTA Approved] Vivo Y17 - 6.35 Inches HD+ Display - Dual Sim - 8GB RAM - 256GB ROM (128GB/64GB Usable + 128GB System Reserved) - 18w Dual Engine Fast Charging - Fingerprint Seneor (Phone with Box, Imported, Mix Color) Rs. 18,999 37% Off 196 sold (53) Sindh Vivo "
+  },
+  "netTotal": {
+   "reqs": 148,
+   "kb": 3020,
+   "byType": {
+    "Document": 2,
+    "Script": 47,
+    "Stylesheet": 6,
+    "Image": 60,
+    "Fetch": 3,
+    "Other": 2,
+    "XHR": 14,
+    "Font": 6,
+    "Preflight": 6,
+    "Ping": 2
+   },
+   "kbByType": {
+    "Document": 16,
+    "Script": 2072,
+    "Stylesheet": 101,
+    "Image": 424,
+    "Fetch": 125,
+    "Other": 0,
+    "XHR": 68,
+    "Font": 212,
+    "Preflight": 0,
+    "Ping": 1
+   },
+   "failed": 0,
+   "biggest": [
+    [
+     543,
+     "https://g.lazcdn.com/g/code/npm/@ali/lazada-buyer-im-pc/1.0.20/index.js [application/javascript]"
+    ],
+    [
+     245,
+     "https://g.alicdn.com/lzd-search-fe/srp-frontend/1.1.35/js/desktop.js [application/javascript]"
+    ],
+    [
+     243,
+     "https://g.lazcdn.com/g/code/npm/@ali/multimod-lzd-member__signup-login-pop/1.0.5/lib-signuppop/index.umd.es5.production.js [application/javascript]"
+    ],
+    [
+     141,
+     "https://g.lazcdn.com/g/lzd_sec/epssw/0.0.66/epssw.js [application/javascript]"
+    ],
+    [
+     109,
+     "https://g.alicdn.com/AWSC/fireyejs/1.227.0/fireyejs.js [application/javascript]"
+    ],
+    [
+     107,
+     "https://img.lazcdn.com/g/tps/tfs/TB1nQJUcwmTBuNjy1XbXXaMrVXa-986-930.png [image/png]"
+    ],
+    [
+     104,
+     "https://aeu.alicdn.com/AWSC/uab/1.140.0/collina.js [application/x-javascript]"
+    ],
+    [
+     89,
+     "https://laz-g-cdn.alicdn.com/lzdfe/static/0.0.24/Roboto-Medium.woff [application/font-woff]"
+    ],
+    [
+     88,
+     "https://laz-g-cdn.alicdn.com/lzdfe/static/0.0.24/Roboto-Regular.woff [application/font-woff]"
+    ],
+    [
+     84,
+     "https://g.alicdn.com/AWSC/et/1.77.3/et_f.js [application/javascript]"
+    ]
+   ],
+   "thirdPartyHosts": [
+    [
+     "g.lazcdn.com",
+     31
+    ],
+    [
+     "img.lazcdn.com",
+     24
+    ],
+    [
+     "img.drz.lazcdn.com",
+     10
+    ],
+    [
+     "sg.mmstat.com",
+     9
+    ],
+    [
+     "g.alicdn.com",
+     5
+    ],
+    [
+     "laz-g-cdn.alicdn.com",
+     4
+    ],
+    [
+     "umlazada.alibaba.com",
+     3
+    ],
+    [
+     "o.alicdn.com",
+     2
+    ],
+    [
+     "lzd-img-global.slatic.net",
+     2
+    ],
+    [
+     "acjs.aliyun.com",
+     2
+    ],
+    [
+     "ase.aidcgroup.net",
+     2
+    ],
+    [
+     "epss.alibaba-inc.com",
+     2
+    ],
+    [
+     "sg-wum.alibaba.com",
+     2
+    ],
+    [
+     "gw.alicdn.com",
+     1
+    ],
+    [
+     "px-intl.ucweb.com",
+     1
+    ]
+   ]
+  }
+ },
+ "product": {
+  "label": "product",
+  "url": "https://www.daraz.pk/products/spa-i625962145-s2921935808.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.4464%3Bfs_item_discount_price%3A370%3Bitem_id%3A625962145%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A370.5%3Bmt%3Ahot%3Bpromo_price%3A370.5%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A85%3Babid%3A379274%3Bfs_item_price%3A1400%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afs%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A74%25%3Bcampaign_id%3A414258&scm=1007.51610.379274.0",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "no-cache, no-store, private",
+   "content-encoding": "gzip",
+   "server": "Tengine/Aserver",
+   "set-cookie": "hng,hng.sig,EGG_SESS",
+   "strict-transport-security": "max-age=31536000, max-age=31536000",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 12179,
+  "finalUrl": "https://www.daraz.pk/products/spa-i625962145-s2921935808.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.4464%3Bfs_item_discount_price%3A370%3Bitem_id%3A625962145%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A370.5%3Bmt%3Ahot%3Bpromo_price%3A370.5%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A85%3Babid%3A379274%3Bfs_item_price%3A1400%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afs%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A74%25%3Bcampaign_id%3A414258&scm=1007.51610.379274.0",
+  "perf": {
+   "ttfb": 954,
+   "dcl": 3807,
+   "load": 12176,
+   "fcp": 2468,
+   "lcp": 2848,
+   "lcpEl": "IMG.pdp-mod-common-image gallery-preview-panel__image",
+   "cls": 0.187,
+   "htmlTransfer": 66934,
+   "htmlDecoded": 259157,
+   "resByInitiator": {
+    "link": 18,
+    "img": 85,
+    "script": 56,
+    "xmlhttprequest": 14,
+    "fetch": 8,
+    "beacon": 21,
+    "iframe": 2,
+    "css": 1
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 241,
+   "kb": 10412
+  },
+  "shot": "daraz-product-desktop.png",
+  "aboveFold": " SAVE MORE ON APP SELL ON DARAZ HELP & SUPPORT LOGIN SIGN UP زبان تبدیل کریں SEARCH watch for boys makeup kashmiri bangles bags for girls airpods Categories Health & Beauty Beauty Tools Foot Relief Accessories & Tools Silicone Gel Moisturizing Ultra-Soft Spa Socks for Repair Dry Cracked Feet and Ankles, Skincare, Spa Moisturizing Gel Socks, Spa Socks for cracked heels, Spa Gel Socks. Ends in 5 day",
+  "analysis": {
+   "title": "Silicone Gel Moisturizing Ultra-Soft Spa Socks for Repair Dry Cracked Feet and Ankles, Skincare, Spa Moisturizing Gel Socks, Spa Socks for cracked heels, Spa Gel Socks. | Daraz.pk",
+   "url": "https://www.daraz.pk/products/spa-i625962145-s2921935808.html?&scm=1007.51610.379274.0&pvid=7da96a81-0040-4d51-b402-3bfed120277c&search=flashsale?search=1&mp=1&c=fs&clickTrackInfo=rs%3A0.4464%3Bfs_item_discount_price%3A370%3Bitem_id%3A625962145%3Bpctr%3A0.0%3Bcalib_pctr%3A0.0%3Bvoucher_price%3A370.5%3Bmt%3Ahot%3Bpromo_price%3A370.5%3Bfs_utdid%3A-1%3Bfs_item_sold_cnt%3A85%3Babid%3A379274%3Bfs_item_price%3A1400%3Bpvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Bfs_min_price_l30d%3A0%3Bdata_type%3Aflashsale%3Bfs_pvid%3A7da96a81-0040-4d51-b402-3bfed120277c%3Btime%3A1796569081%3Bfs_biz_type%3Afs%3Bscm%3A1007.51610.379274.%3Bchannel_id%3A0000%3Bfs_item_discount%3A74%25%3Bcampaign_id%3A414258&scm=1007.51610.379274.0",
+   "lang": "en",
+   "dir": "",
+   "tech": [
+    "React",
+    "Webpack",
+    "Alibaba mtop",
+    "Alibaba Aplus analytics",
+    "GTM dataLayer",
+    "gtag (GA4)",
+    "Universal Analytics ga()",
+    "Meta Pixel",
+    "TikTok Pixel",
+    "Snap Pixel"
+   ],
+   "scriptHosts": [
+    [
+     "g.lazcdn.com",
+     27
+    ],
+    [
+     "g.alicdn.com",
+     4
+    ],
+    [
+     "analytics.tiktok.com",
+     3
+    ],
+    [
+     "connect.facebook.net",
+     3
+    ],
+    [
+     "www.googletagmanager.com",
+     3
+    ],
+    [
+     "assets.alicdn.com",
+     2
+    ],
+    [
+     "www.google-analytics.com",
+     2
+    ],
+    [
+     "aeis.alicdn.com",
+     2
+    ],
+    [
+     "dz.mmstat.com",
+     2
+    ],
+    [
+     "tr.snapchat.com",
+     1
+    ],
+    [
+     "as.alipayobjects.com",
+     1
+    ],
+    [
+     "c.o-s.io",
+     1
+    ],
+    [
+     "sc-static.net",
+     1
+    ],
+    [
+     "aeu.alicdn.com",
+     1
+    ],
+    [
+     "fourier.taobao.com",
+     1
+    ]
+   ],
+   "meta": {
+    "description": "Feet Protector Spa Socks:Features of Moisturizing Gel SocksSuper Soft Cotton Exterior and Thermoplastic Infused Gel Lining For Maximum Effect for Your Whole Foo",
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=no"
+   },
+   "ldjson": [
+    "Product",
+    "BreadcrumbList"
+   ],
+   "preconnect": [],
+   "preload": [
+    "image:d87bdadafd7e156e525f7e9f268f87fd.jpg_720",
+    "script:LazadaModLib.min.js",
+    "script:blank.js",
+    "script:require.js",
+    "style:pc.css",
+    "script:pc.js",
+    "style:pc-mod.css",
+    "script:pc-mod.js",
+    "script:nc.js?t=18507",
+    "script:aplus_int.js",
+    "script:bl.js",
+    "script:index.js"
+   ],
+   "fonts": [
+    [
+     "Roboto-Regular",
+     10753
+    ],
+    [
+     "Roboto",
+     5081
+    ],
+    [
+     "Roboto-Medium",
+     299
+    ],
+    [
+     "Arial",
+     35
+    ]
+   ],
+   "loadedFonts": [
+    "NextIcon normal",
+    "lazada normal",
+    "Roboto-Regular 400",
+    "Roboto-Medium 500"
+   ],
+   "textColors": [
+    [
+     "rgb(117, 117, 117)",
+     10542
+    ],
+    [
+     "rgb(15, 17, 17)",
+     2508
+    ],
+    [
+     "rgb(33, 33, 33)",
+     1123
+    ],
+    [
+     "rgb(0, 0, 0)",
+     836
+    ],
+    [
+     "rgb(15, 19, 109)",
+     396
+    ],
+    [
+     "rgb(255, 255, 255)",
+     146
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     12547
+    ],
+    [
+     "rgb(239, 240, 245)",
+     2445
+    ],
+    [
+     "rgb(250, 250, 250)",
+     371
+    ],
+    [
+     "rgb(248, 86, 6)",
+     180
+    ],
+    [
+     "rgb(245, 245, 245)",
+     27
+    ],
+    [
+     "rgb(42, 187, 232)",
+     10
+    ],
+    [
+     "rgb(245, 114, 36)",
+     10
+    ],
+    [
+     "rgb(255, 225, 210)",
+     2
+    ],
+    [
+     "rgb(250, 202, 81)",
+     2
+    ],
+    [
+     "rgb(255, 209, 194)",
+     1
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "SEARCH",
+     "bg": "rgb(255, 225, 210)",
+     "c": "rgb(0, 0, 238)",
+     "radius": "0px 2px 2px 0px",
+     "h": 45,
+     "fw": "400",
+     "border": ""
+    },
+    {
+     "t": "Buy Now",
+     "bg": "rgb(42, 187, 232)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "h": 44,
+     "fw": "400",
+     "border": ""
+    },
+    {
+     "t": "Add to Cart",
+     "bg": "rgb(245, 114, 36)",
+     "c": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "h": 44,
+     "fw": "400",
+     "border": ""
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "Search in Daraz",
+     "name": "q",
+     "w": 688,
+     "h": 45,
+     "top": 36,
+     "hasForm": true,
+     "selects": [],
+     "radius": "2px",
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(33, 33, 33)",
+     "autocomplete": null,
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "SELL ON DARAZ",
+    "LOGIN",
+    "SIGN UP",
+    "Manage My Account",
+    "My Orders",
+    "My Wishlist & Followed Stores",
+    "My Reviews",
+    "My Returns & Cancellations",
+    "Logout",
+    "SEARCH",
+    "watch for boys",
+    "makeup",
+    "kashmiri bangles",
+    "bags for girls",
+    "airpods"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 3389,
+     "tag": "body",
+     "cls": " pdp-layout-column-2 ",
+     "title": "",
+     "imgs": 58,
+     "links": 773
+    },
+    {
+     "top": 189,
+     "h": 3200,
+     "tag": "div",
+     "cls": "#root pdp-block",
+     "title": "Silicone Gel Moisturizing Ultra-Soft Spa Socks for Repair Dr",
+     "imgs": 24,
+     "links": 9
+    },
+    {
+     "top": 977,
+     "h": 898,
+     "tag": "div",
+     "cls": "#module_product_detail pdp-block module",
+     "title": "Product details of",
+     "imgs": 7,
+     "links": 0
+    },
+    {
+     "top": 1029,
+     "h": 846,
+     "tag": "div",
+     "cls": "pdp-product-detail",
+     "title": "Skin Moisturizing Gel lining is designed to speed up and enh",
+     "imgs": 7,
+     "links": 0
+    },
+    {
+     "top": 1887,
+     "h": 1177,
+     "tag": "div",
+     "cls": "#module_product_review pdp-block module",
+     "title": "Ratings & Reviews of Silicone Gel Moisturizing Ultra-Soft Sp",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 3077,
+     "h": 60,
+     "tag": "div",
+     "cls": "#module_product_qna pdp-block module",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 3149,
+     "h": 60,
+     "tag": "div",
+     "cls": "#seller_recommend pdp-block module",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 3221,
+     "h": 60,
+     "tag": "div",
+     "cls": "#module_recommendation pdp-block module",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 3293,
+     "h": 60,
+     "tag": "div",
+     "cls": "#module_recommendation_2 pdp-block module",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 3389,
+     "h": 621,
+     "tag": "section",
+     "cls": "new-desktop-footer daraz-pc-theme-style",
+     "title": "Customer Care",
+     "imgs": 23,
+     "links": 31
+    }
+   ],
+   "docHeight": 4010,
+   "domNodes": 4073,
+   "imgCount": 58,
+   "lazyImgs": 23,
+   "bodyTextSample": " SAVE MORE ON APP SELL ON DARAZ HELP & SUPPORT LOGIN SIGN UP زبان تبدیل کریں SEARCH watch for boys makeup kashmiri bangles bags for girls airpods Categories Health & Beauty Beauty Tools Foot Relief Accessories & Tools Silicone Gel Moisturizing Ultra-Soft Spa Socks for Repair Dry Cracked Feet and Ankles, Skincare, Spa Moisturizing Gel Socks, Spa Socks for cracked heels, Spa Gel Socks. Ends in 5 days 00:00:35 85 sold Silicone Gel Moisturizing Ultra-Soft Spa Socks for Repair Dry Cracked Feet and Ankles, Skincare, Spa Moisturizing Gel Socks, Spa Socks for cracked heels, Spa Gel Socks. Ratings 2732"
+  },
+  "netTotal": {
+   "reqs": 242,
+   "kb": 10412,
+   "byType": {
+    "Document": 4,
+    "Stylesheet": 8,
+    "Script": 69,
+    "Image": 98,
+    "Fetch": 8,
+    "Font": 5,
+    "XHR": 15,
+    "Ping": 21,
+    "Other": 1,
+    "Preflight": 9
+   },
+   "kbByType": {
+    "Document": 69,
+    "Stylesheet": 178,
+    "Script": 4109,
+    "Image": 5760,
+    "Fetch": 132,
+    "Font": 95,
+    "XHR": 56,
+    "Ping": 13,
+    "Other": 0,
+    "Preflight": 0
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "img.drz.lazcdn.com",
+     42
+    ],
+    [
+     "g.lazcdn.com",
+     42
+    ],
+    [
+     "img.lazcdn.com",
+     27
+    ],
+    [
+     "dz.mmstat.com",
+     13
+    ],
+    [
+     "analytics.tiktok.com",
+     13
+    ],
+    [
+     "tr.snapchat.com",
+     6
+    ],
+    [
+     "g.alicdn.com",
+     4
+    ],
+    [
+     "www.facebook.com",
+     4
+    ],
+    [
+     "lzd-u.slatic.net",
+     4
+    ],
+    [
+     "www.googletagmanager.com",
+     3
+    ],
+    [
+     "laz-g-cdn.alicdn.com",
+     3
+    ],
+    [
+     "www.google-analytics.com",
+     3
+    ],
+    [
+     "connect.facebook.net",
+     3
+    ],
+    [
+     "analytics.google.com",
+     3
+    ],
+    [
+     "umlazada.alibaba.com",
+     3
+    ]
+   ]
+  }
+ }
+}

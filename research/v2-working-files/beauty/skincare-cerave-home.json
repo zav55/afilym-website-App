@@ -1,0 +1,742 @@
+{
+ "url": "https://www.cerave.com/",
+ "status": 200,
+ "imgs": [
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "CeraVe logo"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/shared/baseline/cerave-logo-top.svg?w=0&hash=239AA06EAC9D269F3D17D7645863F4C0",
+   "srcset": "",
+   "w": 300,
+   "h": 104,
+   "alt": "CeraVe logo"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Cerave NBA Asset 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "01 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Shampoo Conditioner Nav Image 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "09 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Group Image With IMC Banner Desktop 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "12 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "07 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "13 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "03 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "14 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "04 Navigation Update 600x744 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "THE OFFCIAL MOISTURIZER OF ARRAKIS"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Vitamin C"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/new-homepage-2025/franchises/hydrating-cleanser.png?rev=cbae8374c0ca42ff9262ff5d8b3c99e1&w=350&hash=1380079B224C4021806D489CC53B0500",
+   "srcset": "",
+   "w": 350,
+   "h": 428,
+   "alt": "FACIAL CLEANSERS"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/new-homepage-2025/franchises/acne-patches.png?rev=29bca793b89d47708603798a52649a23&w=350&hash=71179B0A9B239B5655CCBA5BD4DB2A1C",
+   "srcset": "",
+   "w": 350,
+   "h": 428,
+   "alt": "Acne "
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/new-homepage-2025/franchises/am-50.png?rev=e3dcd0b1b1eb41918612b76e95385e0f&w=350&hash=46D9CC937FB5302F4E7FAF4060FCF9EF",
+   "srcset": "",
+   "w": 350,
+   "h": 428,
+   "alt": "Facial Moisturizers"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/new-homepage-2025/franchises/moisturizing-cream.png?rev=c74b9c6e85d64347b46b3991ecb293b6&w=350&hash=74C62EB51F4B5C3C213A54223821F45D",
+   "srcset": "",
+   "w": 350,
+   "h": 428,
+   "alt": "Body Moisturizers"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/new-homepage-2025/franchises/2-1-anti-dandruff.png?rev=59a10d35e65647d1812a8c5c966183cb&w=350&hash=1B0870167CC5476F59DFEEE87131573C",
+   "srcset": "",
+   "w": 350,
+   "h": 428,
+   "alt": "Haircare"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/new-homepage-2025/franchises/baby-lotion.png?rev=a8f0d03097fd4be6acbb3c30cf8415b0&w=350&hash=C136EDE2736ADF65AFA28A3ACC57B7A9",
+   "srcset": "",
+   "w": 350,
+   "h": 428,
+   "alt": "Baby "
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/new-homepage-2025/franchises/sheer-tint---medium-shade.png?rev=14cbe453cfcc458d8859b7d1d0d86f58&w=350&hash=7250805DC8A6A4B343CEC6874B3829E6",
+   "srcset": "",
+   "w": 350,
+   "h": 428,
+   "alt": "Sunscreen"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/new-homepage-2025/franchises/skin-renewing-night-cream.png?rev=97535836d81d41ec925f9d13a94784ca&w=350&hash=1DE11D9001779387F7EDEB9E6BCD1A86",
+   "srcset": "",
+   "w": 350,
+   "h": 428,
+   "alt": "Anti-Aging"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/homepage/2026/11/sb-5_50-banner/super_boost_serum_1416x1060_v1.jpg?rev=eb2ad8aa03284930ac9d301e9982c699&w=900&hash=D403A215D7BB9458BF2CEB7BCB701571",
+   "srcset": "",
+   "w": 900,
+   "h": 674,
+   "alt": "Super Boost Serum"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/2026/10/anti-dandruff-oil-balancing-shampoo/desktop/01-anti-dandruff-oil-balancing-shampoo-700x785.jpg?rev=b69acc745d004d9ab07d2449cf3a8b69&w=550&hash=FD36122357EE9D78E4FC72AEE03789EE",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "01 Anti Dandruff Oil Balancing Shampoo 700x785"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/2026/10/anti-dandruff-oil-balancing-shampoo/desktop/09-anti-dandruff-oil-balancing-shampoo-700x785.jpg?rev=d36775052c474f7abee0a9db1ec60b18&w=550&hash=40121C7BCFD9D15D4C91BB891BE18305",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "09 Anti Dandruff Oil Balancing Shampoo 700x785"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/10/anti-dandruff-oil-balancing-shampoo-conditioner/desktop/012in1antidandruffoilbalancingshampooconditioner700x785.jpg?rev=6f2d07a8f71a4930ade35bf6a37fc635&w=550&hash=A6BCA64C634FFCC699D05DEEFC909FB4",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "012In1AntiDandruffOilBalancingShampooConditioner700x785"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/10/anti-dandruff-oil-balancing-shampoo-conditioner/desktop/092in1antidandruffoilbalancingshampooconditioner700x785.jpg?rev=4dac97b4453d402498df7068d86c2f32&w=550&hash=FE225612969D486A4C8DA6E8FFD96386",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "092In1AntiDandruffOilBalancingShampooConditioner700x785"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/cleansers/skin-renewing-super-boost-serum/desktop/01-new-super-boost-serum-pdp-700x785-v1.jpg?rev=3d26bf3fdd3544d880bc2ecc8fb38463&w=550&hash=5C2C726BC6FD290760CC132FEDB0ECAC",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "01 New Super Boost Serum PDP 700x785 V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/cleansers/skin-renewing-super-boost-serum/desktop/11-new-super-boost-serum-pdp-700x785-v1.jpg?rev=fad6ba94708b4c46bf07f023d30b386c&w=550&hash=5A878C41D4D4BA68E2E0D6DD1E044B92",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "11 New Super Boost Serum PDP 700x785 V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/08/brightening-vitamin-c-lotion/desktop/01-cerave-skin-hbl-brightening-vitamin-c-lotion-8oz-700x785-pdp-v1.jpg?rev=7188fc2fa2c94f3f8a885125a948ad98&w=550&hash=B69458C4A12AEA099B5B028C7C9A19D6",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "01 CeraVe Skin HBL Brightening Vitamin C Lotion 8oz 700x785 PDP V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/08/brightening-vitamin-c-lotion/desktop/02-cerave-skin-hbl-brightening-vitamin-c-lotion-8oz-700x785-pdp-v1.jpg?rev=9b4cfbef8e014e7593044a47859881b4&w=550&hash=6D43E3DD0BDB23B215F22C38985D46A6",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "02 CeraVe Skin HBL Brightening Vitamin C Lotion 8oz 700x785 PDP V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/07/healing-lip-balm/001-healing-lip-balm-700x785-v1.jpg?rev=5907788259174ab0a94380ee1bfe1a1d&w=550&hash=B06E3AA9AD6FB12B4C3B89F932F119D4",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "001 Healing Lip Balm 700x785 V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/07/healing-lip-balm/011-healing-lip-balm-700x700-v1.jpg?rev=a5a7d42d879b4d92a01b3029aa15aa04&w=550&hash=F38218E30593A128C1CCEA3740B835DC",
+   "srcset": "",
+   "w": 550,
+   "h": 550,
+   "alt": "011 Healing Lip Balm 700x700 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "01 Anti Dandruff Oil Balancing Shampoo 700x785"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "09 Anti Dandruff Oil Balancing Shampoo 700x785"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "012In1AntiDandruffOilBalancingShampooConditioner700x785"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "092In1AntiDandruffOilBalancingShampooConditioner700x785"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "01 New Super Boost Serum PDP 700x785 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "11 New Super Boost Serum PDP 700x785 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "01 CeraVe Skin HBL Brightening Vitamin C Lotion 8oz 700x785 PDP V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "02 CeraVe Skin HBL Brightening Vitamin C Lotion 8oz 700x785 PDP V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "001 Healing Lip Balm 700x785 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "011 Healing Lip Balm 700x700 V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/2026/10/anti-dandruff-oil-balancing-shampoo/desktop/01-anti-dandruff-oil-balancing-shampoo-700x785.jpg?rev=b69acc745d004d9ab07d2449cf3a8b69&w=550&hash=FD36122357EE9D78E4FC72AEE03789EE",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "01 Anti Dandruff Oil Balancing Shampoo 700x785"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/2026/10/anti-dandruff-oil-balancing-shampoo/desktop/09-anti-dandruff-oil-balancing-shampoo-700x785.jpg?rev=d36775052c474f7abee0a9db1ec60b18&w=550&hash=40121C7BCFD9D15D4C91BB891BE18305",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "09 Anti Dandruff Oil Balancing Shampoo 700x785"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/10/anti-dandruff-oil-balancing-shampoo-conditioner/desktop/012in1antidandruffoilbalancingshampooconditioner700x785.jpg?rev=6f2d07a8f71a4930ade35bf6a37fc635&w=550&hash=A6BCA64C634FFCC699D05DEEFC909FB4",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "012In1AntiDandruffOilBalancingShampooConditioner700x785"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skincare/2026/10/anti-dandruff-oil-balancing-shampoo-conditioner/desktop/092in1antidandruffoilbalancingshampooconditioner700x785.jpg?rev=4dac97b4453d402498df7068d86c2f32&w=550&hash=FE225612969D486A4C8DA6E8FFD96386",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "092In1AntiDandruffOilBalancingShampooConditioner700x785"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/oil-control-balancing-shampoo/2026---v02/700x785/shampoo_2026-front_700x785_v02.jpg?rev=5e5a4ebe99aa4cac99aa4779981a5a34&w=550&hash=A20E55F9175BC9635F423D64A72B2017",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "Shampoo 2026 Front 700x785 V02"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/2026/oil-balancing-haircare/shampoo-700x785/07-oil-balancing-shampoo-suitable-for-all-700x785-v1.jpg?rev=3ccba06f3f774fcc94815bfa012261d9&w=550&hash=A4F67B01DD00033920AFE5C915346841",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "07 Oil Balancing Shampoo Suitable For All 700x785 V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/oil-control-conditioner/2026---v02/700x785/conditioner_2026-front_700x785_v02.png?rev=38cf8bd028a84dceab81dedb46e38324&w=550&hash=A25CF813AE13694A1658AA929B8659A4",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "Conditioner 2026 Front 700x785 V02"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/2026/oil-balancing-haircare/conditioner-700x785/07-oil-balancing-conditioner-suitable-for-all-700x785-v1.jpg?rev=83fa724923fe4aecb32e65751d299b41&w=550&hash=D77258FE6F60ACADC45B1D7C6D869C08",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "07 Oil Balancing Conditioner Suitable For All 700x785 V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/hair-packshot/gentle-hydrating-shampoo-allure-seal-700x785-v3.jpg?rev=2e00809c476a4a11ade96adf805984f3&w=550&hash=0596883841500D09206592F358E8016A",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "Gentle Hydrating Shampoo"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/gentle-shampoo/700x785/gentle-conditioner-results-700x785-v1-(1).jpg?rev=679de312e0a74d45859ff73afac8901e&w=550&hash=49CB83C66E854A24A068FE6A4F75FB59",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "Gentle Conditioner Results 700x785 V1 (1)"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/hair-packshot/gentle-hydrating-conditioner-allure-seal-700x785-v3.jpg?rev=a06163592a79404a801b5b452b92e1f0&w=550&hash=62C728FBD76B88DD4A27FDB7EE114504",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "Gentle Hydrating Conditioner"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/gentle-ad-haircare-image-resize/700x785/gentle-conditioner-image-9.jpg?rev=cda8dcb7048b401f8761a72d9dfa0cee&w=550&hash=61D22CD30E48D774675B2F8D29F21D71",
+   "srcset": "",
+   "w": 550,
+   "h": 617,
+   "alt": "Gentle Conditioner Image 9"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/hair-packshot/dandruff-2-1_front.jpg?rev=c64620c342e04820bb060f42d56c163f&w=550&hash=5CB834D4ACB4AE8C6B9637DF564898FB",
+   "srcset": "",
+   "w": 550,
+   "h": 688,
+   "alt": "2-in-1 Anti-Dandruff Hydrating Shampoo and Conditioner"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/haircare/2-1/dandruff-2-1_back.jpg?rev=7e97395bf7ef434fae5f690da59a5fc2&w=550&hash=FB596CEADB3117CC845009462FF1D664",
+   "srcset": "",
+   "w": 550,
+   "h": 688,
+   "alt": "Dandruff 2 1 BACK"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "01 Anti Dandruff Oil Balancing Shampoo 700x785"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "09 Anti Dandruff Oil Balancing Shampoo 700x785"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "012In1AntiDandruffOilBalancingShampooConditioner700x785"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "092In1AntiDandruffOilBalancingShampooConditioner700x785"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Shampoo 2026 Front 700x785 V02"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "07 Oil Balancing Shampoo Suitable For All 700x785 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Conditioner 2026 Front 700x785 V02"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "07 Oil Balancing Conditioner Suitable For All 700x785 V1"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Gentle Hydrating Shampoo"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Gentle Conditioner Results 700x785 V1 (1)"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Gentle Hydrating Conditioner"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Gentle Conditioner Image 9"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "2-in-1 Anti-Dandruff Hydrating Shampoo and Conditioner"
+  },
+  {
+   "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+   "srcset": "",
+   "w": 1,
+   "h": 1,
+   "alt": "Dandruff 2 1 BACK"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/homepage/2026/05/cerave-nba-50-50-desktop-v1-(1).jpg?rev=14e1c3a4d40d444095e8de767556843e&w=1400&hash=B0805FBCF3AA3A22F48F47F0FE5DFD7F",
+   "srcset": "",
+   "w": 1400,
+   "h": 1048,
+   "alt": "CeraVe Healing Ointment"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/homepage/2025/08-august/dermatologist.jpg?rev=8e456db2972340859164a078ed7b3cac&w=600&hash=075FD2C968589F00603A8E575370DCD4",
+   "srcset": "",
+   "w": 600,
+   "h": 600,
+   "alt": "Derm quote"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skin-smarts/hair-and-expertise/cerave-hair-mobile-x2-article-banner-350x185-v1.jpg?rev=25130b5eb0854ec591d8081a22241434&w=500&hash=B9F39769925FF744A7B1B4472C4B4485",
+   "srcset": "",
+   "w": 500,
+   "h": 264,
+   "alt": "CeraVe Hair Mobile X2 Article Banner 350x185 V1"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skin-smart/methylisothiazolinone-in-haircare/cerave-learn_why_you_wont_find_mit-600x400.jpg?rev=2701de85e0814ae0a1cd235d48701c00&w=500&hash=1293D90529E07F97CFBEDD9E2EC6F5A1",
+   "srcset": "",
+   "w": 500,
+   "h": 333,
+   "alt": "Cerave Learn Why You Wont Find MIT 600x400"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/skin-smarts/hair-and-expertise/02-article-search-image-600x400-v1-min.jpg?rev=9a450a2fef1b4652b9ae6b0b8ce1c7b0&sc_lang=en-us&w=500&hash=8614D32B5259735CD995BF05A0BCFD33",
+   "srcset": "",
+   "w": 500,
+   "h": 333,
+   "alt": "02 Article Search Image 600x400 V1 Min"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/shared/baseline/cerave-logo-white.svg?w=1200&hash=7E0818B32836601D2F6DFAC4CC220C47",
+   "srcset": "",
+   "w": 300,
+   "h": 104,
+   "alt": "CeraVe Logo"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/privacyoptions123x59.png",
+   "srcset": "",
+   "w": 123,
+   "h": 59,
+   "alt": ""
+  },
+  {
+   "src": "https://s3.amazonaws.com/jebbit-assets/images/undefined/business-images/A04plJXYQ4K8Oaqr4Toh_CERAVE-MOISTURIZE-LOTION-V1_2_50.png",
+   "srcset": "",
+   "w": 750,
+   "h": 750,
+   "alt": ""
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/b8ec011c-8bf5-4ec6-98df-990d37350f78/0e8938e8-b74b-472c-8d75-29e8de8c850f/af9dd5cb-f28c-46fe-bc00-a9175c06759d/CeraVe-logo-140x50.png",
+   "srcset": "",
+   "w": 140,
+   "h": 50,
+   "alt": "Company Logo"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+   "srcset": "",
+   "w": 568,
+   "h": 53,
+   "alt": "Powered by Onetrust"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/home/homepage/2026/11/clp_dune_desktop_1920x750_v1.jpg?rev=0095731670574cdb877e899c1f41017b&w=1535&hash=FC91A36B40328CFBB21134625BCC7807",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://www.cerave.com/-/media/project/loreal/brand-sites/cerave/americas/us/questions/1920x371_f2f2f2_graybox.jpg?rev=c00d48c5975e4d78b4ac61e0c70d407c&w=1200&hash=A74290C506B40892E30D8194C30E20F9",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  },
+  {
+   "src": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+   "w": 0,
+   "h": 0,
+   "alt": "<bg>"
+  }
+ ],
+ "links": [
+  "https://www.cerave.com/samples/dune-moisturizing-cream",
+  "https://www.cerave.com/",
+  "https://www.cerave.com/contact",
+  "https://www.cerave.com/faqs",
+  "https://www.cerave.com/coupons-new",
+  "https://www.cerave.com/find-a-dermatologist",
+  "https://www.lorealdermatologicalbeauty.us/",
+  "https://www.cerave.com/skincare/new-products",
+  "https://www.cerave.com/skincare/moisturizers/brightening-vitamin-c-lotion",
+  "https://www.cerave.com/skincare/facial-serums/skin-renewing-super-boost-serum",
+  "https://www.cerave.com/skincare/ointment/healing-ointment-lip-balm",
+  "https://www.cerave.com/skincare/cleansers/makeup-melter",
+  "https://www.cerave.com/skincare/cleansers/micellar-water",
+  "https://www.cerave.com/skincare/moisturizers/facial-moisturizers/hydrating-hyaluronic-acid-water-gel",
+  "https://www.cerave.com/sunscreen/invisible-mineral-sunscreen",
+  "https://www.cerave.com/skincare/best-sellers",
+  "https://www.cerave.com/skincare/cleansers/foaming-facial-cleanser",
+  "https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser",
+  "https://www.cerave.com/skincare/cleansers/acne-salicylic-acid-cleanser",
+  "https://www.cerave.com/skincare/moisturizers/moisturizing-cream",
+  "https://www.cerave.com/nba",
+  "https://www.cerave.com/skincare",
+  "https://www.cerave.com/skincare/cleansers/facial-cleansers",
+  "https://www.cerave.com/skincare/facial-serums",
+  "https://www.cerave.com/skincare/moisturizers/facial-moisturizers",
+  "https://www.cerave.com/skincare/cleansers/body-cleansers",
+  "https://www.cerave.com/skincare/moisturizers/body-moisturizers",
+  "https://www.cerave.com/skincare/moisturizers/eye-creams",
+  "https://www.cerave.com/skincare/makeup-removers",
+  "https://www.cerave.com/sunscreen",
+  "https://www.cerave.com/sunscreen/moisturizers-with-spf",
+  "https://www.cerave.com/skincare/baby",
+  "https://www.cerave.com/skincare/ointment",
+  "https://www.cerave.com/skincare/acne",
+  "https://www.cerave.com/skincare/anti-aging",
+  "https://www.cerave.com/skincare/cracked-or-chafed-skin",
+  "https://www.cerave.com/skincare/diabetic-skin",
+  "https://www.cerave.com/skincare/eczema",
+  "https://www.cerave.com/skincare/itchy-skin",
+  "https://www.cerave.com/skincare/psoriasis",
+  "https://www.cerave.com/skincare/rough-and-bumpy",
+  "https://www.cerave.com/skincare/combination-skin",
+  "https://www.cerave.com/skincare/dry-skin",
+  "https://www.cerave.com/skincare/normal-skin",
+  "https://www.cerave.com/skincare/oily-skin",
+  "https://www.cerave.com/skincare/sensitive-skin",
+  "https://www.cerave.com/skincare/benzoyl-peroxide",
+  "https://www.cerave.com/skincare/dimethicone",
+  "https://www.cerave.com/skincare/hyaluronic-acid",
+  "https://www.cerave.com/skincare/lactic-acid",
+  "https://www.cerave.com/skincare/niacinamide",
+  "https://www.cerave.com/skincare/petrolatum",
+  "https://www.cerave.com/skincare/pramoxine-hydrochloride",
+  "https://www.cerave.com/skincare/retinol",
+  "https://www.cerave.com/skincare/salicylic-acid-products",
+  "https://www.cerave.com/skincare/titanium-dioxide",
+  "https://www.cerave.com/skincare/urea",
+  "https://www.cerave.com/ingredients-in-cerave/vitamin-c",
+  "https://www.cerave.com/skincare/zinc-oxide",
+  "https://www.cerave.com/haircare",
+  "https://www.cerave.com/haircare/shampoo",
+  "https://www.cerave.com/haircare/conditioner",
+  "https://www.cerave.com/haircare/anti-dandruff",
+  "https://www.cerave.com/haircare/gentle",
+  "https://www.cerave.com/haircare/oil-control",
+  "https://www.cerave.com/skin-smarts/hair-and-scalp-expertise/what-causes-dandruff",
+  "https://www.cerave.com/skin-smarts/hair-and-scalp-expertise/how-often-should-you-wash-your-hair",
+  "https://www.cerave.com/skin-smarts",
+  "https://www.cerave.com/skin-smarts/skincare-tips-advice",
+  "https://www.cerave.com/skin-smarts/skincare-routines",
+  "https://www.cerave.com/skin-smarts/hair-and-scalp-expertise",
+  "https://www.cerave.com/skin-smarts/skincare-for-baby",
+  "https://www.cerave.com/skin-smarts/strength-of-ceramides",
+  "https://www.cerave.com/ingredients-in-cerave",
+  "https://www.cerave.com/skincare-quizzes",
+  "https://www.cerave.com/skin-smarts/skin-concerns",
+  "https://www.cerave.com/skin-smarts/skin-concerns/acne",
+  "https://www.cerave.com/skin-smarts/skin-concerns/diabetic-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/dry-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/eczema",
+  "https://www.cerave.com/skin-smarts/skin-concerns/itchy-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/psoriasis",
+  "https://www.cerave.com/skin-smarts/skin-concerns/rough-bumpy-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/sensitive-skin",
+  "https://www.cerave.com/skin-smarts/skin-concerns/sun-protection",
+  "https://www.cerave.com/skin-smarts/skincare-tips-advice/tween-teen-skincare-guidance",
+  "https://www.cerave.com/skin-smarts/skincare-tips-advice/what-skin-type-do-i-have",
+  "https://www.cerave.com/skincidents",
+  "https://www.cerave.com/about-cerave",
+  "https://www.cerave.com/about-cerave/developed-with-dermatologists",
+  "https://www.cerave.com/authors",
+  "https://www.cerave.com/about-cerave/the-ceramides-difference",
+  "https://www.cerave.com/about-cerave/cerave-20th-anniversary",
+  "https://www.cerave.com/quizzes/find-my-haircare-routine-quiz",
+  "https://www.cerave.com/quizzes/find-my-acne-routine-quiz",
+  "https://www.cerave.com/quizzes/find-my-facial-cleanser-quiz",
+  "https://www.cerave.com/quizzes/find-my-facial-moisturizer-quiz",
+  "https://www.cerave.com/quizzes/find-my-body-moisturizer-quiz",
+  "https://www.cerave.com/quizzes/find-my-cerave-routine",
+  "https://www.cerave.com/skin-smarts/skincare-routines/a-mens-facial-skincare-routine-for-all-skin-types",
+  "https://www.cerave.com/skin-smarts/skincare-routines/a-body-care-routine-for-dry-skin",
+  "https://www.cerave.com/skin-smarts/skincare-routines/a-gentle-skincare-routine-for-oily-skin",
+  "https://www.cerave.com/where-to-buy",
+  "https://www.cerave.com/cerave-dune-2026",
+  "https://www.cerave.com/haircare/shampoo/anti-dandruff-oil-balancing-shampoo",
+  "https://www.cerave.com/haircare/conditioner/anti-dandruff-oil-balancing-2in1-shampoo-and-conditioner",
+  "https://www.cerave.com/haircare/shampoo/oil-control-balancing-shampoo",
+  "https://www.cerave.com/haircare/conditioner/oil-control-balancing-conditioner",
+  "https://www.cerave.com/haircare/shampoo/gentle-hydrating-shampoo",
+  "https://www.cerave.com/haircare/conditioner/gentle-hydrating-conditioner",
+  "https://www.cerave.com/haircare/conditioner/2-in-1-anti-dandruff-shampoo-conditioner",
+  "https://www.cerave.com/skin-smarts/hair-and-scalp-expertise/good-shampoo-and-conditioner-for-oily-hair",
+  "https://www.cerave.com/skin-smarts/hair-and-scalp-expertise/methylisothiazolinone-in-haircare",
+  "https://www.cerave.com/countries-regions",
+  "https://www.cerave.com/healthcare-professionals",
+  "https://skincare.com/",
+  "https://www.facebook.com/ceraveusa",
+  "https://twitter.com/cerave",
+  "https://www.instagram.com/cerave/",
+  "https://mcqg7tb-yjgl2414mz73fvhqnjg1.pub.sfmc-content.com/yh0cl4pkpnc",
+  "https://www.cerave.com/terms-and-conditions",
+  "http://mcqg7tb-yjgl2414mz73fvhqnjg1.pub.sfmc-content.com/b0gxbwykj0k",
+  "https://www.cerave.com/privacy-policy",
+  "https://mcqg7tb-yjgl2414mz73fvhqnjg1.pub.sfmc-content.com/f1hi0yqv3yg",
+  "https://www.cerave.com/sitemap",
+  "https://www.cerave.com/accessibility-statement",
+  "https://www.cerave.com/notice-at-collection-point",
+  "https://www.cerave.com/sms-terms-of-use",
+  "https://www.cerave.com/user-content-permission-terms",
+  "https://www.cerave.com/consumer-health-data-notice",
+  "https://www.cerave.com/tiktok-shop-terms-and-conditions",
+  "https://www.cerave.com/#footer",
+  "https://www.cerave.com/your-privacy-choices",
+  "https://youradchoices.com/control",
+  "https://jebbit.com/",
+  "https://www.onetrust.com/solutions/consent-and-preferences/?utm_source=cmp&utm_medium=cmpbanner"
+ ]
+}

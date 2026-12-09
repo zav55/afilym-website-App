@@ -1,0 +1,1973 @@
+{
+ "key": "priceoye",
+ "robotsGroup": "*",
+ "when": "2026-12-06T14:59:25.334Z",
+ "homeAllowed": {
+  "ok": true,
+  "rule": [
+   "allow",
+   "/"
+  ]
+ },
+ "desktop": {
+  "label": "home-desktop",
+  "url": "https://priceoye.pk/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "no-cache, private",
+   "cf-cache-status": "DYNAMIC",
+   "cf-ray": "a65c2785f8e81159-ORD",
+   "content-encoding": "br",
+   "server": "cloudflare",
+   "set-cookie": "AWSALB,AWSALBCORS,XSRF-TOKEN,po_session,__uid,po_cart,__eid",
+   "strict-transport-security": "max-age=31536000; includeSubDomains, max-age=31536000; includeSubDomains",
+   "via": "1.1 e802097b75aa610276233c6b3bb4ed5c.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "cPyCU-CDMNo8KyRNZhTI0aE6FrytLQIJ-VpQWp8yN8mf_tYvtdJsjw==",
+   "x-amz-cf-pop": "ORD56-P11",
+   "x-cache": "Miss from cloudfront",
+   "x-frame-options": "SAMEORIGIN, SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 5176,
+  "finalUrl": "https://priceoye.pk/",
+  "perf": {
+   "ttfb": 637,
+   "dcl": 2262,
+   "load": 5171,
+   "fcp": 1008,
+   "lcp": 1096,
+   "lcpEl": "IMG.main-product-img",
+   "cls": 0.236,
+   "htmlTransfer": 178870,
+   "htmlDecoded": 1362548,
+   "resByInitiator": {
+    "link": 4,
+    "script": 12,
+    "img": 189,
+    "fetch": 11,
+    "css": 26,
+    "beacon": 6,
+    "xmlhttprequest": 2
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 288,
+   "kb": 39365
+  },
+  "shot": "priceoye-home-desktop.png",
+  "aboveFold": "Welcome Login / Register Track & Orders Login Track my Order Launch a Complaint CATEGORIES Mobiles Auto Smart Watches Wireless Earbuds Air Purifiers Personal Cares Mobiles Accessories Bluetooth Speakers Power Banks Tablets Laptops TV & Home Appliances Health Cares POPULAR LISTS Best Mobiles Under 10000 Best Mobiles Under 15000 Best Mobiles Under 20000 Best Mobiles Under 30000 Best Mobiles Under 40",
+  "analysis": {
+   "title": "Lowest Mobile Price In Pakistan - Priceoye",
+   "url": "https://priceoye.pk/",
+   "lang": "en",
+   "dir": "ltr",
+   "tech": [
+    "Vue",
+    "GTM dataLayer",
+    "gtag (GA4)",
+    "Meta Pixel",
+    "TikTok Pixel",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "static.priceoye.pk",
+     4
+    ],
+    [
+     "analytics.tiktok.com",
+     3
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "googleads.g.doubleclick.net",
+     1
+    ]
+   ],
+   "meta": {
+    "theme-color": "#5aa6dc",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "description": "Priceoye is Pakistan's No.1 marketplace for buying original mobile phones and electronics. Priceoye is Pakistan's most trusted online store and offers the lowes",
+    "og:site_name": "Priceoye"
+   },
+   "ldjson": [
+    "WebSite"
+   ],
+   "preconnect": [
+    "static.priceoye.pk",
+    "static.priceoye.pk",
+    "images.priceoye.pk",
+    "images.priceoye.pk",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+   ],
+   "preload": [],
+   "fonts": [
+    [
+     "Amazon Ember",
+     20459
+    ]
+   ],
+   "loadedFonts": [
+    "Amazon Ember 400",
+    "Amazon Ember 600",
+    "swiper-icons 400"
+   ],
+   "textColors": [
+    [
+     "rgb(15, 17, 17)",
+     11246
+    ],
+    [
+     "rgb(86, 89, 89)",
+     4929
+    ],
+    [
+     "rgb(11, 123, 60)",
+     1681
+    ],
+    [
+     "rgb(0, 0, 0)",
+     1197
+    ],
+    [
+     "rgb(255, 255, 255)",
+     569
+    ],
+    [
+     "rgb(96, 96, 96)",
+     360
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     1841
+    ],
+    [
+     "rgb(72, 175, 255)",
+     228
+    ],
+    [
+     "rgb(251, 247, 235)",
+     53
+    ],
+    [
+     "rgb(240, 250, 247)",
+     38
+    ],
+    [
+     "rgb(250, 250, 250)",
+     8
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Login",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(72, 175, 255)",
+     "radius": "8px",
+     "h": 38,
+     "fw": "600",
+     "border": "1px rgb(255, 255, 255)"
+    },
+    {
+     "t": "View All",
+     "bg": "rgb(250, 250, 250)",
+     "c": "rgb(15, 17, 17)",
+     "radius": "8px",
+     "h": 39,
+     "fw": "600",
+     "border": "1px rgb(193, 189, 189)"
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "Search for Anker Charger",
+     "name": "q",
+     "w": 640,
+     "h": 52,
+     "top": 10,
+     "hasForm": true,
+     "selects": [],
+     "radius": "8px",
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(72, 175, 255)",
+     "autocomplete": null,
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "Welcome Login / Register",
+    "Track & Orders"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 72,
+     "tag": "header",
+     "cls": "#header-mobile container-fluid ",
+     "title": "",
+     "imgs": 5,
+     "links": 6
+    },
+    {
+     "top": 72,
+     "h": 20049,
+     "tag": "div",
+     "cls": "loader",
+     "title": "Latest Wireless Earbuds",
+     "imgs": 829,
+     "links": 338
+    },
+    {
+     "top": 582,
+     "h": 243,
+     "tag": "section",
+     "cls": "#static-banner ",
+     "title": "",
+     "imgs": 2,
+     "links": 1
+    },
+    {
+     "top": 855,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-wireless-earbuds section-category pd-btm",
+     "title": "Latest Wireless Earbuds",
+     "imgs": 35,
+     "links": 14
+    },
+    {
+     "top": 1607,
+     "h": 406,
+     "tag": "section",
+     "cls": "#instalment-banner ",
+     "title": "",
+     "imgs": 1,
+     "links": 1
+    },
+    {
+     "top": 1637,
+     "h": 371,
+     "tag": "img",
+     "cls": "section-category",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 2043,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-smart-watches section-category pd-btm",
+     "title": "Latest Smart Watches",
+     "imgs": 33,
+     "links": 14
+    },
+    {
+     "top": 2795,
+     "h": 691,
+     "tag": "section",
+     "cls": "#best-seller ",
+     "title": "Best Seller",
+     "imgs": 16,
+     "links": 10
+    },
+    {
+     "top": 3516,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-electric-bikes section-category pd-btm",
+     "title": "Latest Electric Bikes & Motorcycles",
+     "imgs": 12,
+     "links": 14
+    },
+    {
+     "top": 4298,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-personal-cares section-category pd-btm",
+     "title": "Latest Personal Cares",
+     "imgs": 36,
+     "links": 17
+    },
+    {
+     "top": 5080,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-mobiles section-category pd-btm",
+     "title": "Latest Mobiles",
+     "imgs": 36,
+     "links": 14
+    },
+    {
+     "top": 5832,
+     "h": 251,
+     "tag": "section",
+     "cls": "#shopbyPrice shopPrice",
+     "title": "Shop By Price",
+     "imgs": 0,
+     "links": 8
+    },
+    {
+     "top": 6083,
+     "h": 336,
+     "tag": "section",
+     "cls": "#shopbyBrands shopPrice pd-btm show",
+     "title": "Shop By Brand",
+     "imgs": 13,
+     "links": 13
+    },
+    {
+     "top": 6419,
+     "h": 427,
+     "tag": "section",
+     "cls": "#latest-reviews ",
+     "title": "Customer Reviews",
+     "imgs": 190,
+     "links": 0
+    },
+    {
+     "top": 6876,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-air-purifiers section-category pd-btm",
+     "title": "Latest Air Purifiers",
+     "imgs": 15,
+     "links": 14
+    },
+    {
+     "top": 7658,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-bluetooth-speakers section-category pd-btm",
+     "title": "Latest Bluetooth Speakers",
+     "imgs": 29,
+     "links": 14
+    },
+    {
+     "top": 8410,
+     "h": 401,
+     "tag": "section",
+     "cls": "sub-category hide-last-child",
+     "title": "Craziest Deals Of The Year",
+     "imgs": 8,
+     "links": 3
+    },
+    {
+     "top": 8841,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-tablets section-category pd-btm",
+     "title": "Latest Tablets",
+     "imgs": 36,
+     "links": 14
+    },
+    {
+     "top": 9719,
+     "h": 204,
+     "tag": "div",
+     "cls": "section-body bg-purple",
+     "title": "",
+     "imgs": 4,
+     "links": 4
+    },
+    {
+     "top": 9993,
+     "h": 371,
+     "tag": "section",
+     "cls": "#instalment-banner ",
+     "title": "",
+     "imgs": 2,
+     "links": 0
+    },
+    {
+     "top": 10394,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-laptops section-category pd-btm",
+     "title": "Latest Laptops",
+     "imgs": 13,
+     "links": 14
+    },
+    {
+     "top": 11644,
+     "h": 691,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "Top Deals In Samsung",
+     "imgs": 24,
+     "links": 9
+    },
+    {
+     "top": 12365,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-mobile-chargers section-category pd-btm",
+     "title": "Latest Wall Chargers",
+     "imgs": 46,
+     "links": 14
+    },
+    {
+     "top": 13117,
+     "h": 691,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "Lowest Prices Of The Year",
+     "imgs": 19,
+     "links": 10
+    },
+    {
+     "top": 13838,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-trimmers-shaver section-category pd-btm",
+     "title": "Latest Trimmers Shaver",
+     "imgs": 45,
+     "links": 14
+    },
+    {
+     "top": 14590,
+     "h": 529,
+     "tag": "section",
+     "cls": "#reason ",
+     "title": "Reason To Buy",
+     "imgs": 4,
+     "links": 4
+    },
+    {
+     "top": 15119,
+     "h": 691,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "New Arrivals",
+     "imgs": 11,
+     "links": 10
+    },
+    {
+     "top": 15840,
+     "h": 752,
+     "tag": "section",
+     "cls": "#section-power-banks section-category pd-btm",
+     "title": "Latest Power Banks",
+     "imgs": 42,
+     "links": 14
+    },
+    {
+     "top": 16592,
+     "h": 691,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "Top Deals In Xiaomi",
+     "imgs": 23,
+     "links": 10
+    },
+    {
+     "top": 17283,
+     "h": 144,
+     "tag": "section",
+     "cls": "#recommended-section-bar pd-top",
+     "title": "",
+     "imgs": 0,
+     "links": 5
+    },
+    {
+     "top": 17343,
+     "h": 84,
+     "tag": "div",
+     "cls": "section-body",
+     "title": "",
+     "imgs": 0,
+     "links": 5
+    },
+    {
+     "top": 17427,
+     "h": 2431,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "Recommended Products",
+     "imgs": 83,
+     "links": 40
+    },
+    {
+     "top": 19858,
+     "h": 263,
+     "tag": "section",
+     "cls": "#productServices ",
+     "title": "",
+     "imgs": 4,
+     "links": 0
+    },
+    {
+     "top": 19918,
+     "h": 188,
+     "tag": "div",
+     "cls": "section-body",
+     "title": "",
+     "imgs": 4,
+     "links": 0
+    },
+    {
+     "top": 20121,
+     "h": 372,
+     "tag": "footer",
+     "cls": "#footer text-white container-fluid  ",
+     "title": "",
+     "imgs": 8,
+     "links": 17
+    }
+   ],
+   "docHeight": 20494,
+   "domNodes": 7450,
+   "imgCount": 846,
+   "lazyImgs": 256,
+   "bodyTextSample": "Welcome Login / Register Track & Orders Login Track my Order Launch a Complaint CATEGORIES Mobiles Auto Smart Watches Wireless Earbuds Air Purifiers Personal Cares Mobiles Accessories Bluetooth Speakers Power Banks Tablets Laptops TV & Home Appliances Health Cares POPULAR LISTS Best Mobiles Under 10000 Best Mobiles Under 15000 Best Mobiles Under 20000 Best Mobiles Under 30000 Best Mobiles Under 40000 Best Mobiles Under 50000 Best Mobiles Under 60000 Best Mobiles Under 80000 Best Mobiles Under 100000 Best 5G Phones Best Camera Phones Best Selfie Camera Phones Best PUBG Mobiles Most Expensive Ph"
+  },
+  "netTotal": {
+   "reqs": 307,
+   "kb": 39515,
+   "byType": {
+    "Document": 1,
+    "Script": 12,
+    "Stylesheet": 2,
+    "Image": 265,
+    "Font": 3,
+    "Fetch": 11,
+    "XHR": 2,
+    "Other": 2,
+    "Ping": 8
+   },
+   "kbByType": {
+    "Document": 177,
+    "Script": 849,
+    "Stylesheet": 28,
+    "Image": 38292,
+    "Font": 143,
+    "Fetch": 13,
+    "XHR": 4,
+    "Other": 2,
+    "Ping": 8
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "analytics.tiktok.com",
+     8
+    ],
+    [
+     "www.google.com",
+     6
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "analytics.google.com",
+     1
+    ],
+    [
+     "stats.g.doubleclick.net",
+     1
+    ],
+    [
+     "googleads.g.doubleclick.net",
+     1
+    ],
+    [
+     "ad.doubleclick.net",
+     1
+    ],
+    [
+     "www.facebook.com",
+     1
+    ],
+    [
+     "analytics-ipv6.tiktokw.us",
+     1
+    ]
+   ]
+  }
+ },
+ "mobile": {
+  "label": "home-mobile",
+  "url": "https://priceoye.pk/",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "no-cache, private",
+   "cf-cache-status": "DYNAMIC",
+   "cf-ray": "a65c28009888c364-ORD",
+   "content-encoding": "br",
+   "server": "cloudflare",
+   "set-cookie": "AWSALB,AWSALBCORS,XSRF-TOKEN,po_session,__uid,po_cart,__eid",
+   "strict-transport-security": "max-age=31536000; includeSubDomains, max-age=31536000; includeSubDomains",
+   "via": "1.1 3844356caf3306613c6a0113738a4fd0.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "eq8XaX1YFrsGQ_eR7sS4KM_vECGvDuB8ScjXYAPFZ9VzY2wivF96mA==",
+   "x-amz-cf-pop": "ORD56-P11",
+   "x-cache": "Miss from cloudfront",
+   "x-frame-options": "SAMEORIGIN, SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 4141,
+  "finalUrl": "https://priceoye.pk/",
+  "perf": {
+   "ttfb": 441,
+   "dcl": 1880,
+   "load": 4138,
+   "fcp": 712,
+   "lcp": 884,
+   "lcpEl": "SECTION.section-category pd-btm",
+   "cls": 0,
+   "htmlTransfer": 178870,
+   "htmlDecoded": 1362548,
+   "resByInitiator": {
+    "link": 4,
+    "script": 12,
+    "img": 185,
+    "fetch": 10,
+    "css": 31,
+    "xmlhttprequest": 2,
+    "beacon": 6
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 294,
+   "kb": 38898
+  },
+  "shot": "priceoye-home-mobile.png",
+  "aboveFold": "Login Track my Order Launch a Complaint CATEGORIES Mobiles Auto Smart Watches Wireless Earbuds Air Purifiers Personal Cares Mobiles Accessories Bluetooth Speakers Power Banks Tablets Laptops TV & Home Appliances Health Cares POPULAR LISTS Best Mobiles Under 10000 Best Mobiles Under 15000 Best Mobiles Under 20000 Best Mobiles Under 30000 Best Mobiles Under 40000 Best Mobiles Under 50000 Best Mobile",
+  "analysis": {
+   "title": "Lowest Mobile Price In Pakistan - Priceoye",
+   "url": "https://priceoye.pk/",
+   "lang": "en",
+   "dir": "ltr",
+   "tech": [
+    "Vue",
+    "GTM dataLayer",
+    "gtag (GA4)",
+    "Meta Pixel",
+    "TikTok Pixel",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "static.priceoye.pk",
+     4
+    ],
+    [
+     "analytics.tiktok.com",
+     3
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "googleads.g.doubleclick.net",
+     1
+    ]
+   ],
+   "meta": {
+    "theme-color": "#5aa6dc",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "description": "Priceoye is Pakistan's No.1 marketplace for buying original mobile phones and electronics. Priceoye is Pakistan's most trusted online store and offers the lowes",
+    "og:site_name": "Priceoye"
+   },
+   "ldjson": [
+    "WebSite"
+   ],
+   "preconnect": [
+    "static.priceoye.pk",
+    "static.priceoye.pk",
+    "images.priceoye.pk",
+    "images.priceoye.pk",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+   ],
+   "preload": [],
+   "fonts": [
+    [
+     "Amazon Ember",
+     20500
+    ]
+   ],
+   "loadedFonts": [
+    "Amazon Ember 400",
+    "Amazon Ember 600"
+   ],
+   "textColors": [
+    [
+     "rgb(15, 17, 17)",
+     11280
+    ],
+    [
+     "rgb(86, 89, 89)",
+     4929
+    ],
+    [
+     "rgb(11, 123, 60)",
+     1681
+    ],
+    [
+     "rgb(0, 0, 0)",
+     1196
+    ],
+    [
+     "rgb(255, 255, 255)",
+     566
+    ],
+    [
+     "rgb(72, 175, 255)",
+     361
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     1174
+    ],
+    [
+     "rgb(72, 175, 255)",
+     65
+    ],
+    [
+     "rgb(251, 247, 235)",
+     43
+    ],
+    [
+     "rgba(72, 175, 255, 0.9)",
+     24
+    ],
+    [
+     "rgb(240, 250, 247)",
+     22
+    ],
+    [
+     "rgb(250, 250, 250)",
+     7
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Login",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(72, 175, 255)",
+     "radius": "8px",
+     "h": 38,
+     "fw": "600",
+     "border": "1px rgb(255, 255, 255)"
+    },
+    {
+     "t": "View All",
+     "bg": "rgb(250, 250, 250)",
+     "c": "rgb(15, 17, 17)",
+     "radius": "8px",
+     "h": 39,
+     "fw": "600",
+     "border": "1px rgb(193, 189, 189)"
+    },
+    {
+     "t": "Sign in",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(72, 175, 255)",
+     "radius": "8px",
+     "h": 41,
+     "fw": "600",
+     "border": "1px rgb(255, 255, 255)"
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "Search for Anker Charger",
+     "name": "q",
+     "w": 265,
+     "h": 40,
+     "top": 9,
+     "hasForm": true,
+     "selects": [],
+     "radius": "8px",
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(72, 175, 255)",
+     "autocomplete": null,
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "WelcomeLogin / Register",
+    "Track &Orders"
+   ],
+   "sections": [
+    {
+     "top": 57,
+     "h": 18367,
+     "tag": "div",
+     "cls": "loader",
+     "title": "Latest Wireless Earbuds",
+     "imgs": 817,
+     "links": 338
+    },
+    {
+     "top": 307,
+     "h": 95,
+     "tag": "section",
+     "cls": "#static-banner ",
+     "title": "",
+     "imgs": 2,
+     "links": 1
+    },
+    {
+     "top": 422,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-wireless-earbuds section-category pd-btm",
+     "title": "Latest Wireless Earbuds",
+     "imgs": 35,
+     "links": 14
+    },
+    {
+     "top": 1055,
+     "h": 170,
+     "tag": "section",
+     "cls": "#instalment-banner ",
+     "title": "",
+     "imgs": 1,
+     "links": 1
+    },
+    {
+     "top": 1075,
+     "h": 146,
+     "tag": "img",
+     "cls": "section-category",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    },
+    {
+     "top": 1245,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-smart-watches section-category pd-btm",
+     "title": "Latest Smart Watches",
+     "imgs": 33,
+     "links": 14
+    },
+    {
+     "top": 1877,
+     "h": 914,
+     "tag": "section",
+     "cls": "#best-seller ",
+     "title": "Best Seller",
+     "imgs": 16,
+     "links": 10
+    },
+    {
+     "top": 2811,
+     "h": 657,
+     "tag": "section",
+     "cls": "#section-electric-bikes section-category pd-btm",
+     "title": "Latest Electric Bikes & Motorcycles",
+     "imgs": 12,
+     "links": 14
+    },
+    {
+     "top": 3487,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-personal-cares section-category pd-btm",
+     "title": "Latest Personal Cares",
+     "imgs": 36,
+     "links": 17
+    },
+    {
+     "top": 4140,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-mobiles section-category pd-btm",
+     "title": "Latest Mobiles",
+     "imgs": 36,
+     "links": 14
+    },
+    {
+     "top": 4772,
+     "h": 289,
+     "tag": "section",
+     "cls": "#shopbyPrice shopPrice",
+     "title": "Shop By Price",
+     "imgs": 0,
+     "links": 8
+    },
+    {
+     "top": 5061,
+     "h": 219,
+     "tag": "section",
+     "cls": "#shopbyBrands shopPrice pd-btm show",
+     "title": "Shop By Brand",
+     "imgs": 13,
+     "links": 13
+    },
+    {
+     "top": 5281,
+     "h": 386,
+     "tag": "section",
+     "cls": "#latest-reviews ",
+     "title": "Customer Reviews",
+     "imgs": 190,
+     "links": 0
+    },
+    {
+     "top": 5686,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-air-purifiers section-category pd-btm",
+     "title": "Latest Air Purifiers",
+     "imgs": 15,
+     "links": 14
+    },
+    {
+     "top": 6339,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-bluetooth-speakers section-category pd-btm",
+     "title": "Latest Bluetooth Speakers",
+     "imgs": 29,
+     "links": 14
+    },
+    {
+     "top": 6971,
+     "h": 276,
+     "tag": "section",
+     "cls": "sub-category hide-last-child",
+     "title": "Craziest Deals Of The Year",
+     "imgs": 8,
+     "links": 3
+    },
+    {
+     "top": 7267,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-tablets section-category pd-btm",
+     "title": "Latest Tablets",
+     "imgs": 36,
+     "links": 14
+    },
+    {
+     "top": 7984,
+     "h": 301,
+     "tag": "div",
+     "cls": "section-body bg-purple",
+     "title": "",
+     "imgs": 4,
+     "links": 4
+    },
+    {
+     "top": 8315,
+     "h": 146,
+     "tag": "section",
+     "cls": "#instalment-banner ",
+     "title": "",
+     "imgs": 2,
+     "links": 0
+    },
+    {
+     "top": 8481,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-laptops section-category pd-btm",
+     "title": "Latest Laptops",
+     "imgs": 13,
+     "links": 14
+    },
+    {
+     "top": 9566,
+     "h": 676,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "Top Deals In Samsung",
+     "imgs": 24,
+     "links": 9
+    },
+    {
+     "top": 10262,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-mobile-chargers section-category pd-btm",
+     "title": "Latest Wall Chargers",
+     "imgs": 34,
+     "links": 14
+    },
+    {
+     "top": 10894,
+     "h": 876,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "Lowest Prices Of The Year",
+     "imgs": 19,
+     "links": 10
+    },
+    {
+     "top": 11791,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-trimmers-shaver section-category pd-btm",
+     "title": "Latest Trimmers Shaver",
+     "imgs": 45,
+     "links": 14
+    },
+    {
+     "top": 12423,
+     "h": 495,
+     "tag": "section",
+     "cls": "#reason ",
+     "title": "Reason To Buy",
+     "imgs": 4,
+     "links": 4
+    },
+    {
+     "top": 12918,
+     "h": 876,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "New Arrivals",
+     "imgs": 11,
+     "links": 10
+    },
+    {
+     "top": 13814,
+     "h": 632,
+     "tag": "section",
+     "cls": "#section-power-banks section-category pd-btm",
+     "title": "Latest Power Banks",
+     "imgs": 42,
+     "links": 14
+    },
+    {
+     "top": 14446,
+     "h": 876,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "Top Deals In Xiaomi",
+     "imgs": 23,
+     "links": 10
+    },
+    {
+     "top": 15323,
+     "h": 86,
+     "tag": "section",
+     "cls": "#recommended-section-bar pd-top",
+     "title": "",
+     "imgs": 0,
+     "links": 5
+    },
+    {
+     "top": 15409,
+     "h": 2676,
+     "tag": "section",
+     "cls": "sub-category",
+     "title": "Recommended Products",
+     "imgs": 83,
+     "links": 40
+    },
+    {
+     "top": 18085,
+     "h": 207,
+     "tag": "section",
+     "cls": "#productServices ",
+     "title": "",
+     "imgs": 4,
+     "links": 0
+    },
+    {
+     "top": 18125,
+     "h": 152,
+     "tag": "div",
+     "cls": "section-body",
+     "title": "",
+     "imgs": 4,
+     "links": 0
+    },
+    {
+     "top": 18424,
+     "h": 508,
+     "tag": "footer",
+     "cls": "#footer text-white container-fluid  ",
+     "title": "",
+     "imgs": 8,
+     "links": 17
+    }
+   ],
+   "docHeight": 18932,
+   "domNodes": 7438,
+   "imgCount": 834,
+   "lazyImgs": 256,
+   "bodyTextSample": "Login Track my Order Launch a Complaint CATEGORIES Mobiles Auto Smart Watches Wireless Earbuds Air Purifiers Personal Cares Mobiles Accessories Bluetooth Speakers Power Banks Tablets Laptops TV & Home Appliances Health Cares POPULAR LISTS Best Mobiles Under 10000 Best Mobiles Under 15000 Best Mobiles Under 20000 Best Mobiles Under 30000 Best Mobiles Under 40000 Best Mobiles Under 50000 Best Mobiles Under 60000 Best Mobiles Under 80000 Best Mobiles Under 100000 Best 5G Phones Best Camera Phones Best Selfie Camera Phones Best PUBG Mobiles Most Expensive Phones Top 10 Fast Charging Mobiles Best M"
+  },
+  "netTotal": {
+   "reqs": 310,
+   "kb": 39808,
+   "byType": {
+    "Document": 1,
+    "Stylesheet": 2,
+    "Script": 13,
+    "Image": 268,
+    "Font": 2,
+    "XHR": 2,
+    "Other": 2,
+    "Fetch": 11,
+    "Ping": 8
+   },
+   "kbByType": {
+    "Document": 177,
+    "Stylesheet": 28,
+    "Script": 856,
+    "Image": 38579,
+    "Font": 142,
+    "XHR": 4,
+    "Other": 2,
+    "Fetch": 13,
+    "Ping": 8
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "analytics.tiktok.com",
+     8
+    ],
+    [
+     "www.google.com",
+     6
+    ],
+    [
+     "connect.facebook.net",
+     3
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "analytics.google.com",
+     1
+    ],
+    [
+     "stats.g.doubleclick.net",
+     1
+    ],
+    [
+     "googleads.g.doubleclick.net",
+     1
+    ],
+    [
+     "ad.doubleclick.net",
+     1
+    ],
+    [
+     "www.facebook.com",
+     1
+    ],
+    [
+     "analytics-ipv6.tiktokw.us",
+     1
+    ]
+   ]
+  }
+ },
+ "candidates": {
+  "cat": [
+   "https://priceoye.pk/mobiles",
+   "https://priceoye.pk/smart-watches",
+   "https://priceoye.pk/wireless-earbuds",
+   "https://priceoye.pk/tablets",
+   "https://priceoye.pk/laptops"
+  ],
+  "prod": [
+   "https://priceoye.pk/mobiles/pricelist/best-mobiles-under-10000",
+   "https://priceoye.pk/mobiles/pricelist/best-mobiles-under-15000",
+   "https://priceoye.pk/mobiles/pricelist/best-mobiles-under-20000",
+   "https://priceoye.pk/mobiles/pricelist/best-mobiles-under-30000",
+   "https://priceoye.pk/mobiles/pricelist/best-mobiles-under-40000",
+   "https://priceoye.pk/mobiles/pricelist/best-mobiles-under-50000",
+   "https://priceoye.pk/mobiles/pricelist/best-mobiles-under-60000",
+   "https://priceoye.pk/mobiles/pricelist/best-mobiles-under-80000"
+  ]
+ },
+ "category": {
+  "label": "category",
+  "url": "https://priceoye.pk/mobiles",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "no-cache, private",
+   "cf-cache-status": "DYNAMIC",
+   "cf-ray": "a65c286d0b2ecdc7-ORD",
+   "content-encoding": "br",
+   "server": "cloudflare",
+   "set-cookie": "AWSALB,AWSALBCORS,XSRF-TOKEN,po_session,__uid,po_cart,__eid",
+   "strict-transport-security": "max-age=31536000; includeSubDomains, max-age=31536000; includeSubDomains",
+   "via": "1.1 c563ce9f664f2aca4e854377b9ddc756.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "jm6d4J-2JHwVajFmWjFFvB1AsFpwDZNCLiZBBuronyqPV4W-Q-Bkdw==",
+   "x-amz-cf-pop": "ORD56-P11",
+   "x-cache": "Miss from cloudfront",
+   "x-frame-options": "SAMEORIGIN, SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 2020,
+  "finalUrl": "https://priceoye.pk/mobiles",
+  "perf": {
+   "ttfb": 406,
+   "dcl": 896,
+   "load": 2017,
+   "fcp": 640,
+   "lcp": 696,
+   "lcpEl": "IMG.main-product-img",
+   "cls": 0.197,
+   "htmlTransfer": 105709,
+   "htmlDecoded": 873111,
+   "resByInitiator": {
+    "link": 4,
+    "script": 12,
+    "img": 80,
+    "fetch": 9,
+    "css": 16,
+    "beacon": 6,
+    "xmlhttprequest": 2
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 132,
+   "kb": 1766
+  },
+  "shot": "priceoye-category-desktop.png",
+  "aboveFold": "Welcome Login / Register Track & Orders Login Track my Order Launch a Complaint CATEGORIES Mobiles Auto Smart Watches Wireless Earbuds Air Purifiers Personal Cares Mobiles Accessories Bluetooth Speakers Power Banks Tablets Laptops TV & Home Appliances Health Cares POPULAR LISTS Best Mobiles Under 10000 Best Mobiles Under 15000 Best Mobiles Under 20000 Best Mobiles Under 30000 Best Mobiles Under 40",
+  "analysis": {
+   "title": "Find the Latest Mobile Prices in Pakistan | Priceoye",
+   "url": "https://priceoye.pk/mobiles",
+   "lang": "en",
+   "dir": "ltr",
+   "tech": [
+    "Vue",
+    "GTM dataLayer",
+    "gtag (GA4)",
+    "Meta Pixel",
+    "TikTok Pixel",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "static.priceoye.pk",
+     4
+    ],
+    [
+     "analytics.tiktok.com",
+     3
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "googleads.g.doubleclick.net",
+     1
+    ]
+   ],
+   "meta": {
+    "theme-color": "#5aa6dc",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "description": "If you're looking for smartphones from popular brands such as Samsung, Techno, Apple, Realme, and Huawei, then Priceoye is the way to go. Offering the lowest mo",
+    "og:site_name": "Priceoye"
+   },
+   "ldjson": [
+    "WebSite"
+   ],
+   "preconnect": [
+    "static.priceoye.pk",
+    "static.priceoye.pk",
+    "images.priceoye.pk",
+    "images.priceoye.pk",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+   ],
+   "preload": [],
+   "fonts": [
+    [
+     "Amazon Ember",
+     3796
+    ]
+   ],
+   "loadedFonts": [
+    "Amazon Ember 400",
+    "Amazon Ember 500",
+    "Amazon Ember 600",
+    "swiper-icons 400"
+   ],
+   "textColors": [
+    [
+     "rgb(15, 17, 17)",
+     1478
+    ],
+    [
+     "rgb(255, 255, 255)",
+     1164
+    ],
+    [
+     "rgb(96, 96, 96)",
+     680
+    ],
+    [
+     "rgb(0, 0, 0)",
+     237
+    ],
+    [
+     "rgb(11, 123, 60)",
+     183
+    ],
+    [
+     "rgb(128, 128, 128)",
+     49
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     2831
+    ],
+    [
+     "rgb(244, 243, 248)",
+     325
+    ],
+    [
+     "rgb(72, 175, 255)",
+     232
+    ],
+    [
+     "rgb(249, 3, 144)",
+     80
+    ],
+    [
+     "rgb(251, 247, 235)",
+     51
+    ],
+    [
+     "rgb(240, 250, 247)",
+     36
+    ],
+    [
+     "rgb(251, 133, 0)",
+     4
+    ],
+    [
+     "rgb(255, 145, 22)",
+     4
+    ],
+    [
+     "rgb(255, 157, 47)",
+     4
+    ],
+    [
+     "rgb(109, 193, 56)",
+     4
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Login",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(72, 175, 255)",
+     "radius": "8px",
+     "h": 38,
+     "fw": "600",
+     "border": "1px rgb(255, 255, 255)"
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "Search for ",
+     "name": "q",
+     "w": 640,
+     "h": 52,
+     "top": 10,
+     "hasForm": true,
+     "selects": [],
+     "radius": "8px",
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(72, 175, 255)",
+     "autocomplete": null,
+     "camera": false
+    },
+    {
+     "placeholder": "Add Mobiles",
+     "name": "q",
+     "w": 480,
+     "h": 38,
+     "top": 4298,
+     "hasForm": true,
+     "selects": [],
+     "radius": "4px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "rgb(209, 209, 209) rgb(209, 209, 209) rgb(209, 209, 209) rgb(214, 214, 214)",
+     "autocomplete": null,
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "Welcome Login / Register",
+    "Track & Orders"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 72,
+     "tag": "header",
+     "cls": "#header-mobile container-fluid ",
+     "title": "",
+     "imgs": 5,
+     "links": 6
+    },
+    {
+     "top": 72,
+     "h": 4536,
+     "tag": "div",
+     "cls": "#content ",
+     "title": "Buy Mobile Phones In Pakistan 2026",
+     "imgs": 161,
+     "links": 60
+    },
+    {
+     "top": 4196,
+     "h": 412,
+     "tag": "div",
+     "cls": "section container",
+     "title": "Mobiles Finder",
+     "imgs": 9,
+     "links": 8
+    },
+    {
+     "top": 4668,
+     "h": 372,
+     "tag": "footer",
+     "cls": "#footer text-white container-fluid  ",
+     "title": "",
+     "imgs": 8,
+     "links": 17
+    },
+    {
+     "top": 5040,
+     "h": 136,
+     "tag": "div",
+     "cls": "#footer-description text-white ",
+     "title": "",
+     "imgs": 0,
+     "links": 0
+    }
+   ],
+   "docHeight": 5176,
+   "domNodes": 2130,
+   "imgCount": 178,
+   "lazyImgs": 16,
+   "bodyTextSample": "Welcome Login / Register Track & Orders Login Track my Order Launch a Complaint CATEGORIES Mobiles Auto Smart Watches Wireless Earbuds Air Purifiers Personal Cares Mobiles Accessories Bluetooth Speakers Power Banks Tablets Laptops TV & Home Appliances Health Cares POPULAR LISTS Best Mobiles Under 10000 Best Mobiles Under 15000 Best Mobiles Under 20000 Best Mobiles Under 30000 Best Mobiles Under 40000 Best Mobiles Under 50000 Best Mobiles Under 60000 Best Mobiles Under 80000 Best Mobiles Under 100000 Best 5G Phones Best Camera Phones Best Selfie Camera Phones Best PUBG Mobiles Most Expensive Ph"
+  },
+  "netTotal": {
+   "reqs": 132,
+   "kb": 1766,
+   "byType": {
+    "Stylesheet": 2,
+    "Document": 1,
+    "Script": 12,
+    "Image": 93,
+    "Font": 4,
+    "Ping": 6,
+    "Fetch": 9,
+    "XHR": 2,
+    "Other": 2
+   },
+   "kbByType": {
+    "Stylesheet": 23,
+    "Document": 106,
+    "Script": 858,
+    "Image": 536,
+    "Font": 206,
+    "Ping": 6,
+    "Fetch": 8,
+    "XHR": 4,
+    "Other": 19
+   },
+   "failed": 0,
+   "thirdPartyHosts": [
+    [
+     "analytics.tiktok.com",
+     6
+    ],
+    [
+     "www.google.com",
+     6
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "analytics.google.com",
+     1
+    ],
+    [
+     "stats.g.doubleclick.net",
+     1
+    ],
+    [
+     "googleads.g.doubleclick.net",
+     1
+    ],
+    [
+     "ad.doubleclick.net",
+     1
+    ],
+    [
+     "www.facebook.com",
+     1
+    ],
+    [
+     "analytics-ipv6.tiktokw.us",
+     1
+    ]
+   ]
+  }
+ },
+ "product": {
+  "label": "product",
+  "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a16",
+  "ok": true,
+  "status": 200,
+  "headers": {
+   "cache-control": "no-cache, private",
+   "cf-cache-status": "DYNAMIC",
+   "cf-ray": "a65c30b64f39ef0e-ORD",
+   "content-encoding": "br",
+   "server": "cloudflare",
+   "set-cookie": "AWSALB,AWSALBCORS,XSRF-TOKEN,po_session,__uid,po_cart,__eid",
+   "strict-transport-security": "max-age=31536000; includeSubDomains, max-age=31536000; includeSubDomains",
+   "via": "1.1 dafaeef82c767ffd7ddf7e7721e7657e.cloudfront.net (CloudFront)",
+   "x-amz-cf-id": "mEFyW1HnrGGOKkjC8l28EDDz4lG6pTFOwMI8CCPwVJh3qCUcx-Q7gA==",
+   "x-amz-cf-pop": "ORD56-P11",
+   "x-cache": "Miss from cloudfront",
+   "x-frame-options": "SAMEORIGIN, SAMEORIGIN",
+   "x-xss-protection": "1; mode=block"
+  },
+  "wallLoadMs": 1645,
+  "finalUrl": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a16",
+  "perf": {
+   "ttfb": 394,
+   "dcl": 1002,
+   "load": 1638,
+   "fcp": 664,
+   "lcp": 664,
+   "lcpEl": "IMG.main-product-img",
+   "cls": 0,
+   "htmlTransfer": 29434,
+   "htmlDecoded": 152752,
+   "resByInitiator": {
+    "link": 5,
+    "script": 13,
+    "img": 45,
+    "fetch": 13,
+    "css": 15,
+    "beacon": 8,
+    "xmlhttprequest": 2
+   },
+   "protocol": "http/1.1"
+  },
+  "netAtLoad": {
+   "reqs": 103,
+   "kb": 1323
+  },
+  "shot": "priceoye-product-desktop.png",
+  "aboveFold": "Welcome Login / Register Track & Orders Login Track my Order Launch a Complaint CATEGORIES Mobiles Auto Smart Watches Wireless Earbuds Air Purifiers Personal Cares Mobiles Accessories Bluetooth Speakers Power Banks Tablets Laptops TV & Home Appliances Health Cares POPULAR LISTS Best Mobiles Under 10000 Best Mobiles Under 15000 Best Mobiles Under 20000 Best Mobiles Under 30000 Best Mobiles Under 40",
+  "analysis": {
+   "title": "Samsung Galaxy A16 Price in Pakistan 2026 | Priceoye",
+   "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a16",
+   "lang": "en",
+   "dir": "ltr",
+   "tech": [
+    "Vue",
+    "Webpack",
+    "GTM dataLayer",
+    "gtag (GA4)",
+    "Meta Pixel",
+    "TikTok Pixel",
+    "Web app manifest"
+   ],
+   "scriptHosts": [
+    [
+     "static.priceoye.pk",
+     4
+    ],
+    [
+     "analytics.tiktok.com",
+     3
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "googleads.g.doubleclick.net",
+     2
+    ]
+   ],
+   "meta": {
+    "theme-color": "#5aa6dc",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "description": "Buy Samsung Galaxy A16 at the lowest price in Pakistan of Rs. 46,999/-. Check Prices from all online stores in Pakistan, Compare specs, features & set price ale",
+    "og:site_name": "Priceoye"
+   },
+   "ldjson": [
+    "WebSite",
+    "BreadcrumbList",
+    "Product"
+   ],
+   "preconnect": [
+    "static.priceoye.pk",
+    "static.priceoye.pk",
+    "images.priceoye.pk",
+    "images.priceoye.pk",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+   ],
+   "preload": [
+    "image:samsung-galaxy-a16-pakistan-priceoye-t80"
+   ],
+   "fonts": [
+    [
+     "Amazon Ember",
+     1718
+    ]
+   ],
+   "loadedFonts": [
+    "Amazon Ember 400",
+    "Amazon Ember 600"
+   ],
+   "textColors": [
+    [
+     "rgb(15, 17, 17)",
+     807
+    ],
+    [
+     "rgb(96, 96, 96)",
+     360
+    ],
+    [
+     "rgb(255, 255, 255)",
+     287
+    ],
+    [
+     "rgba(7, 18, 27, 0.6)",
+     96
+    ],
+    [
+     "rgb(144, 144, 144)",
+     59
+    ],
+    [
+     "rgb(11, 123, 60)",
+     42
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     2413
+    ],
+    [
+     "rgb(72, 175, 255)",
+     1224
+    ],
+    [
+     "rgb(240, 250, 247)",
+     10
+    ],
+    [
+     "rgb(251, 247, 235)",
+     6
+    ],
+    [
+     "rgb(248, 110, 62)",
+     2
+    ],
+    [
+     "rgb(144, 144, 144)",
+     1
+    ]
+   ],
+   "ctas": [
+    {
+     "t": "Login",
+     "bg": "rgb(255, 255, 255)",
+     "c": "rgb(72, 175, 255)",
+     "radius": "8px",
+     "h": 38,
+     "fw": "600",
+     "border": "1px rgb(255, 255, 255)"
+    },
+    {
+     "t": "Compare",
+     "bg": "rgb(72, 175, 255)",
+     "c": "rgb(15, 17, 17)",
+     "radius": "8px",
+     "h": 41,
+     "fw": "600",
+     "border": "1px rgb(72, 175, 255)"
+    },
+    {
+     "t": "Compare",
+     "bg": "rgb(72, 175, 255)",
+     "c": "rgb(15, 17, 17)",
+     "radius": "8px",
+     "h": 39,
+     "fw": "600",
+     "border": "1px rgb(72, 175, 255)"
+    }
+   ],
+   "search": [
+    {
+     "placeholder": "Search for Zero",
+     "name": "q",
+     "w": 640,
+     "h": 52,
+     "top": 10,
+     "hasForm": true,
+     "selects": [],
+     "radius": "8px",
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(72, 175, 255)",
+     "autocomplete": null,
+     "camera": false
+    }
+   ],
+   "navLinks": [
+    "Welcome Login / Register",
+    "Track & Orders"
+   ],
+   "sections": [
+    {
+     "top": 0,
+     "h": 72,
+     "tag": "header",
+     "cls": "#header-mobile container-fluid ",
+     "title": "",
+     "imgs": 5,
+     "links": 6
+    },
+    {
+     "top": 72,
+     "h": 2449,
+     "tag": "div",
+     "cls": "loader",
+     "title": "Samsung Galaxy A16",
+     "imgs": 29,
+     "links": 15
+    },
+    {
+     "top": 674,
+     "h": 175,
+     "tag": "section",
+     "cls": "#services section-body services-info margin-top product-section produc",
+     "title": "",
+     "imgs": 4,
+     "links": 0
+    },
+    {
+     "top": 864,
+     "h": 376,
+     "tag": "div",
+     "cls": "#SimilarProduct similar-product product-section product-section",
+     "title": "Similar Mobiles To Samsung Galaxy A16 These are some mobiles",
+     "imgs": 4,
+     "links": 5
+    },
+    {
+     "top": 979,
+     "h": 261,
+     "tag": "div",
+     "cls": "section-body",
+     "title": "Samsung Galaxy A17",
+     "imgs": 4,
+     "links": 4
+    },
+    {
+     "top": 1240,
+     "h": 380,
+     "tag": "div",
+     "cls": "#section-gotogether-product product-section",
+     "title": "Products That Go Together",
+     "imgs": 4,
+     "links": 4
+    },
+    {
+     "top": 1336,
+     "h": 284,
+     "tag": "div",
+     "cls": "section-body",
+     "title": "Philips BRT398 Series 2000 Bikini Styler",
+     "imgs": 4,
+     "links": 4
+    },
+    {
+     "top": 2521,
+     "h": 372,
+     "tag": "footer",
+     "cls": "#footer text-white container-fluid  sticky-bar  ",
+     "title": "",
+     "imgs": 8,
+     "links": 17
+    }
+   ],
+   "docHeight": 2893,
+   "domNodes": 1100,
+   "imgCount": 49,
+   "lazyImgs": 12,
+   "bodyTextSample": "Welcome Login / Register Track & Orders Login Track my Order Launch a Complaint CATEGORIES Mobiles Auto Smart Watches Wireless Earbuds Air Purifiers Personal Cares Mobiles Accessories Bluetooth Speakers Power Banks Tablets Laptops TV & Home Appliances Health Cares POPULAR LISTS Best Mobiles Under 10000 Best Mobiles Under 15000 Best Mobiles Under 20000 Best Mobiles Under 30000 Best Mobiles Under 40000 Best Mobiles Under 50000 Best Mobiles Under 60000 Best Mobiles Under 80000 Best Mobiles Under 100000 Best 5G Phones Best Camera Phones Best Selfie Camera Phones Best PUBG Mobiles Most Expensive Ph"
+  },
+  "netTotal": {
+   "reqs": 103,
+   "kb": 1323,
+   "byType": {
+    "Document": 1,
+    "Stylesheet": 2,
+    "Image": 59,
+    "Script": 13,
+    "Font": 2,
+    "Ping": 8,
+    "Other": 2,
+    "Fetch": 13,
+    "XHR": 2
+   },
+   "kbByType": {
+    "Document": 31,
+    "Stylesheet": 35,
+    "Image": 161,
+    "Script": 911,
+    "Font": 142,
+    "Ping": 8,
+    "Other": 19,
+    "Fetch": 11,
+    "XHR": 4
+   },
+   "failed": 0,
+   "biggest": [
+    [
+     197,
+     "https://www.googletagmanager.com/gtag/js?id=G-L7EN9V4W2X [application/javascript]"
+    ],
+    [
+     169,
+     "https://static.priceoye.pk/js/app-client.min.js?id=2dc39af4a5daa8e2b89017c210b3fb10 [application/javascript]"
+    ],
+    [
+     148,
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TBVQKVT [application/javascript]"
+    ],
+    [
+     123,
+     "https://connect.facebook.net/signals/config/1146551214285965?v=2.9.442&r=stable&domain=priceoye.pk&hme=c97a47f1e76c62dde8dda24b5deedf53964e725149daf3171ca373767"
+    ],
+    [
+     118,
+     "https://analytics.tiktok.com/i18n/pixel/static/main.MWVlZWIzOGEzMQ.js [application/javascript]"
+    ],
+    [
+     100,
+     "https://connect.facebook.net/en_US/fbevents.js [application/x-javascript]"
+    ],
+    [
+     72,
+     "https://static.priceoye.pk/fonts/Amazon%20Ember.woff2 [font/woff2]"
+    ],
+    [
+     70,
+     "https://static.priceoye.pk/fonts/Amazon%20Ember%20Bold.woff2 [font/woff2]"
+    ],
+    [
+     37,
+     "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js [application/javascript]"
+    ],
+    [
+     31,
+     "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a16 [text/html]"
+    ]
+   ],
+   "thirdPartyHosts": [
+    [
+     "www.google.com",
+     9
+    ],
+    [
+     "analytics.tiktok.com",
+     7
+    ],
+    [
+     "www.googletagmanager.com",
+     2
+    ],
+    [
+     "connect.facebook.net",
+     2
+    ],
+    [
+     "analytics.google.com",
+     2
+    ],
+    [
+     "googleads.g.doubleclick.net",
+     2
+    ],
+    [
+     "www.facebook.com",
+     2
+    ],
+    [
+     "stats.g.doubleclick.net",
+     1
+    ],
+    [
+     "ad.doubleclick.net",
+     1
+    ],
+    [
+     "analytics-ipv6.tiktokw.us",
+     1
+    ]
+   ]
+  }
+ }
+}

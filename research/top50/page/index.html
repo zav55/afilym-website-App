@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EFILYM Top 50 Stores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a research reference the EFILYM team will build from
+   IDEA EFILYM's own store catalogue: brand orange, black and white, the same type as the shop
+   PICTURE the feature-adoption chart measured across 36 live sites, then 50 screenshot cards
+   COLOUR black band, white panels, orange #ff6a00 leads, red-orange #ee3a1c accent
+   TYPE Archivo 800 display + Inter text
+   LAYOUT title and key figures across the top, chart full width beneath; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f3f3f3);--mut:light-dark(#5b5b5b,#a9a9a9);--line:light-dark(#e6e6e6,#2a2a2a);--card:light-dark(#ffffff,#161616);--soft:light-dark(#fff4ec,#22170f);--or:#ff6a00;--rd:#ee3a1c;--blk:#111111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:800;text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin-bottom:8px;text-wrap:balance}
+h3{font-size:19px;font-weight:700}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--blk);color:#fff}
+.brand{display:flex;align-items:center;gap:10px;font:800 18px Archivo,sans-serif;margin-bottom:28px}
+.logo{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--or),var(--rd));display:grid;place-items:center;color:#fff;font-size:20px}
+.lede{color:#d6d6d6;max-width:64ch;margin:14px 0 0;font-size:17px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:#2b2b2b;border:1px solid #2b2b2b;border-radius:14px;overflow:hidden;margin-top:28px}
+.kpi{background:#161616;padding:16px}
+.kpi b{display:block;font:800 clamp(28px,3.4vw,40px) Archivo,sans-serif;color:var(--or);line-height:1}
+.kpi span{font-size:14px;color:#cfcfcf}
+.chart{background:#161616;border-radius:16px;padding:22px;margin-top:22px}
+.chart h3{color:#fff;margin-bottom:4px}
+.chart p{margin:0 0 16px;color:#bdbdbd;font-size:14px}
+.bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 36px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.2em;align-items:center;gap:10px;font-size:14px;color:#eee}
+.bar i{display:block;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--or),var(--rd))}
+.bar em{font-style:normal;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:#fff}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto;display:flex;gap:6px;padding:10px max(5vw,16px);scrollbar-width:none}
+.scroll a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:99px;border:1px solid var(--line)}
+.scroll a:hover,.scroll a:focus-visible{border-color:var(--or);color:var(--or);outline:none}
+@media(max-width:900px){.nav{position:static}}
+.intro{color:var(--mut);max-width:70ch;margin:0 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.chip{font:600 14px Inter,sans-serif;padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:44px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.shot{aspect-ratio:16/10;background:var(--soft);display:grid;place-items:center;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot .ph{font:800 44px Archivo,sans-serif;color:var(--or)}
+.shot small{display:block;font-size:13px;color:var(--mut);text-align:center;padding:0 16px}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ct{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.ct a{font-size:13px;color:var(--or);font-weight:600;text-decoration:none;white-space:nowrap}
+.ct a:hover{text-decoration:underline}
+.meta{font-size:13px;color:var(--mut)}
+.cb p{margin:0;font-size:14.5px}
+.avoid{color:var(--rd)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto;padding-top:4px}
+.tag{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--soft);white-space:nowrap}
+details.more{font-size:13px;color:var(--mut)}
+details.more summary{cursor:pointer;color:var(--ink);font-weight:600;padding:4px 0}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin-bottom:22px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600;background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ph1,.ph2,.ph3{font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.ph1{background:var(--or);color:#fff}.ph2{background:var(--ink);color:var(--bg)}.ph3{border:1px solid var(--line);color:var(--mut)}
+.grp{font:700 19px Archivo,sans-serif;margin:26px 0 10px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.panel{background:var(--soft);border-radius:16px;padding:20px}
+.panel ul{margin:8px 0 0;padding-left:20px}.panel li{margin:6px 0}
+.foot{background:var(--blk);color:#eaeaea;border-radius:18px;padding:28px;display:grid;grid-template-columns:1.4fr repeat(4,minmax(0,1fr));gap:24px;font-size:14px}
+.foot h4{margin:0 0 10px;color:#fff;font:700 15px Archivo,sans-serif}
+.foot ul{list-style:none;margin:0;padding:0}.foot li{margin:6px 0;color:#cfcfcf}
+.foot .sub{display:flex;gap:6px;margin-top:12px}
+.foot input{flex:1;font:16px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #333;background:#1b1b1b;color:#fff;min-height:44px}
+.foot button{font:600 15px Inter,sans-serif;padding:10px 14px;border-radius:10px;border:0;background:var(--or);color:#fff;min-height:44px;cursor:pointer}
+.foot .base{grid-column:1/-1;border-top:1px solid #2b2b2b;padding-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:#a9a9a9;font-size:13px}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.sk{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.sk b{font-family:Archivo,sans-serif;font-size:16px}
+.sk p{margin:6px 0;font-size:14px}
+.sk code{font-size:12.5px;background:var(--soft);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+.st{font-size:12.5px;font-weight:700;color:var(--or)}
+.st.i{color:var(--mut)}
+.home{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;counter-reset:s}
+.hs{border-radius:14px;padding:16px;background:var(--card);border:1px solid var(--line)}
+.hs:first-child{background:linear-gradient(135deg,var(--or),var(--rd));color:#fff;border:0}
+.hs b{display:block;font-family:Archivo,sans-serif;margin-bottom:4px}
+.hs span{font-size:14px}
+.endf{background:var(--blk);color:#bdbdbd;font-size:13px}
+@media(max-width:860px){.bars,.two{grid-template-columns:minmax(0,1fr)}.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:7px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 10px;text-align:left}.stack td::before{content:attr(data-l);color:var(--mut);flex:none}.stack td.n{text-align:left}.bar{grid-template-columns:8em minmax(0,1fr) 3em}.foot{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.bar i{transform-origin:left;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}@keyframes grow{from{transform:scaleX(0)}}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div class="brand"><span class="logo">E</span>EFILYM research</div>
+    <h1>What the 50 best online stores have that EFILYM still needs</h1>
+    <p class="lede">We visited 50 top store and brand websites with a real browser on 6 Dec 2026, read their menus, footers and sitemaps, and opened 22 of their product pages. Below: every site with its link, the full list of pages and features worth copying, a footer plan, what they really do for 3D and motion, and the skills to build it.</p>
+    <div class="kpis" id="kpis"></div>
+    <div class="chart">
+      <h3>Pages and features found on the 36 sites we could read</h3>
+      <p>Share of sites whose home page, menu or footer links to each page. The other 14 block automated visitors.</p>
+      <div class="bars" id="bars"></div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Sections"><div class="scroll">
+  <a href="#sites">50 sites</a><a href="#pages">Master page list</a><a href="#features">Master feature list</a><a href="#footer">Footer plan</a><a href="#motion">3D &amp; motion</a><a href="#skills">Skills</a><a href="#next">Next for EFILYM</a><a href="#method">Method</a>
+</div></nav>
+
+<main>
+<section class="band" id="sites"><div class="wrap">
+  <h2>The 50 sites, in six groups</h2>
+  <p class="intro">Own-brand stores matter most right now, because EFILYM will sell its own products first; marketplaces show what to add when other sellers join. Each card says what to copy, and what to avoid where we saw a problem.</p>
+  <div class="chips" id="cats" role="group" aria-label="Filter by group"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band" id="pages" style="background:var(--soft)"><div class="wrap">
+  <h2>Master page list: every page EFILYM's website should have</h2>
+  <p class="intro">Built from the menus, footers and sitemaps of the 50 sites. "Sites" is how many of the 36 readable sites link to that page from the home page. <span class="ph1">Launch</span> means build it now, <span class="ph2">Next</span> within a few months, <span class="ph3">Later</span> once the brand grows.</p>
+  <div id="pageList"></div>
+</div></section>
+
+<section class="band" id="features"><div class="wrap">
+  <h2>Master feature list, by part of the store</h2>
+  <p class="intro">What the best stores do in each part of the shopping trip, with the sites to study for it.</p>
+  <div id="featList"></div>
+</div></section>
+
+<section class="band" id="footer" style="background:var(--soft)"><div class="wrap">
+  <h2>Footer plan for EFILYM</h2>
+  <p class="intro">The most-linked footer items across the sites are Contact, Careers, Privacy policy, Accessibility, About, social links, Terms, Sitemap and FAQ. Pakistani brands add WhatsApp, store locator and order tracking. Here it is in EFILYM's colours, with your real details and a "Book a meeting" link, like Maria B's bridal consultation and Apple's Genius Bar.</p>
+  <div class="foot">
+    <div>
+      <div class="brand" style="margin-bottom:12px;color:#fff"><span class="logo">E</span>EFILYM</div>
+      <p style="margin:0 0 6px">Get new drops and offers first.</p>
+      <form class="sub" id="subf"><label for="em" class="sr" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" placeholder="Email address" autocomplete="email"><button type="submit">Join</button></form>
+      <p id="subm" class="note" style="color:#bdbdbd" aria-live="polite">Preview only: nothing is sent.</p>
+      <p style="margin:12px 0 0">Instagram · TikTok · Facebook · YouTube · WhatsApp</p>
+    </div>
+    <div><h4>Shop</h4><ul><li>New in</li><li>Bestsellers</li><li>Collections</li><li>Gift cards</li><li>Sale</li></ul></div>
+    <div><h4>Help</h4><ul><li>Track my order</li><li>Shipping &amp; delivery</li><li>Returns &amp; exchanges</li><li>Payment methods</li><li>Size &amp; care guide</li><li>FAQ</li></ul></div>
+    <div><h4>EFILYM</h4><ul><li>Our story</li><li>Authenticity promise</li><li>Journal</li><li>Corporate &amp; bulk orders</li><li>Careers</li></ul></div>
+    <div><h4>Contact</h4><ul><li>Book a meeting</li><li>WhatsApp 0326 8639654</li><li>Call 0322 6388281</li><li>khanefilym@gmail.com</li><li>Shahpur Sadar, District Sargodha, Punjab</li></ul></div>
+    <div class="base"><span>© 2026 EFILYM · CEO Ali Raza Jon · Website by Zaviyar Asghar</span><span>Privacy · Terms · Accessibility · Sitemap · We accept: Cash on delivery, JazzCash, Easypaisa, cards</span></div>
+  </div>
+  <p class="note">Which number is WhatsApp and which is for calls is my guess: please confirm.</p>
+</div></section>
+
+<section class="band" id="motion"><div class="wrap">
+  <h2>3D and motion: the best stores use video, not live 3D</h2>
+  <div class="two">
+    <div>
+      <p>We checked all 36 readable home pages and 22 product and launch pages (Apple iPhone and AirPods, Nike, On, Bose, Glossier, Gymshark, IKEA and more) for WebGL, three.js, GSAP, Lottie and 3D viewers. <b>None used live 3D.</b> Apple's AirPods page alone plays 16 videos; Outfitters plays 37 on its home page.</p>
+      <p>The polish comes from: full-screen video and photography, sticky headers (25 of 36), swipe carousels (Swiper on 11 home pages), smooth scrolling (Nothing, using Lenis), and fast, quiet micro-interactions. 13 of 36 interrupted us with a pop-up within 6 seconds, mostly "10–15% off for your email".</p>
+      <p>So EFILYM can stand out with real 3D, as long as the shop stays fast.</p>
+    </div>
+    <div class="panel">
+      <h3>Motion plan for EFILYM</h3>
+      <ul>
+        <li><b>Home:</b> one 3D hero object (EFILYM logo or a hero product) in three.js or &lt;model-viewer&gt;, under 2 MB, with a still image while it loads.</li>
+        <li><b>Brand story:</b> scroll-driven chapters with GSAP ScrollTrigger and Lenis smooth scroll, only on brand pages.</li>
+        <li><b>Products:</b> 360° spin or 3D view for key products, plus short video in the gallery.</li>
+        <li><b>Shop:</b> fly-to-bag on add, toast confirmations, page transitions (View Transitions API). No smooth scroll on shop and checkout.</li>
+        <li><b>Always:</b> turn motion off for people who ask for reduced motion; keep load under 2.5 s on a mid-range Android.</li>
+        <li><b>No</b> discount pop-up on arrival; offer the newsletter in the page and footer instead.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="skills" style="background:var(--soft)"><div class="wrap">
+  <h2>30 skills and tools to use, by job</h2>
+  <p class="intro"><span class="st">Ready here</span> means I can use it in this workspace now. <span class="st i">Install</span> means it is added with the command shown (links checked in our earlier skills report).</p>
+  <div id="skillList"></div>
+</div></section>
+
+<section class="band" id="next"><div class="wrap">
+  <h2>Next for the EFILYM website</h2>
+  <p class="intro">Your feedback was right: the first page should be the brand, not a shop shelf. Here is the new home page, with no categories or products on it; shopping moves to its own pages.</p>
+  <div class="home" id="homeplan"></div>
+  <div class="two" style="margin-top:22px">
+    <div class="panel"><h3>Pages the current site is missing</h3><p style="margin:6px 0 0">Our story, Authenticity promise, Track order, Shipping, Returns, Payment methods, FAQ, Contact &amp; book a meeting, Size &amp; care guide, Account (orders, wishlist, addresses), Privacy, Terms, Journal, Lookbook, Gift cards, Corporate orders, Careers and a 404 page: about 25 pages in total.</p></div>
+    <div class="panel"><h3>What I need from you</h3><ul><li>Which products EFILYM sells first, with real photos if you have them.</li><li>A logo, or permission to design one.</li><li>Which number is WhatsApp, and whether to offer cash on delivery, JazzCash, Easypaisa or cards.</li><li>Your returns and delivery rules (days, charges, cities).</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band" id="method" style="background:var(--soft)"><div class="wrap">
+  <h2>How this was measured</h2>
+  <p class="intro" style="margin:0">A headless Chrome browser opened each home page on a 1440 px screen, waited 6 seconds, scrolled to the bottom and recorded the links in the header and footer, the scripts it loaded and the words on the page. Feature counts come from those words, so they show what a site links to or mentions, not every feature it has. 14 sites (Amazon, Etsy, noon, Myntra, adidas, Zara, H&amp;M, UNIQLO, ASOS, Sephora, Aesop, Dyson, Xiaomi, Ridge) block automated visitors; their notes come from their public sitemaps and our earlier research. AliExpress and Temu showed a captcha or login wall and Samsung a cookie banner in the screenshot. 14 sites publish an agents.md file for AI shopping assistants. Raw data, screenshots and sitemaps are saved in the research folder (top50).</p>
+</div></section>
+</main>
+<footer class="band endf"><div class="wrap">Prepared for EFILYM, 6 December 2026. Also on the team whiteboard: <a href="https://claude.ai/artifact/8JHi7Hn6bVstFED9viJ9kY">ForgeOS and Others projects</a>. Screenshots belong to their sites and are shown for research only.</div></footer>
+
+<script>
+{
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CATS = {A:'Marketplaces & super-apps',B:'Pakistani fashion brands',C:'Global fashion & sportswear',D:'Beauty & personal care',E:'Tech & electronics brands',F:'Home, lifestyle & DTC brands'};
+const KIND = {M:'Marketplace',B:'Own brand',MB:'Brand + marketplace'};
+const FL = {faq:'FAQ / help',about:'About us',privacy:'Privacy policy',contact:'Contact',terms:'Terms',returns:'Returns',shipping:'Shipping info',sale:'Sale',newIn:'New in',careers:'Careers',blog:'Blog / journal',accessibility:'Accessibility',loyalty:'Rewards / members',press:'Press',wishlist:'Wishlist',giftCard:'Gift cards',trackOrder:'Track order',affiliate:'Affiliates',storeLocator:'Store locator',corporate:'Corporate / bulk',sustainability:'Sustainability',bnpl:'Pay later',student:'Student discount',app:'App download',repair:'Warranty / repair',referral:'Refer a friend',quiz:'Quiz / finder',sizeGuide:'Size guide',whatsapp:'WhatsApp'};
+
+const PAGES = [
+ ['Shop', [
+  ['Home (brand story, no product grid)','First impression: hero, story, campaign',null,'Zara, Glossier, Nothing','1'],
+  ['Shop all / collection pages','Browse with filters and sort',null,'Every site','1'],
+  ['New in','Latest drops','newIn','Khaadi, Sapphire, SKIMS','1'],
+  ['Bestsellers','Social proof for new visitors',null,'Bellroy, Away, Fenty','1'],
+  ['Search results','Search with suggestions',null,'J., Sapphire, Nike','1'],
+  ['Sale / outlet','Discounts in one place','sale','Bellroy outlet, Gul Ahmed','2'],
+  ['Gift guide & sets','Seasonal gifting, Eid','giftCard','Fenty, Glossier, MUJI','2'],
+  ['Lookbook / campaign page','Story-led shopping','blog','Outfitters, Maria B, Khaadi','2'],
+  ['Price-point edits','"Under Rs 4,999"',null,'Limelight','2'],
+  ['Compare products','Side-by-side models','compare','Apple, Away, Oura','3']]],
+ ['Product', [
+  ['Product page','Gallery, price, sizes, delivery date, reviews',null,'Gymshark, Nike, J.','1'],
+  ['Size guide','Fit by measurements','sizeGuide','SKIMS, Gymshark, Outfitters','1'],
+  ['Care guide','How to wash and store','repair','Khaadi Cloth Care, Bellroy','2'],
+  ['Reviews page','All reviews with photos',null,'Alo, Glossier','2'],
+  ['Finder / quiz','Help choosing','quiz','The Ordinary, Rare Beauty, Oura','3']]],
+ ['Bag, checkout & orders', [
+  ['Bag (drawer)','Edit items without leaving the page',null,'Every site','1'],
+  ['Checkout','COD, JazzCash, Easypaisa, cards; phone OTP',null,'Daraz, Gul Ahmed','1'],
+  ['Order confirmation','Order number, next steps, WhatsApp updates',null,'Every site','1'],
+  ['Track my order','Status without logging in','trackOrder','Khaadi, Limelight, SKIMS','1'],
+  ['Return centre','Start a return yourself','returns','SKIMS, Rare Beauty','2']]],
+ ['Account', [
+  ['Sign in / sign up','Phone number + OTP',null,'Daraz, Flipkart','1'],
+  ['My orders & reorder','History, invoices, buy again',null,'Walmart, Flipkart','1'],
+  ['Wishlist','Save for later','wishlist','J., Nike, Gul Ahmed','1'],
+  ['Addresses & payments','Saved details',null,'Every site','1'],
+  ['Delete my account','Privacy trust',null,'Walmart','1'],
+  ['Rewards','Points and member perks','loyalty','Gul Ahmed, SKIMS, Liquid Death','3']]],
+ ['Help', [
+  ['Help centre / FAQ','Answers before contacting','faq','33 of 36 sites','1'],
+  ['Shipping & delivery','Cities, days, charges','shipping','29 of 36 sites','1'],
+  ['Returns & exchange policy','Days, conditions, refund method','returns','30 of 36 sites','1'],
+  ['Payment methods','COD, wallets, cards, pay later',null,'Sapphire, Nike','1'],
+  ['How to buy','For first-time online shoppers',null,'Daraz, SHEIN, Outfitters','1'],
+  ['Contact us','Phone, email, WhatsApp, address','contact','Fenty, Away','1'],
+  ['WhatsApp support','Chat where customers already are','whatsapp','Gul Ahmed, Limelight, Alkaram','1'],
+  ['Book a meeting','Consultation, bulk or bridal orders',null,'Maria B, Apple, Aesop','2'],
+  ['Store locator / where to buy','Physical shops or stockists','storeLocator','Sapphire, Liquid Death','3']]],
+ ['Brand & company', [
+  ['Our story','Founders, mission, EFILYM = MYLIFE','about','33 of 36 sites','1'],
+  ['Team','CEO Ali Raza Jon, developer Zaviyar Asghar',null,'Oura, Bose','1'],
+  ['Materials & craft','How products are made',null,'Allbirds, Bellroy, Sapphire','2'],
+  ['Journal / blog','Guides and stories that bring search traffic','blog','Our Place, Gymshark','2'],
+  ['Press','Media kit, news','press','Nothing, Allbirds','3'],
+  ['Careers','Hiring','careers','23 of 36 sites','3'],
+  ['Impact / sustainability','Packaging, community','sustainability','Rare Beauty, On','3']]],
+ ['Programmes', [
+  ['Gift cards','Gift and balance check','giftCard','Nike, SKIMS, MUJI','2'],
+  ['Corporate & bulk orders','Offices, events, weddings','corporate','Nike, Bellroy, Away','2'],
+  ['Creators & affiliates','Commission for promoters','affiliate','On, Bellroy, Temu','2'],
+  ['Refer a friend','Both get a discount','referral','Gymshark, On, MUJI','3'],
+  ['Student discount','Young buyers','student','Nike, Glossier, Bellroy','3'],
+  ['App download','After the website proves demand','app','Gul Ahmed, Daraz','3']]],
+ ['Trust & legal', [
+  ['Authenticity promise / report a fake','Counter fakes, Pakistan\'s top complaint',null,'Gymshark, Glossier, MUJI','1'],
+  ['Privacy policy','Data use','privacy','32 of 36 sites','1'],
+  ['Terms & conditions','Rules of sale','terms','31 of 36 sites','1'],
+  ['Sitemap','For search engines and people',null,'Flipkart, SKIMS, On','1'],
+  ['Accessibility statement','Commitment and contact','accessibility','22 of 36 sites','2'],
+  ['Complaints officer','Named contact for grievances',null,'Flipkart','2'],
+  ['Warranty & repair','For durable products','repair','Bellroy, Samsung, Away','3']]],
+];
+
+const FEATS = [
+ ['Header & menu', [['Announcement bar for offers and delivery','12 of 36','SKIMS, J., IKEA'],['Sticky header that stays on scroll','25 of 36','Nike, Glossier'],['Big menu with pictures','10 of 36','Sapphire, Khaadi'],['Search with suggestions','28 of 36 (13 use Constructor)','J., Flipkart'],['Country and currency switch','PK, UAE, UK, USD','Sapphire, Gul Ahmed, Liquid Death'],['Split by who it is for','Woman / Man / Teens / Kids','J., Nike']]],
+ ['Home page', [['Full-screen photo or video hero','11 of 36 autoplay video','Khaadi, Zara, Bellroy'],['Brand story band','Founders, mission','Rare Beauty, Allbirds'],['Campaign / lookbook block','Photography, not product grid','Outfitters, Maria B'],['Newsletter in the page, not a pop-up','24 of 36 have sign-up; 13 pop up early','Glossier, Nike'],['Trust strip','COD, returns, authentic','Daraz, Oura']]],
+ ['Product page', [['Gallery with video and zoom','Swipe on phones','Gymshark, Alo'],['Size guide and fit notes','Seen on 4 of 22 product pages checked','Gymshark, Outfitters, Nike'],['Delivery date before checkout','"Arrives by Thursday"','Amazon, Allbirds, Liquid Death'],['Reviews with photos','Yotpo 7, Bazaarvoice 5, judge.me 3','J., Glossier, Bose'],['Complete the look / pairs with','Seen on 5 of 22 product pages','Nike, Outfitters, Alo'],['Recently viewed','Brings people back','J., Gymshark'],['Pay later','Klarna 9 sites; BaadMay in Pakistan','J., Outfitters, Gymshark'],['Protection plan add-on','For electronics','Bose, Samsung']]],
+ ['Bag & checkout', [['Bag drawer with free-delivery progress','"Rs 800 more for free delivery"','Allbirds, SKIMS'],['Cash on delivery + wallets + cards','Pakistan must-have','Daraz, Gul Ahmed'],['Guest checkout with phone OTP','No forced sign-up','Flipkart'],['Promo codes and gift cards','','Nike, SKIMS']]],
+ ['After the order', [['Order tracking without login','17 of 36','Khaadi, Limelight'],['Self-serve returns','','SKIMS Return Center'],['WhatsApp order updates','','Gul Ahmed, Alkaram'],['Buy again / reorder','','Walmart, Flipkart']]],
+ ['Growth & loyalty', [['Rewards and member perks','19 of 36','SKIMS, Liquid Death, Gul Ahmed'],['Gift cards','17 of 36','Nike, MUJI'],['Creators & affiliates','15 of 36','On, Bellroy'],['Refer a friend','6 of 36','Gymshark, On'],['Fun brand moments','A mini game, collabs, drops','Liquid Death']]],
+ ['Trust', [['Report a fake / authorised sellers list','','Gymshark, Glossier, MUJI'],['Buyer protection page','','AliExpress, Temu'],['Named complaints officer','','Flipkart'],['Phone and email in footer','','Fenty, Away'],['Delete my account','','Walmart']]],
+ ['Content & search engines', [['Journal, guides and care articles','22 of 36 have a blog','Our Place, Gymshark'],['Product data for Google (structured data)','','Walmart, J., Sapphire'],['agents.md for AI shopping assistants','14 of 50 publish one','Glossier, Allbirds, Away']]],
+];
+
+const SKILLS = [
+ ['Research', [
+  ['deep-research','Multi-source research with citations, for markets and competitors','Ready here','/deep-research'],
+  ['competitor-analyzer (searchfit-seo)','SEO and content comparison with rival stores','Ready here',''],
+  ['competitive-intel & price-comparison (Bright Data)','Live competitor prices and catalogue tracking; needs a Bright Data account','Ready here',''],
+  ['agent-browser (Vercel)','Browser automation for page teardowns and screenshots','Install','npx skills add vercel-labs/agent-browser'],
+  ['chrome-devtools MCP','Speed traces (LCP, INP, CLS), network and console','Install','claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@latest']]],
+ ['Design & styling', [
+  ['impeccable','Design audit, polish and critique commands','Install','npx impeccable skills install'],
+  ['taste-skill','Avoids generic "AI-looking" design; sets variance, motion and density','Install','npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"'],
+  ['hallmark','20 themes, a 65-point "slop test", study a URL or screenshot','Install','npx skills add nutlope/hallmark -g'],
+  ['ui-ux-pro-max','Searchable palettes, font pairs and UX rules','Install','npx skills add nextlevelbuilder/ui-ux-pro-max-skill'],
+  ['web-design-guidelines (Vercel)','Checks UI code for accessibility, focus, forms and copy','Install','npx skills add https://github.com/vercel-labs/agent-skills --skill web-design-guidelines'],
+  ['design-system & design-critique','Build EFILYM\'s tokens and components; critique screens','Ready here',''],
+  ['Figma generate-design','Push pages into Figma for review and edits','Ready here','']]],
+ ['3D, motion & video', [
+  ['emilkowalski skills','animate, apple-design, gestures: fluid, quiet motion','Install','npx skills@latest add emilkowalski/skills'],
+  ['GSAP skills','ScrollTrigger, timelines and performance for scroll stories','Install','npx -y skills add greensock/gsap-skills --agent claude-code'],
+  ['Motion AI Kit','Motion (Framer Motion) best practice for React','Install','npx motion-ai'],
+  ['scroll-craft','Premium scroll-driven brand pages with checks per scroll position','Install','/plugin marketplace add nateherkai/scroll-craft'],
+  ['hyperframes','Product promo videos and ads written as HTML','Install','npx skills add heygen-com/hyperframes'],
+  ['AnimatedWebs hero & gradient','Cinematic video or WebGL hero sections; needs an AnimatedWebs account','Ready here','']]],
+ ['Planning & building', [
+  ['BMAD Method','Product brief, PRD, architecture and stories','Install','npx bmad-method install'],
+  ['addyosmani agent-skills','Frontend engineering and performance','Install','npx skills add addyosmani/agent-skills --skill frontend-ui-engineering'],
+  ['mattpocock skills','TypeScript, TDD and planning','Install','npx skills@latest add mattpocock/skills'],
+  ['ECC (everything-claude-code)','Large pack of agents, rules and hooks; install only parts','Install','/plugin marketplace add affaan-m/everything-claude-code'],
+  ['Next.js on Cloudflare & web-perf','Deploy the store at the edge and measure speed','Ready here',''],
+  ['Shopify (small-business)','A quick way to sell own products while the custom store is built','Ready here','']]],
+ ['Quality & security', [
+  ['accessibility-review','WCAG check of pages and components','Ready here',''],
+  ['code-review & security-review','Review changes for bugs and security holes','Ready here','/code-review, /security-review'],
+  ['Cloudflare security-audit','Code security audit with a report','Install','npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit'],
+  ['strix','AI penetration tests on systems you own','Install','pipx install strix-agent']]],
+ ['Search engines & marketing', [
+  ['schema-markup & technical-seo','Product data for Google, sitemaps, speed','Ready here',''],
+  ['brand-voice guidelines','EFILYM\'s tone in English and Urdu','Ready here',''],
+  ['content-creation & social-content-engine','Captions, campaigns and launch posts','Ready here','']]],
+];
+
+const HOME = [
+ ['1. 3D hero','EFILYM in 3D, one line, "Enter the shop" button'],
+ ['2. Our story','EFILYM reversed is MYLIFE; who we are, in a few words'],
+ ['3. Campaign','Full-width photography or video of the first drop, linking to its page'],
+ ['4. Promise','Cash on delivery · 7-day returns · authentic, in one strip'],
+ ['5. Talk to us','WhatsApp, call, book a meeting'],
+ ['6. Join the list','Email or WhatsApp sign-up for drops'],
+ ['7. Full footer','As in the footer plan above'],
+];
+
+let sites = [];
+const ok = () => sites.filter(s => s.ok);
+const count = k => ok().filter(s => s.features.includes(k)).length;
+
+function kpis(){
+  const n = ok().length;
+  const shop = sites.filter(s => s.platform === 'Shopify').length;
+  const ag = sites.filter(s => s.agentsMd).length;
+  const loads = ok().map(s => s.load).filter(Boolean).sort((a,b)=>a-b);
+  document.getElementById('kpis').innerHTML = [
+   ['50','sites studied, in 6 groups'],[n,'sites read in full; 22 product pages opened'],['0','used live 3D (WebGL) on home or product pages'],['13','showed a pop-up within 6 seconds'],[shop,'run on Shopify, incl. 6 of 8 Pakistani brands'],[ag,'publish agents.md for AI shopping assistants']
+  ].map(([b,t]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(t)}</span></div>`).join('');
+}
+function bars(){
+  const n = ok().length;
+  const rows = Object.keys(FL).map(k => [FL[k], count(k)]).sort((a,b)=>b[1]-a[1]).slice(0,20);
+  document.getElementById('bars').innerHTML = rows.map(([l,c]) => `<div class="bar"><span>${esc(l)}</span><i style="width:${Math.max(3,c/n*100)}%"></i><em>${c} of ${n}</em></div>`).join('');
+}
+let cat = 'all';
+function chips(){
+  const opts = [['all','All 50'], ...Object.entries(CATS)];
+  const el = document.getElementById('cats');
+  el.innerHTML = opts.map(([k,l]) => `<button class="chip" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}${k==='all'?'':' · '+sites.filter(s=>s.cat===k).length}</button>`).join('');
+}
+function cards(){
+  const list = sites.filter(s => cat === 'all' || s.cat === cat);
+  document.getElementById('grid').innerHTML = list.map(s => {
+    const host = s.url.replace(/^https?:\/\/(www\d?\.)?/,'').replace(/\/.*$/,'');
+    const shot = s.shot ? `<img src="${esc(s.shot)}" alt="${esc(s.name)} home page" loading="lazy" width="560" height="350">` : `<div><div class="ph" style="text-align:center">${esc(s.name[0])}</div><small>Blocks automated visits: notes from sitemap and earlier research</small></div>`;
+    const tags = [s.platform, ...s.motion, ...s.reviews.map(r=>r+' reviews'), ...s.bnpl.map(b=>b), s.load ? s.load+' s load' : ''].filter(Boolean).slice(0,6).map(t=>`<span class="tag">${esc(t)}</span>`).join('');
+    const extra = s.ok ? `<details class="more"><summary>Menu &amp; footer links</summary><p><b>Menu:</b> ${esc(s.nav.join(' · ')||'—')}</p><p><b>Footer:</b> ${esc(s.footer.join(' · ')||'—')}</p></details>` : '';
+    return `<article class="card"><div class="shot">${shot}</div><div class="cb"><div class="ct"><h3>${esc(s.name)}</h3><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(host)} ↗</a></div><div class="meta">${esc(CATS[s.cat])} · ${esc(KIND[s.kind])}</div><p><b>Copy:</b> ${esc(s.copy)}</p>${s.avoid?`<p class="avoid"><b>Avoid:</b> ${esc(s.avoid)}</p>`:''}${extra}<div class="tags">${tags}</div></div></article>`;
+  }).join('');
+}
+function pageList(){
+  const ph = {1:['ph1','Launch'],2:['ph2','Next'],3:['ph3','Later']};
+  let total = 0;
+  document.getElementById('pageList').innerHTML = PAGES.map(([g, rows]) => { total += rows.length; return `<div class="grp">${esc(g)}</div><div class="tbl"><table class="stack"><thead><tr><th>Page</th><th>What it does</th><th>Sites</th><th>Study</th><th>When</th></tr></thead><tbody>${rows.map(([p,w,k,ex,w2]) => `<tr><td><b>${esc(p)}</b></td><td>${esc(w)}</td><td class="n">${k ? esc(count(k)+' of '+ok().length) : '—'}</td><td>${esc(ex)}</td><td><span class="${ph[w2][0]}">${ph[w2][1]}</span></td></tr>`).join('')}</tbody></table></div>`; }).join('') + `<p class="note">${total} pages in all. "—" means the page lives deeper in the site, so a home-page count would be misleading.</p>`;
+}
+function featList(){
+  document.getElementById('featList').innerHTML = FEATS.map(([g, rows]) => `<div class="grp">${esc(g)}</div><div class="tbl"><table class="stack"><thead><tr><th>Feature</th><th>How common / detail</th><th>Study</th></tr></thead><tbody>${rows.map(([f,d,ex]) => `<tr><td><b>${esc(f)}</b></td><td>${esc(d||'—')}</td><td>${esc(ex)}</td></tr>`).join('')}</tbody></table></div>`).join('');
+}
+function skills(){
+  let n = 0;
+  document.getElementById('skillList').innerHTML = SKILLS.map(([g, rows]) => `<div class="grp">${esc(g)}</div><div class="skills">${rows.map(([name,what,st,cmd]) => { n++; return `<div class="sk"><b>${esc(name)}</b> <span class="st ${st==='Install'?'i':''}">${esc(st)}</span><p>${esc(what)}</p>${cmd?`<code>${esc(cmd)}</code>`:''}</div>`; }).join('')}</div>`).join('');
+}
+function home(){
+  document.getElementById('homeplan').innerHTML = HOME.map(([t,d]) => `<div class="hs"><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join('');
+}
+document.getElementById('cats').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; cat = b.dataset.c; chips(); cards(); });
+document.getElementById('subf').addEventListener('submit', e => { e.preventDefault(); document.getElementById('subm').textContent = 'Preview only: in the real footer this joins the EFILYM list.'; });
+featList(); skills(); home();
+fetch('sites.json').then(r => r.json()).then(d => { sites = d; kpis(); bars(); chips(); cards(); pageList(); }).catch(() => { document.getElementById('grid').textContent = 'Could not load the site list.'; });
+}
+</script>
+</body>
+</html>
