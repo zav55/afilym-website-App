@@ -124,7 +124,7 @@
   function freeBar(t) {
     var pct = Math.min(100, (t.sub / E.freeOver) * 100);
     var msg = t.toFree > 0 ? 'Add ' + rs(t.toFree) + ' more for free delivery.' : 'Your delivery is free.';
-    return '<div class="e-free" aria-live="polite">' + msg + '<div class="e-free__track"><div class="e-free__fill" style="width:' + pct + '%"></div></div></div>';
+    return '<div class="e-free" aria-live="polite">' + msg + '<div class="e-free__track"><div class="e-free__fill" style="--f:' + (pct / 100) + '"></div></div></div>';
   }
   function linesHTML() {
     var undoHTML = lastRemoved ? '<div class="e-undo" role="status"><span>Removed ' + esc(byId[lastRemoved.line.id].t) + '.</span><button class="e-link" type="button" data-e-undo>Undo</button></div>' : '';
