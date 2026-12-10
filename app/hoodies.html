@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hoodies & sweats · EFILYM</title>
+<meta name="description" content="Heavy fleece, cut roomy, made to be worn every day.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store, Hoodies & sweats collection page with filters, product grid and bag. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#EFEEEA;--sc-surface:#E4E2DC;--sc-ink:#161616;--sc-ink-soft:#55524C;--sc-accent:#C8452B;--sc-accent-ink:#FFFFFF; }
+
+  .cfoot { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 2rem; padding: 1.25rem var(--sc-gutter); font-size: .85rem; border-top: 1px solid var(--e-line); }
+  .cfoot nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+  .cfoot nav a { text-decoration: none; opacity: .8; padding-block: .5rem; }
+  .cfoot nav a:hover, .cfoot nav a[aria-current] { opacity: 1; text-decoration: underline; }
+  .cfoot .e-demo { margin: 0 0 0 auto; color: inherit; opacity: .7; }
+  .close { display: grid; grid-template-rows: 1fr auto; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+
+  .hh { overflow: hidden; background: #d9d7d1; }
+  .hh__bg { position: absolute; inset: -8% 0 0; width: 100%; height: 116%; object-fit: cover; object-position: 50% 20%; }
+  .hh__word { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -62%; margin: 0; text-align: center; font-family: var(--sc-font-display); font-weight: 900; font-size: clamp(4.5rem, 21vw, 21rem); letter-spacing: -.05em; line-height: .8; color: #f6f4ef; mix-blend-mode: normal; z-index: 1; }
+  .hh__front { position: absolute; z-index: 2; right: 7vw; bottom: -6vh; width: clamp(150px, 22vw, 330px); aspect-ratio: 3/4; object-fit: cover; box-shadow: 0 30px 60px -20px rgba(0,0,0,.45); }
+  .hh__copy { position: absolute; z-index: 3; left: var(--sc-gutter); bottom: 9vh; max-width: 24rem; color: #fff; }
+  .hh__copy p { margin: 0 0 1rem; font-size: 1.05rem; text-shadow: 0 1px 14px rgba(0,0,0,.35); }
+  .hh::after { content: ""; position: absolute; inset: 50% 0 0; background: linear-gradient(0deg, rgba(0,0,0,.42), transparent); z-index: 1; }
+  .e-grid { --e-cols: 3; --e-gap: 1.5rem 1.25rem; --e-tile: #E4E2DC; }
+  .duo { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(1rem, 3vw, 3rem); align-items: end; }
+  .duo figure { margin: 0; } .duo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+  .duo figure + figure img { aspect-ratio: 3/4; }
+  .duo h2 { margin-bottom: 1rem; }
+  .night { background: #0b0b0b; color: #f3f1ec; }
+  .night .close__in { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(1rem, 4vw, 4rem); padding: calc(var(--e-bar-h) + 2rem) var(--sc-gutter) 2rem; }
+  .night img { width: 100%; max-height: 74vh; object-fit: cover; aspect-ratio: 3/4; }
+  .night .sc-body { color: #c9c5bd; }
+  .night .cfoot { border-color: rgba(255,255,255,.14); color: #d9d5cd; }
+  @media (max-width: 860px) {
+    .hh__word { top: 38%; }
+    .hh__front { right: 5vw; bottom: auto; top: 50%; width: 38vw; }
+    .duo, .night .close__in { grid-template-columns: 1fr; }
+    .night img { max-height: 44vh; }
+  }
+</style>
+</head>
+<body class="c-hoodies">
+<span data-sc-progress></span>
+<header class="e-bar" data-e-bar></header>
+<main id="main">
+
+  <section data-sc-act="pin" data-sc-span="1.7" aria-label="Hoodies">
+    <div data-sc-stage class="hh">
+      <img class="hh__bg" src="img/hoodies-onmodel-03-l.webp" alt="A model in a green heavyweight hoodie" data-sc-parallax="-0.12">
+      <h1 class="hh__word" data-sc-cue="0 0.9 0" data-sc-kinetic="chars">Hoodies</h1>
+      <img class="hh__front" src="img/hoodies-studio-01.webp" alt="" data-sc-parallax="-0.5">
+      <div class="hh__copy" data-sc-cue="0 0.7 0">
+        <p>Heavy fleece, cut roomy, made to be worn every day.</p>
+        <a class="e-btn e-btn--accent" href="#shop">Shop hoodies</a>
+      </div>
+    </div>
+  </section>
+  <section class="shop" id="shop" aria-labelledby="shop-h">
+    <div class="e-filters"><div class="sc-wrap e-filters__in">
+      <h2 id="shop-h" class="e-visually-hidden">Hoodies: all products</h2>
+      <div class="e-chips" data-e-chips role="group" aria-label="Filter by type" style="display:flex;gap:.5rem"></div>
+      <span class="e-count" data-e-countlabel aria-live="polite"></span>
+      <label class="e-sort">Sort <select data-e-sort><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+    </div></div>
+    <div class="sc-wrap"><div class="e-grid" data-e-grid></div></div>
+  </section>
+  <section class="sc-section" data-sc-act="flow" aria-labelledby="duo-h">
+    <div class="sc-wrap duo">
+      <figure data-sc-reveal="up" data-sc-reveal-at="0.12 0.5"><img src="img/hoodies-campaign-01-l.webp" alt="Two people in matching sweatsuits outdoors" loading="lazy"></figure>
+      <div>
+        <div class="sc-stack" data-sc-in data-sc-stagger="80">
+          <h2 id="duo-h" class="sc-display sc-display--lg">The set, top and bottom.</h2>
+          <p class="sc-body">Every hoodie has joggers cut from the same fleece, so the colour matches.</p>
+        </div>
+        <figure data-sc-reveal="left" data-sc-reveal-at="0.22 0.6" style="margin-top:2rem"><img src="img/hoodies-detail-02.webp" alt="Close-up of fleece and ribbed cuff" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+  <section data-sc-act="pin" data-sc-span="1.2" data-sc-drift="#0b0b0b" aria-labelledby="close-h">
+    <div data-sc-stage class="close night" data-sc-spotlight>
+      <div class="close__in">
+        <img src="img/hoodies-flash-01-l.webp" alt="A model in a hoodie lit by camera flash at night" loading="lazy" data-sc-cue="0 1 0 0">
+        <div>
+          <h2 id="close-h" class="sc-display sc-display--lg" data-sc-cue="0 1 0.3 0" data-sc-kinetic="lines">Day to night, the same hoodie.</h2>
+          <div class="cta-row"><a class="e-btn e-btn--accent" href="#shop" data-sc-magnet="0.25" data-sc-cue="0 1 0 0" data-sc-rise="0">Shop hoodies</a><a class="e-btn e-btn--ghost" style="color:#f3f1ec;border-color:#f3f1ec" href="shoes.html">Next: Shoes</a></div>
+        </div>
+      </div>
+      <footer class="cfoot">
+        <a class="e-mark" href="index.html">EFILYM</a>
+        <nav aria-label="All collections"><a href="hoodies.html" aria-current="page">Hoodies</a><a href="shoes.html">Shoes</a><a href="tech.html">Tech</a><a href="watches.html">Watches</a><a href="skincare.html">Skincare</a><a href="perfume.html">Perfume</a><a href="process.html">How we work</a></nav>
+        <p class="e-demo">Shahpur Sadar, Sargodha · 0326 8639654 · Example store for investors: photos are placeholders, nothing is sold.</p>
+      </footer>
+    </div>
+  </section>
+</main>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore;
+  S.grid(document.querySelector('#shop'), 'hoodies', { band: { after: 3, html: '<div class="e-band"><img src="img/hoodies-campaign-04-l.webp" alt="" loading="lazy"><div><h3 class="sc-display sc-display--md">Made for the cold months.</h3><p>Brushed inside, heavy outside, cut with room to layer.</p></div></div>' } });
+
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

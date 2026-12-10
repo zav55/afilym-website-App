@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shoes & activewear · EFILYM</title>
+<meta name="description" content="Light runners and trainers for the city and the track.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store, Shoes & activewear collection page with filters, product grid and bag. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#E6E8EA;--sc-surface:#D9DCDF;--sc-ink:#121417;--sc-ink-soft:#4B5058;--sc-accent:#D7FF3A;--sc-accent-ink:#121417; }
+
+  .cfoot { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 2rem; padding: 1.25rem var(--sc-gutter); font-size: .85rem; border-top: 1px solid var(--e-line); }
+  .cfoot nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+  .cfoot nav a { text-decoration: none; opacity: .8; padding-block: .5rem; }
+  .cfoot nav a:hover, .cfoot nav a[aria-current] { opacity: 1; text-decoration: underline; }
+  .cfoot .e-demo { margin: 0 0 0 auto; color: inherit; opacity: .7; }
+  .close { display: grid; grid-template-rows: 1fr auto; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+
+  .strip { display: grid; grid-template-rows: auto 1fr; padding: calc(var(--e-bar-h) + 1rem) var(--sc-gutter) 1.5rem; gap: 1.25rem; }
+  .strip__head { display: flex; align-items: end; justify-content: space-between; gap: 2rem; }
+  .strip__head h1 { margin: 0; }
+  .strip__head p { margin: 0; max-width: 22rem; }
+  .strip__row { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; min-height: 0; }
+  .strip__row figure { position: relative; margin: 0; overflow: hidden; min-height: 0; }
+  .strip__row img { width: 100%; height: 100%; object-fit: cover; }
+  .strip__row figcaption { position: absolute; left: .8rem; bottom: .7rem; font-size: .85rem; font-weight: 600; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
+  .e-grid { --e-cols: 4; --e-gap: 1rem; --e-tile: #D9DCDF; --e-ratio: 4/5; }
+  .run { background: #121417; color: #eef0f2; }
+  .run .rail { height: 100%; align-items: center; gap: 1rem; padding-inline: var(--sc-gutter); }
+  .run .rail__lead { flex: none; width: min(380px, 80vw); }
+  .run .rail__lead .sc-body { color: #b9bec6; }
+  .run .shot { flex: none; width: min(34vw, 520px); }
+  .run .shot img { width: 100%; height: 66vh; object-fit: cover; }
+  .run .shot p { margin: .6rem 0 0; font-size: .9rem; color: #b9bec6; }
+  .run .last { flex: none; width: min(460px, 86vw); padding-right: var(--sc-gutter); }
+  .run .cfoot { border: 0; padding: 1.5rem 0 0; color: #b9bec6; }
+  .run .cfoot .e-demo { margin: 0; }
+  @media (max-width: 860px) {
+    .strip__head { flex-direction: column; align-items: start; gap: .6rem; }
+    .strip__row { grid-template-columns: repeat(2, 1fr); grid-template-rows: 1fr 1fr; }
+    .run .shot { width: 74vw; } .run .shot img { height: 52vh; }
+  }
+</style>
+</head>
+<body class="c-shoes">
+<span data-sc-progress></span>
+<header class="e-bar" data-e-bar></header>
+<main id="main">
+
+  <section data-sc-act="pin" data-sc-span="2.4" aria-labelledby="hero-h">
+    <div data-sc-stage class="strip">
+      <div class="strip__head">
+        <h1 id="hero-h" class="sc-display sc-display--xl" data-sc-cue="0 0.95 0" data-sc-kinetic="words">One shoe, four lights.</h1>
+        <p class="sc-body" data-sc-cue="0 0.95 0">Light runners and trainers for the city and the track. <a href="#shop">Shop shoes</a></p>
+      </div>
+      <div class="strip__row">
+        <figure><img src="img/shoes-studio-01-l.webp" alt="A black running shoe on a grey studio floor"><figcaption>Studio</figcaption></figure>
+        <figure data-sc-reveal="up" data-sc-reveal-at="0.12 0.34"><img src="img/shoes-darkhero-01-l.webp" alt="A shoe lit hard against black"><figcaption>Night</figcaption></figure>
+        <figure data-sc-reveal="up" data-sc-reveal-at="0.34 0.56"><img src="img/shoes-onfoot-02-l.webp" alt="Running shoes worn on a road"><figcaption>On foot</figcaption></figure>
+        <figure data-sc-reveal="up" data-sc-reveal-at="0.56 0.78"><img src="img/shoes-detail-01-l.webp" alt="Close-up of the sole and laces"><figcaption>Detail</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section class="shop" id="shop" aria-labelledby="shop-h">
+    <div class="e-filters"><div class="sc-wrap e-filters__in">
+      <h2 id="shop-h" class="e-visually-hidden">Shoes: all products</h2>
+      <div class="e-chips" data-e-chips role="group" aria-label="Filter by type" style="display:flex;gap:.5rem"></div>
+      <span class="e-count" data-e-countlabel aria-live="polite"></span>
+      <label class="e-sort">Sort <select data-e-sort><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+    </div></div>
+    <div class="sc-wrap"><div class="e-grid" data-e-grid></div></div>
+  </section>
+  <section data-sc-act="pan" data-sc-span="3.2" aria-labelledby="run-h">
+    <div data-sc-stage class="run">
+      <div class="rail" data-sc-pan="0">
+        <div class="rail__lead sc-stack" data-sc-in>
+          <h2 id="run-h" class="sc-display sc-display--lg">In motion.</h2>
+          <p class="sc-body">Tested on road and track before they come to you.</p>
+        </div>
+        <figure class="shot"><div data-sc-tilt="5"><img src="img/shoes-motion-01-l.webp" alt="A runner mid-stride on a track" loading="lazy"></div><p>Track</p></figure>
+        <figure class="shot"><div data-sc-tilt="5"><img src="img/shoes-motion-02-l.webp" alt="A runner on a city street" loading="lazy"></div><p>City</p></figure>
+        <figure class="shot"><div data-sc-tilt="5"><img src="img/shoes-motion-05-l.webp" alt="A jump caught mid-air" loading="lazy"></div><p>Training</p></figure>
+        <figure class="shot"><div data-sc-tilt="5"><img src="img/shoes-activewear-01-l.webp" alt="Activewear on a model" loading="lazy"></div><p>Activewear</p></figure>
+        <div class="last">
+          <h2 class="sc-display sc-display--md">Find your pair.</h2>
+          <div class="cta-row"><a class="e-btn e-btn--accent" href="#shop" data-sc-magnet="0.25">Shop shoes</a><a class="e-btn e-btn--ghost" style="color:#eef0f2;border-color:#eef0f2" href="tech.html">Next: Tech</a></div>
+          <footer class="cfoot">
+        <a class="e-mark" href="index.html">EFILYM</a>
+        <nav aria-label="All collections"><a href="hoodies.html">Hoodies</a><a href="shoes.html" aria-current="page">Shoes</a><a href="tech.html">Tech</a><a href="watches.html">Watches</a><a href="skincare.html">Skincare</a><a href="perfume.html">Perfume</a><a href="process.html">How we work</a></nav>
+        <p class="e-demo">Shahpur Sadar, Sargodha · 0326 8639654 · Example store for investors: photos are placeholders, nothing is sold.</p>
+      </footer>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore;
+  S.grid(document.querySelector('#shop'), 'shoes', { band: { after: 4, html: '<div class="e-band" style="min-height:52vh"><img src="img/shoes-onfoot-04-l.webp" alt="" loading="lazy"><div><h3 class="sc-display sc-display--md">Built to be run in.</h3><p>Every pair is tested on road and track before it comes to you.</p></div></div>' } });
+
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

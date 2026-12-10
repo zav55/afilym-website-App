@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Product · EFILYM</title>
+<meta name="description" content="EFILYM product page: photos, sizes, delivery date and cash on delivery.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store product page: sticky gallery, sizes, delivery date by city, cash on delivery, add to bag and buy now. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#F7F6F3; --sc-surface:#EDEBE6; --sc-ink:#171615; --sc-ink-soft:#57544F; --sc-accent:#171615; --sc-accent-ink:#F7F6F3; }
+  .pd { display: grid; grid-template-columns: 1.45fr 1fr; gap: clamp(1.5rem, 4vw, 4.5rem); padding-top: calc(var(--e-bar-h) + 1rem); }
+  .crumbs { font-size: .88rem; color: var(--sc-ink-soft); padding-bottom: 1rem; }
+  .crumbs a { text-decoration: none; } .crumbs a:hover { text-decoration: underline; }
+  .gal { display: grid; gap: .6rem; padding-bottom: 3rem; }
+  .gal figure { margin: 0; background: var(--sc-surface); overflow: hidden; }
+  .gal img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+  .gal .pair { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .gal .pair img { aspect-ratio: 3/4; }
+  .buy { position: sticky; top: calc(var(--e-bar-h) + 1rem); align-self: start; padding-bottom: 3rem; }
+  .buy h1 { font-family: var(--sc-font-display); font-weight: 800; font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.02em; line-height: 1.05; margin: 0; }
+  .price { font-size: 1.3rem; margin: .6rem 0 0; font-variant-numeric: tabular-nums; }
+  .colour { color: var(--sc-ink-soft); margin: .3rem 0 0; }
+  .opt { border: 0; padding: 0; margin: 1.6rem 0 0; }
+  .opt legend { font-weight: 600; font-size: .95rem; margin-bottom: .6rem; display: flex; justify-content: space-between; width: 100%; }
+  .sizes { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .sizes button { min-width: 56px; min-height: 48px; border: 1px solid var(--e-line); background: transparent; border-radius: var(--e-radius); cursor: pointer; font-weight: 500; }
+  .sizes button[aria-pressed="true"] { background: var(--sc-ink); color: var(--sc-canvas); border-color: var(--sc-ink); }
+  .opt.is-missing .sizes button { border-color: var(--e-err); }
+  .opt-err { color: var(--e-err); font-size: .9rem; margin: .5rem 0 0; min-height: 1.2em; }
+  .actions { display: grid; gap: .6rem; margin-top: 1.4rem; }
+  .ship { margin-top: 1.4rem; border: 1px solid var(--e-line); border-radius: var(--e-radius); }
+  .ship > div { display: flex; gap: .8rem; padding: .9rem 1rem; font-size: .93rem; align-items: baseline; }
+  .ship > div + div { border-top: 1px solid var(--e-line); }
+  .ship b { font-weight: 600; }
+  .ship select { border: 0; border-bottom: 1px solid currentColor; background: transparent; font-weight: 600; padding: 0 .2rem; min-height: 32px; color: inherit; }
+  .ship .ic { flex: none; width: 1.2rem; text-align: center; }
+  .facts { margin: 1.8rem 0 0; display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.25rem; font-size: .93rem; }
+  .facts dt { color: var(--sc-ink-soft); }
+  .facts dd { margin: 0; }
+  .desc { margin: 1.4rem 0 0; color: var(--sc-ink-soft); max-width: 34rem; }
+  .pairs { padding-block: 4rem 5rem; border-top: 1px solid var(--e-line); }
+  .pairs h2 { margin-bottom: 1.5rem; }
+  .pairs .e-grid { --e-cols: 3; padding: 0; }
+  .mbar { display: none; }
+  .missing { padding: calc(var(--e-bar-h) + 4rem) 0 6rem; }
+  @media (max-width: 900px) {
+    .pd { grid-template-columns: 1fr; gap: 0; }
+    .gal { grid-auto-flow: column; grid-auto-columns: 86%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 1rem; }
+    .gal > * { scroll-snap-align: start; } .gal .pair { display: contents; }
+    .buy { position: static; }
+    .mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; gap: .5rem; align-items: center; padding: .6rem var(--sc-gutter) max(.6rem, env(safe-area-inset-bottom)); background: var(--sc-canvas); box-shadow: 0 -1px 0 var(--e-line); transform: translateY(110%); transition: transform .3s; }
+    .mbar.is-on { transform: none; }
+    .mbar .e-btn { flex: 1; min-height: 48px; padding: 0 .8rem; }
+    .mbar span { font-weight: 600; font-variant-numeric: tabular-nums; margin-right: .3rem; }
+    body { padding-bottom: 76px; }
+  }
+</style>
+</head>
+<body>
+<span data-sc-progress></span>
+<header class="e-bar is-solid" data-e-bar data-e-solid></header>
+<main id="main" data-pd></main>
+<div class="mbar" data-mbar aria-hidden="true"></div>
+
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore, E = S.E;
+  var CITIES = ['Lahore','Karachi','Islamabad','Rawalpindi','Faisalabad','Multan','Gujranwala','Sialkot','Sargodha','Shahpur Sadar','Peshawar','Quetta','Hyderabad','Bahawalpur'];
+  var id = decodeURIComponent(location.hash.slice(1));
+  var p = S.byId[id], root = document.querySelector('[data-pd]');
+  addEventListener('hashchange', function () { location.reload(); });
+
+  if (!p) {
+    root.innerHTML = '<div class="sc-wrap missing sc-stack"><h1 class="sc-display sc-display--lg">We could not find that product.</h1><p class="sc-body">It may have been renamed. Pick a collection to keep looking.</p><p><a class="e-btn" href="index.html">See all collections</a></p></div>';
+    return;
+  }
+  var col = E.collections[p.c];
+  document.title = p.t + ' · EFILYM';
+  var others = E.products.filter(function (x) { return x.c === p.c && x.id !== p.id; });
+  var extra = col.hero !== p.img[0] && col.hero !== p.img[1] ? col.hero : (others[0] && others[0].img[1]);
+  var size = '';
+  var city = S.getCity();
+
+  root.innerHTML =
+    '<div class="sc-wrap pd">' +
+      '<section aria-label="Photos">' +
+        '<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="' + p.c + '.html">' + col.short + '</a> / ' + S.esc(p.t) + '</nav>' +
+        '<div class="gal" data-sc-act="flow">' +
+          '<figure><img src="' + S.img(p.img[0], true) + '" alt="' + S.esc(p.t) + ', front"></figure>' +
+          '<div class="pair">' +
+            (p.img[1] ? '<figure data-sc-reveal="up" data-sc-reveal-at="0.18 0.42"><img src="' + S.img(p.img[1], true) + '" alt="' + S.esc(p.t) + ', in use" loading="lazy"></figure>' : '') +
+            (extra ? '<figure data-sc-reveal="up" data-sc-reveal-at="0.24 0.48"><img src="' + S.img(extra, true) + '" alt="" loading="lazy"></figure>' : '') +
+          '</div>' +
+        '</div>' +
+      '</section>' +
+      '<section class="buy" aria-labelledby="p-title">' +
+        '<h1 id="p-title">' + S.esc(p.t) + '</h1>' +
+        '<p class="price">' + S.rs(p.p) + '</p>' +
+        '<p class="colour">' + S.esc(p.col) + ' · ' + S.esc(p.spec) + '</p>' +
+        (p.sizes ? '<fieldset class="opt" data-opt><legend><span>Size</span><a class="e-link" href="#" data-guide style="font-weight:400;padding:0">Size guide</a></legend><div class="sizes">' + p.sizes.map(function (s) { return '<button type="button" aria-pressed="false" data-size="' + s + '">' + s + '</button>'; }).join('') + '</div><p class="opt-err" data-opt-err aria-live="polite"></p></fieldset>' : '') +
+        '<div class="actions"><button class="e-btn e-btn--wide" type="button" data-addbag>Add to bag</button><button class="e-btn e-btn--ghost e-btn--wide" type="button" data-buynow>Buy now</button></div>' +
+        '<div class="ship">' +
+          '<div><span class="ic" aria-hidden="true">&#9679;</span><span>Arrives <b data-date></b> in <label class="e-visually-hidden" for="city">City</label><select id="city" data-city>' + CITIES.map(function (c) { return '<option' + (c === city ? ' selected' : '') + '>' + c + '</option>'; }).join('') + '</select></span></div>' +
+          '<div><span class="ic" aria-hidden="true">Rs</span><span>Delivery ' + S.rs(E.delivery) + ', free on orders over ' + S.rs(E.freeOver) + '.</span></div>' +
+          '<div><span class="ic" aria-hidden="true">&#10003;</span><span><b>Cash on delivery</b>, or JazzCash, Easypaisa and card.</span></div>' +
+          '<div><span class="ic" aria-hidden="true">&#8634;</span><span>7-day free return. We collect it from your door.</span></div>' +
+        '</div>' +
+        '<dl class="facts">' + p.facts.map(function (f) { return '<dt>' + S.esc(f[0]) + '</dt><dd>' + S.esc(f[1]) + '</dd>'; }).join('') + '</dl>' +
+        '<p class="desc">' + S.esc(p.sum) + '</p>' +
+      '</section>' +
+    '</div>' +
+    '<section class="pairs" aria-labelledby="pairs-h" data-sc-act="flow"><div class="sc-wrap"><h2 id="pairs-h" class="sc-display sc-display--md" data-sc-in>Pairs well with</h2><div class="e-grid" data-sc-in data-sc-stagger="90">' + others.slice(0, 3).map(function (x) { return S.card(x); }).join('') + '</div></div></section>' +
+    '<footer class="e-foot"><div class="sc-wrap"><a class="e-mark" href="index.html">EFILYM</a><a href="' + p.c + '.html">Back to ' + col.short + '</a><a href="process.html">How we work</a><span class="e-demo">Example store for investors. Photos are placeholders; nothing is sold.</span></div></footer>';
+
+  var dateEl = root.querySelector('[data-date]'), cityEl = root.querySelector('[data-city]');
+  function paintDate() { dateEl.textContent = S.deliveryWindow(cityEl.value); }
+  cityEl.addEventListener('change', function () { S.setCity(cityEl.value); paintDate(); });
+  paintDate();
+
+  var opt = root.querySelector('[data-opt]'), err = root.querySelector('[data-opt-err]');
+  if (opt) opt.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-size]'); if (!b) return;
+    size = b.getAttribute('data-size');
+    opt.querySelectorAll('[data-size]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    opt.classList.remove('is-missing'); err.textContent = '';
+  });
+  var guide = root.querySelector('[data-guide]');
+  if (guide) guide.addEventListener('click', function (e) { e.preventDefault(); S.toast('Size guide: S fits chest 96 cm, M 102, L 108, XL 114.'); });
+
+  function needSize() {
+    if (!p.sizes || size) return false;
+    opt.classList.add('is-missing'); err.textContent = 'Pick a size first.';
+    opt.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    opt.querySelector('[data-size]').focus({ preventScroll: true });
+    return true;
+  }
+  function addIt(e) { var b = e.currentTarget; if (needSize()) return false; b.classList.add('is-loading'); setTimeout(function () { b.classList.remove('is-loading'); }, 350); S.add(p.id, size, 1); return true; }
+  root.querySelector('[data-addbag]').addEventListener('click', function (e) { if (addIt(e)) S.openBag(); });
+  root.querySelector('[data-buynow]').addEventListener('click', function (e) { if (addIt(e)) location.href = 'checkout.html'; });
+
+  var mbar = document.querySelector('[data-mbar]');
+  mbar.innerHTML = '<span>' + S.rs(p.p) + '</span><button class="e-btn e-btn--ghost" type="button" data-m="add">Add to bag</button><button class="e-btn" type="button" data-m="buy">Buy now</button>';
+  mbar.addEventListener('click', function (e) {
+    var m = e.target.closest('[data-m]'); if (!m) return;
+    root.querySelector(m.getAttribute('data-m') === 'add' ? '[data-addbag]' : '[data-buynow]').click();
+  });
+  var actions = root.querySelector('.actions');
+  new IntersectionObserver(function (en) { var on = !en[0].isIntersecting && en[0].boundingClientRect.top < 0; mbar.classList.toggle('is-on', on); mbar.setAttribute('aria-hidden', !on); }).observe(actions);
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

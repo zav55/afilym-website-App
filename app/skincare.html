@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skincare · EFILYM</title>
+<meta name="description" content="Simple routines for our heat and our water.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store, Skincare collection page with filters, product grid and bag. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#FAFAF8;--sc-surface:#F1F1EE;--sc-ink:#1B1B1B;--sc-ink-soft:#585854;--sc-accent:#2F6B5A;--sc-accent-ink:#FFFFFF; }
+
+  .cfoot { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 2rem; padding: 1.25rem var(--sc-gutter); font-size: .85rem; border-top: 1px solid var(--e-line); }
+  .cfoot nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+  .cfoot nav a { text-decoration: none; opacity: .8; padding-block: .5rem; }
+  .cfoot nav a:hover, .cfoot nav a[aria-current] { opacity: 1; text-decoration: underline; }
+  .cfoot .e-demo { margin: 0 0 0 auto; color: inherit; opacity: .7; }
+  .close { display: grid; grid-template-rows: 1fr auto; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+
+  .bars { display: grid; grid-template-rows: auto 1fr; gap: 1.25rem; padding: calc(var(--e-bar-h) + 1rem) var(--sc-gutter) 1.5rem; }
+  .bars__head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; }
+  .bars__head h1 { margin: 0; } .bars__head p { margin: 0; max-width: 22rem; }
+  .bars__row { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; min-height: 0; }
+  .bar { position: relative; display: flex; flex-direction: column; justify-content: end; padding: 1.25rem; text-decoration: none; color: #1b1b1b; overflow: hidden; }
+  .bar img { position: absolute; left: 50%; top: 8%; width: 70%; aspect-ratio: 1; object-fit: cover; translate: -50% 0; border-radius: 50%; mix-blend-mode: multiply; }
+  .bar h2 { position: relative; font-family: var(--sc-font-display); font-weight: 800; font-size: clamp(1.4rem, 2.4vw, 2.2rem); margin: 0; letter-spacing: -.02em; }
+  .bar p { position: relative; margin: .4rem 0 0; font-size: .92rem; color: #3b3b38; }
+  .bar:hover h2 { text-decoration: underline; }
+  .e-grid { --e-cols: 4; --e-gap: 1rem; --e-tile: #F1F1EE; --e-ratio: 3/4; }
+  .lab { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 4vw, 4rem); align-items: center; }
+  .lab__img { overflow: hidden; } .lab__img img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+  .kin { display: grid; grid-template-rows: 1fr auto; background: #2F6B5A; color: #F4F7F5; }
+  .kin__in { align-self: center; padding: calc(var(--e-bar-h) + 1rem) var(--sc-gutter) 2rem; max-width: 70rem; }
+  .kin h2 { font-size: clamp(2.6rem, 7.4vw, 7rem); margin: 0; }
+  .kin .cfoot { border-color: rgba(255,255,255,.2); }
+  @media (max-width: 860px) {
+    .bars__head { flex-direction: column; align-items: start; gap: .5rem; }
+    .bars__row { grid-template-columns: 1fr 1fr; } .bar { padding: .9rem; } .bar img { width: 56%; top: 6%; }
+    .lab { grid-template-columns: 1fr; }
+    .e-band { grid-column: 1/-1 !important; aspect-ratio: auto !important; min-height: 46vh !important; }
+  }
+</style>
+</head>
+<body class="c-skincare">
+<span data-sc-progress></span>
+<header class="e-bar" data-e-bar></header>
+<main id="main">
+
+  <section data-sc-act="pin" data-sc-span="2.2" aria-labelledby="hero-h">
+    <div data-sc-stage class="bars">
+      <div class="bars__head">
+        <h1 id="hero-h" class="sc-display sc-display--xl" data-sc-cue="0 0.95 0" data-sc-kinetic="words">Start with your skin.</h1>
+        <p class="sc-body" data-sc-cue="0 0.95 0">Pick what bothers you most. Simple routines for our heat and our water.</p>
+      </div>
+      <div class="bars__row">
+        <a class="bar" href="product.html#k-barrier" style="background:#E9D8C4"><img src="img/skincare-clinicwhite-03.webp" alt=""><h2>Dry and tight</h2><p>Barrier cream</p></a>
+        <a class="bar" href="product.html#k-cleanser" style="background:#CFE3D6" data-sc-reveal="up" data-sc-reveal-at="0.14 0.34"><img src="img/skincare-clinicwhite-01.webp" alt=""><h2>Oily by noon</h2><p>Gel cleanser</p></a>
+        <a class="bar" href="product.html#k-serum" style="background:#F2E2A8" data-sc-reveal="up" data-sc-reveal-at="0.34 0.54"><img src="img/skincare-liquidmacro-01.webp" alt=""><h2>Dull and tired</h2><p>Brightening serum</p></a>
+        <a class="bar" href="product.html#k-peptide" style="background:#EBCFCF" data-sc-reveal="up" data-sc-reveal-at="0.54 0.74"><img src="img/skincare-colorblock-03.webp" alt=""><h2>Red and sensitive</h2><p>Calming peptide cream</p></a>
+      </div>
+    </div>
+  </section>
+  <section class="shop" id="shop" aria-labelledby="shop-h">
+    <div class="e-filters"><div class="sc-wrap e-filters__in">
+      <h2 id="shop-h" class="e-visually-hidden">Skincare: all products</h2>
+      <div class="e-chips" data-e-chips role="group" aria-label="Filter by type" style="display:flex;gap:.5rem"></div>
+      <span class="e-count" data-e-countlabel aria-live="polite"></span>
+      <label class="e-sort">Sort <select data-e-sort><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+    </div></div>
+    <div class="sc-wrap"><div class="e-grid" data-e-grid></div></div>
+  </section>
+  <section class="sc-section" data-sc-act="flow" aria-labelledby="lab-h">
+    <div class="sc-wrap lab">
+      <div class="lab__img"><img src="img/skincare-liquidmacro-02-l.webp" alt="A drop of serum close up" loading="lazy" data-sc-parallax="-0.08"></div>
+      <div class="sc-stack" data-sc-in data-sc-stagger="80">
+        <h2 id="lab-h" class="sc-display sc-display--lg">Three steps. That is the routine.</h2>
+        <p class="sc-body">Cleanse, treat, moisturise. Morning and night. Every product lists what is inside on the front, in plain words.</p>
+        <p><a class="e-btn" href="product.html#k-duo">See the starter set</a></p>
+      </div>
+    </div>
+  </section>
+  <section data-sc-act="pin" data-sc-span="1.15" aria-labelledby="close-h">
+    <div data-sc-stage class="kin">
+      <div class="kin__in">
+        <h2 id="close-h" class="sc-display" data-sc-cue="0 1 0.3 0" data-sc-kinetic="words">Less on the shelf. More on your skin.</h2>
+        <div class="cta-row"><a class="e-btn" style="background:#F4F7F5;color:#1b1b1b;border-color:#F4F7F5" href="#shop" data-sc-magnet="0.25" data-sc-cue="0 1 0 0" data-sc-rise="0">Shop skincare</a><a class="e-btn e-btn--ghost" style="color:#F4F7F5;border-color:#F4F7F5" href="perfume.html">Next: Perfume</a></div>
+      </div>
+      <footer class="cfoot">
+        <a class="e-mark" href="index.html">EFILYM</a>
+        <nav aria-label="All collections"><a href="hoodies.html">Hoodies</a><a href="shoes.html">Shoes</a><a href="tech.html">Tech</a><a href="watches.html">Watches</a><a href="skincare.html" aria-current="page">Skincare</a><a href="perfume.html">Perfume</a><a href="process.html">How we work</a></nav>
+        <p class="e-demo">Shahpur Sadar, Sargodha · 0326 8639654 · Example store for investors: photos are placeholders, nothing is sold.</p>
+      </footer>
+    </div>
+  </section>
+</main>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore;
+  S.grid(document.querySelector('#shop'), 'skincare', { band: { after: 1, html: '<div class="e-band" style="grid-column: span 1; min-height: 0; aspect-ratio: 3/4"><img src="img/skincare-skinclose-01-l.webp" alt="" loading="lazy"><div><h3 style="font-family:var(--sc-font-display);margin:0">Light on skin.</h3><p>Textures that sink in fast in humid weather.</p></div></div>' } });
+
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

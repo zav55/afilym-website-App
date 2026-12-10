@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Watches · EFILYM</title>
+<meta name="description" content="Steel, sapphire and quiet dials.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store, Watches collection page with filters, product grid and bag. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#F1F1EF;--sc-surface:#E6E6E3;--sc-ink:#151515;--sc-ink-soft:#56565A;--sc-accent:#1F3A5F;--sc-accent-ink:#FFFFFF; }
+
+  .cfoot { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 2rem; padding: 1.25rem var(--sc-gutter); font-size: .85rem; border-top: 1px solid var(--e-line); }
+  .cfoot nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+  .cfoot nav a { text-decoration: none; opacity: .8; padding-block: .5rem; }
+  .cfoot nav a:hover, .cfoot nav a[aria-current] { opacity: 1; text-decoration: underline; }
+  .cfoot .e-demo { margin: 0 0 0 auto; color: inherit; opacity: .7; }
+  .close { display: grid; grid-template-rows: 1fr auto; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+
+  .e-bar:not(.is-solid) { color: #fff; }
+  .dial { overflow: hidden; background: #0f1012; }
+  .dial__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 52% 48%; transform: scale(calc(1 + var(--sc-p, 0) * 1.5)); }
+  .dial::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(8,10,14,.55), transparent 55%), rgba(8,10,14, calc(.12 + var(--sc-p, 0) * .5)); }
+  .dial__a, .dial__b { position: absolute; z-index: 1; color: #fff; }
+  .dial__a { left: var(--sc-gutter); bottom: 10vh; max-width: 30rem; }
+  .dial__a p { color: rgba(255,255,255,.85); margin: .8rem 0 0; }
+  .dial__b { right: var(--sc-gutter); bottom: 10vh; max-width: 28rem; text-align: right; }
+  .dial__b .sc-body { color: rgba(255,255,255,.85); margin-left: auto; }
+  .e-grid { --e-cols: 3; --e-gap: 1.25rem; --e-tile: #E6E6E3; --e-ratio: 4/5; }
+  .e-band { grid-column: span 2 !important; }
+  .twoup { display: grid; grid-template-rows: 1fr auto; }
+  .twoup__in { display: grid; grid-template-columns: 1fr 1fr; }
+  .twoup a { position: relative; overflow: hidden; color: #fff; text-decoration: none; }
+  .twoup a img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+  .twoup a:hover img { transform: scale(1.04); }
+  .twoup a::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(0deg, rgba(0,0,0,.6), transparent); }
+  .twoup a div { position: absolute; z-index: 1; left: 2rem; bottom: 2rem; }
+  .twoup a p { margin: .4rem 0 0; color: rgba(255,255,255,.86); }
+  .twoup .cfoot { background: var(--sc-canvas); }
+  @media (max-width: 860px) {
+    .dial__b { left: var(--sc-gutter); text-align: left; } .dial__b .sc-body { margin-left: 0; }
+    .twoup__in { grid-template-columns: 1fr; }
+    .e-band { grid-column: 1 / -1 !important; min-height: 46vh !important; }
+  }
+</style>
+</head>
+<body class="c-watches">
+<span data-sc-progress></span>
+<header class="e-bar" data-e-bar></header>
+<main id="main">
+
+  <section data-sc-act="pin" data-sc-span="2.2" aria-labelledby="hero-h">
+    <div data-sc-stage class="dial">
+      <img class="dial__img" src="img/watches-macro-01-l.webp" alt="Macro photo of a watch dial">
+      <div class="dial__a" data-sc-cue="0 0.4 0">
+        <h1 id="hero-h" class="sc-display sc-display--xl" data-sc-kinetic="words">Quiet dials.</h1>
+        <p>Steel, sapphire and nothing extra.</p>
+      </div>
+      <div class="dial__b" data-sc-cue="0.5">
+        <h2 class="sc-display sc-display--lg" data-sc-kinetic="lines">Closer than a shop window.</h2>
+        <p class="sc-body">Every watch photographed this close before it is listed.</p>
+        <div class="cta-row" style="justify-content:inherit"><a class="e-btn e-btn--accent" href="#shop">Shop watches</a></div>
+      </div>
+    </div>
+  </section>
+  <section class="shop" id="shop" aria-labelledby="shop-h">
+    <div class="e-filters"><div class="sc-wrap e-filters__in">
+      <h2 id="shop-h" class="e-visually-hidden">Watches: all products</h2>
+      <div class="e-chips" data-e-chips role="group" aria-label="Filter by type" style="display:flex;gap:.5rem"></div>
+      <span class="e-count" data-e-countlabel aria-live="polite"></span>
+      <label class="e-sort">Sort <select data-e-sort><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+    </div></div>
+    <div class="sc-wrap"><div class="e-grid" data-e-grid></div></div>
+  </section>
+  <section data-sc-act="pin" data-sc-span="1.2" aria-labelledby="close-h">
+    <div data-sc-stage class="twoup">
+      <h2 id="close-h" class="e-visually-hidden">Dress or sport</h2>
+      <div class="twoup__in">
+        <a href="#shop" data-watch-type="Dress" data-sc-reveal="right" data-sc-reveal-at="0 0.35"><img src="img/watches-stilllife-02-l.webp" alt="" loading="lazy"><div><h3 class="sc-display sc-display--lg">Dress</h3><p>Thin cases, leather and quiet dials.</p></div></a>
+        <a href="#shop" data-watch-type="Sport" data-sc-reveal="left" data-sc-reveal-at="0.08 0.42"><img src="img/watches-nature-04-l.webp" alt="" loading="lazy"><div><h3 class="sc-display sc-display--lg">Sport</h3><p>Steel bracelets and water resistance.</p></div></a>
+      </div>
+      <footer class="cfoot">
+        <a class="e-mark" href="index.html">EFILYM</a>
+        <nav aria-label="All collections"><a href="hoodies.html">Hoodies</a><a href="shoes.html">Shoes</a><a href="tech.html">Tech</a><a href="watches.html" aria-current="page">Watches</a><a href="skincare.html">Skincare</a><a href="perfume.html">Perfume</a><a href="process.html">How we work</a></nav>
+        <p class="e-demo">Shahpur Sadar, Sargodha · 0326 8639654 · Example store for investors: photos are placeholders, nothing is sold.</p>
+      </footer>
+    </div>
+  </section>
+</main>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore;
+  S.grid(document.querySelector('#shop'), 'watches', { band: { after: 2, html: '<div class="e-band" style="grid-column: span 2; min-height: 100%"><img src="img/watches-wrist-03-l.webp" alt="" loading="lazy"><div><h3 class="sc-display sc-display--md">Worn, not kept in a box.</h3><p>Sapphire on every model in this line.</p></div></div>' } });
+
+  document.querySelectorAll('[data-watch-type]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var t = a.getAttribute('data-watch-type');
+      setTimeout(function () { var b = document.querySelector('[data-e-chips] [data-t="' + t + '"]'); b && b.click(); }, 50);
+    });
+  });
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

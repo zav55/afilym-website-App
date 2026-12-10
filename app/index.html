@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EFILYM · Six collections</title>
+<meta name="description" content="EFILYM example store: hoodies, shoes, tech, watches, skincare and perfume. Private investor demo.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example website home: a 3D ring of six collection doors (hoodies, shoes, tech, watches, skincare, perfume) turned by scroll. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root {
+    --sc-canvas: #141210; --sc-surface: #1d1a17; --sc-ink: #f3efe8; --sc-ink-soft: #b9b2a7;
+    --sc-accent: #e8b04a; --sc-accent-ink: #141210;
+  }
+  body { overflow-x: hidden; }
+  .e-bar { color: var(--sc-ink); }
+
+  /* ---------- desktop: the ring ---------- */
+  .ring-act { position: relative; height: 640vh; }
+  .ring-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; place-items: center; perspective: 1500px; perspective-origin: 50% 46%; }
+  .ring-name { position: absolute; inset: auto 0 6vh 0; z-index: 0; padding-inline: var(--sc-gutter); display: flex; align-items: baseline; justify-content: space-between; gap: 2rem; pointer-events: none; }
+  .ring-name h1 { margin: 0; font-family: var(--sc-font-display); font-weight: 900; font-size: clamp(3rem, 9.5vw, 10rem); letter-spacing: -.035em; line-height: .86; color: var(--sc-ink); }
+  .ring-name h1 span { display: inline-block; transition: transform .55s cubic-bezier(.2,.8,.2,1), opacity .4s; }
+  .ring-name h1 span.is-out { transform: translateY(40%); opacity: 0; }
+  .ring-name p { margin: 0; max-width: 22rem; color: var(--sc-ink-soft); text-align: right; font-size: 1rem; }
+  .ring-tilt { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateX(var(--tx, 0deg)) rotateY(var(--ty, 0deg)); transition: transform .5s cubic-bezier(.2,.8,.2,1); display: grid; place-items: center; }
+  .ring { position: relative; width: var(--door-w); height: calc(var(--door-w) * 1.28); transform-style: preserve-3d; transform: translateY(-6vh) translateZ(calc(var(--R) * -1)) rotateY(var(--rot, 0deg)); --door-w: min(25vw, 50vh); --R: calc(var(--door-w) * .98); }
+  .door { position: absolute; inset: 0; display: block; transform: rotateY(calc(var(--i) * 60deg)) translateZ(var(--R)); backface-visibility: hidden; text-decoration: none; color: #fff; border-radius: 3px; overflow: hidden; background: #2a2622; transition: filter .4s, box-shadow .4s; filter: brightness(.48) saturate(.75); }
+  .door img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+  .door.is-front { filter: none; box-shadow: 0 40px 80px -30px rgba(0,0,0,.8); }
+  .door.is-front:hover img { transform: scale(1.04); }
+  .door span { position: absolute; left: 1rem; bottom: .9rem; font-family: var(--sc-font-display); font-weight: 700; font-size: 1.05rem; letter-spacing: .02em; }
+  .door::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(0deg, rgba(0,0,0,.55), transparent); }
+  .door span { z-index: 1; }
+  .door:focus-visible { outline: 3px solid var(--sc-accent); outline-offset: 4px; filter: none; }
+  .ring-enter { position: absolute; right: var(--sc-gutter); top: calc(var(--e-bar-h) + 1.25rem); z-index: 2; }
+  .ring-dots { position: absolute; left: var(--sc-gutter); top: 50%; translate: 0 -50%; display: grid; gap: .55rem; z-index: 2; }
+  .ring-dots button { width: 44px; height: 22px; border: 0; background: none; cursor: pointer; display: grid; align-items: center; padding: 0; }
+  .ring-dots button::before { content: ""; height: 2px; width: 18px; background: var(--sc-ink-soft); transition: width .3s, background .3s; }
+  .ring-dots button[aria-current="true"]::before { width: 40px; background: var(--sc-accent); }
+
+  /* ---------- phone: six full-height doors ---------- */
+  .stack { display: none; }
+  @media (max-width: 860px) {
+    .ring-act { display: none; }
+    html { scroll-snap-type: y mandatory; }
+    .stack { display: block; }
+    .stack a { position: relative; display: block; height: 100svh; scroll-snap-align: start; color: #fff; text-decoration: none; overflow: hidden; }
+    .stack img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .stack a::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(0deg, rgba(0,0,0,.6), transparent); }
+    .stack div { position: absolute; z-index: 1; left: var(--sc-gutter); right: var(--sc-gutter); bottom: max(2.2rem, env(safe-area-inset-bottom)); }
+    .stack h2 { margin: 0; font-family: var(--sc-font-display); font-weight: 900; font-size: clamp(2.8rem, 15vw, 4.6rem); letter-spacing: -.03em; line-height: .9; }
+    .stack p { margin: .6rem 0 0; color: rgba(255,255,255,.86); max-width: 24rem; }
+    .stack h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  }
+
+  /* ---------- reduced motion: plain grid ---------- */
+  @media (prefers-reduced-motion: reduce) and (min-width: 861px) {
+    .ring-act { height: auto; }
+    .ring-stage { position: static; height: auto; display: block; perspective: none; padding: calc(var(--e-bar-h) + 2rem) var(--sc-gutter) 3rem; }
+    .ring-tilt, .ring { transform: none !important; width: auto; height: auto; }
+    .ring { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .door { position: relative; transform: none; filter: none; aspect-ratio: 4/5; }
+    .ring-name { position: static; padding: 0 0 1.5rem; }
+    .ring-name h1 span { transition: none; }
+    .ring-dots, .ring-enter { display: none; }
+  }
+</style>
+</head>
+<body>
+<header class="e-bar" data-e-bar></header>
+
+<main id="main">
+  <section class="ring-act" aria-label="Collections">
+    <div class="ring-stage">
+      <div class="ring-name" aria-live="polite">
+        <h1><span data-name>Hoodies</span></h1>
+        <p data-line></p>
+      </div>
+      <a class="e-btn e-btn--accent ring-enter" data-enter href="hoodies.html">Enter Hoodies</a>
+      <div class="ring-dots" role="group" aria-label="Turn the ring to a collection" data-dots></div>
+      <div class="ring-tilt" data-tilt>
+        <div class="ring" data-ring></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack" aria-label="Collections" data-stack>
+    <h1>EFILYM collections</h1>
+  </section>
+</main>
+
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var E = window.EFILYM, S = window.EStore;
+  var keys = ['hoodies', 'shoes', 'tech', 'watches', 'skincare', 'perfume'];
+  var ring = document.querySelector('[data-ring]'), stack = document.querySelector('[data-stack]'), dots = document.querySelector('[data-dots]');
+  ring.innerHTML = keys.map(function (k, i) {
+    var c = E.collections[k];
+    return '<a class="door" style="--i:' + i + '" href="' + k + '.html" data-i="' + i + '"><img src="' + S.img(c.hero, true) + '" alt="' + c.name + '"><span>' + c.short + '</span></a>';
+  }).join('');
+  stack.insertAdjacentHTML('beforeend', keys.map(function (k) {
+    var c = E.collections[k];
+    return '<a href="' + k + '.html"><img src="' + S.img(c.hero, true) + '" alt="" loading="lazy"><div><h2>' + c.short + '</h2><p>' + c.line + '</p></div></a>';
+  }).join(''));
+  dots.innerHTML = keys.map(function (k, i) { return '<button type="button" data-go="' + i + '" aria-label="' + E.collections[k].short + '"></button>'; }).join('');
+
+  var act = document.querySelector('.ring-act'), doors = ring.querySelectorAll('.door');
+  var nameEl = document.querySelector('[data-name]'), lineEl = document.querySelector('[data-line]'), enter = document.querySelector('[data-enter]');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  var front = -1, target = 0, cur = 0;
+
+  function progress() {
+    var r = act.getBoundingClientRect(), travel = act.offsetHeight - innerHeight;
+    return Math.min(1, Math.max(0, -r.top / travel));
+  }
+  function setFront(i) {
+    if (i === front) return;
+    front = i;
+    var c = E.collections[keys[i]];
+    doors.forEach(function (d, j) { d.classList.toggle('is-front', j === i); d.tabIndex = 0; });
+    dots.querySelectorAll('button').forEach(function (b, j) { b.setAttribute('aria-current', j === i); });
+    nameEl.classList.add('is-out');
+    setTimeout(function () { nameEl.textContent = c.short; nameEl.classList.remove('is-out'); }, reduce.matches ? 0 : 180);
+    lineEl.textContent = c.line;
+    enter.textContent = 'Enter ' + c.short; enter.href = keys[i] + '.html';
+  }
+  function frame() {
+    if (!reduce.matches) {
+      target = progress() * 5;
+      cur += (target - cur) * 0.12;
+      if (Math.abs(target - cur) < 0.001) cur = target;
+      ring.style.setProperty('--rot', (-cur * 60) + 'deg');
+      setFront(Math.round(cur));
+    } else if (front < 0) setFront(0);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  function goTo(i) {
+    var travel = act.offsetHeight - innerHeight;
+    scrollTo({ top: act.offsetTop + travel * (i / 5), behavior: reduce.matches ? 'auto' : 'smooth' });
+  }
+  dots.addEventListener('click', function (e) { var b = e.target.closest('[data-go]'); if (b) goTo(+b.getAttribute('data-go')); });
+  ring.addEventListener('focusin', function (e) { var d = e.target.closest('.door'); if (d && !reduce.matches) goTo(+d.getAttribute('data-i')); });
+  /* A click on a side door turns the ring to it first; a click on the front door goes in. */
+  ring.addEventListener('click', function (e) {
+    var d = e.target.closest('.door'); if (!d || reduce.matches) return;
+    var i = +d.getAttribute('data-i');
+    if (i !== front) { e.preventDefault(); goTo(i); }
+  });
+
+  var tilt = document.querySelector('[data-tilt]');
+  if (matchMedia('(hover: hover)').matches) {
+    addEventListener('pointermove', function (e) {
+      if (reduce.matches) return;
+      var x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+      tilt.style.setProperty('--ty', (x * 8) + 'deg'); tilt.style.setProperty('--tx', (-y * 5) + 'deg');
+    }, { passive: true });
+  }
+})();
+</script>
+</body>
+</html>

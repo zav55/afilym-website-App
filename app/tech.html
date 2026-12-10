@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tech · EFILYM</title>
+<meta name="description" content="Watches, earbuds, headphones and power that keep up.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store, Tech collection page with filters, product grid and bag. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#0E0E0E;--sc-surface:#171717;--sc-ink:#F2F2F2;--sc-ink-soft:#A6A6A6;--sc-accent:#5CE1E6;--sc-accent-ink:#0E0E0E; }
+
+  .cfoot { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 2rem; padding: 1.25rem var(--sc-gutter); font-size: .85rem; border-top: 1px solid var(--e-line); }
+  .cfoot nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+  .cfoot nav a { text-decoration: none; opacity: .8; padding-block: .5rem; }
+  .cfoot nav a:hover, .cfoot nav a[aria-current] { opacity: 1; text-decoration: underline; }
+  .cfoot .e-demo { margin: 0 0 0 auto; color: inherit; opacity: .7; }
+  .close { display: grid; grid-template-rows: 1fr auto; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+
+  .field { display: grid; grid-template-rows: 1fr auto; padding: calc(var(--e-bar-h) + 1rem) var(--sc-gutter) 2rem; }
+  .field__row { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 1rem; align-items: center; }
+  .field__row img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+  .field__row img:nth-child(2) { transform: translateY(-3vh); }
+  .field__copy { display: flex; justify-content: space-between; align-items: end; gap: 2rem; }
+  .field__copy h1 { margin: 0; }
+  .field__copy p { margin: 0; max-width: 22rem; }
+  [data-sc-spotlight]::after { background: radial-gradient(520px circle at var(--sc-mx) var(--sc-my), rgba(92,225,230,.16), transparent 60%); }
+  .e-grid { --e-cols: 4; --e-gap: 1rem; --e-tile: #171717; --e-ratio: 1/1; --e-card-r: 8px; }
+  .e-filters { background: #0E0E0E; }
+  .e-chip { border-color: #333; }
+  .e-quick { background: var(--sc-accent); color: var(--sc-accent-ink); }
+  .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .why h3 { font-family: var(--sc-font-display); font-size: 1.25rem; margin: 0 0 .5rem; }
+  .why p { margin: 0; color: var(--sc-ink-soft); }
+  .tail { background: #070707; }
+  .tail .rail { height: 100%; align-items: center; gap: 1.25rem; padding-inline: var(--sc-gutter); }
+  .tail .rail__lead { flex: none; width: min(360px, 80vw); }
+  .tail .pc { flex: none; width: min(28vw, 400px); text-decoration: none; }
+  .tail .pc img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
+  .tail .pc span { display: flex; justify-content: space-between; margin-top: .6rem; font-size: .95rem; }
+  .tail .last { flex: none; width: min(460px, 86vw); padding-right: var(--sc-gutter); }
+  .tail .cfoot { border: 0; padding: 1.5rem 0 0; color: var(--sc-ink-soft); }
+  .tail .cfoot .e-demo { margin: 0; }
+  @media (max-width: 860px) {
+    .field__row { grid-template-columns: 1fr 1fr; } .field__row img:nth-child(3) { display: none; }
+    .field__copy { flex-direction: column; align-items: start; gap: .6rem; }
+    .why { grid-template-columns: 1fr; }
+    .tail .pc { width: 66vw; }
+  }
+</style>
+</head>
+<body class="c-tech">
+<span data-sc-progress></span>
+<header class="e-bar" data-e-bar></header>
+<main id="main">
+
+  <section data-sc-act="pin" data-sc-span="1.4" aria-labelledby="hero-h">
+    <div data-sc-stage class="field" data-sc-spotlight>
+      <div class="field__row">
+        <img src="img/tech-dark-01-l.webp" alt="Earbuds and case on black" data-sc-cue="0 0.9 0">
+        <img src="img/tech-dark-02-l.webp" alt="A smartwatch on black" data-sc-cue="0 0.9 0">
+        <img src="img/tech-dark-03-l.webp" alt="Headphones on black" data-sc-cue="0 0.9 0">
+      </div>
+      <div class="field__copy">
+        <h1 id="hero-h" class="sc-display sc-display--xl" data-sc-cue="0 0.9 0" data-sc-kinetic="words">Tech that keeps up.</h1>
+        <p class="sc-body" data-sc-cue="0 0.9 0">Watches, earbuds, headphones and power.</p>
+      </div>
+    </div>
+  </section>
+  <section class="shop" id="shop" aria-labelledby="shop-h">
+    <div class="e-filters"><div class="sc-wrap e-filters__in">
+      <h2 id="shop-h" class="e-visually-hidden">Tech: all products</h2>
+      <div class="e-chips" data-e-chips role="group" aria-label="Filter by type" style="display:flex;gap:.5rem"></div>
+      <span class="e-count" data-e-countlabel aria-live="polite"></span>
+      <label class="e-sort">Sort <select data-e-sort><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+    </div></div>
+    <div class="sc-wrap"><div class="e-grid" data-e-grid></div></div>
+  </section>
+  <section class="sc-section" data-sc-act="flow" aria-labelledby="why-h">
+    <div class="sc-wrap sc-stack">
+      <h2 id="why-h" class="sc-display sc-display--lg" data-sc-in>What every device comes with.</h2>
+      <div class="why" data-sc-in data-sc-stagger="90">
+        <div><h3>Local warranty</h3><p>Claims handled in Pakistan, not shipped abroad.</p></div>
+        <div><h3>Pakistani plugs</h3><p>Chargers that fit the sockets you have at home.</p></div>
+        <div><h3>Set up help</h3><p>Message us on WhatsApp and we walk you through pairing.</p></div>
+      </div>
+    </div>
+  </section>
+  <section data-sc-act="pan" data-sc-span="3" aria-labelledby="tail-h">
+    <div data-sc-stage class="tail">
+      <div class="rail" data-sc-pan="0" data-tech-rail>
+        <div class="rail__lead sc-stack">
+          <h2 id="tail-h" class="sc-display sc-display--lg">The full line.</h2>
+          <p class="sc-body">Seven devices, one charger habit.</p>
+        </div>
+        <!-- products injected -->
+        <div class="last">
+          <h2 class="sc-display sc-display--md">Pick yours.</h2>
+          <div class="cta-row"><a class="e-btn e-btn--accent" href="#shop" data-sc-magnet="0.25">Shop tech</a><a class="e-btn e-btn--ghost" href="watches.html">Next: Watches</a></div>
+          <footer class="cfoot">
+        <a class="e-mark" href="index.html">EFILYM</a>
+        <nav aria-label="All collections"><a href="hoodies.html">Hoodies</a><a href="shoes.html">Shoes</a><a href="tech.html" aria-current="page">Tech</a><a href="watches.html">Watches</a><a href="skincare.html">Skincare</a><a href="perfume.html">Perfume</a><a href="process.html">How we work</a></nav>
+        <p class="e-demo">Shahpur Sadar, Sargodha · 0326 8639654 · Example store for investors: photos are placeholders, nothing is sold.</p>
+      </footer>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore;
+  S.grid(document.querySelector('#shop'), 'tech', { sub: 'spec' });
+
+  var rail = document.querySelector('[data-tech-rail]'), last = rail.querySelector('.last');
+  S.E.products.filter(function (p) { return p.c === 'tech'; }).forEach(function (p) {
+    last.insertAdjacentHTML('beforebegin', '<a class="pc" href="product.html#' + p.id + '"><div data-sc-tilt="7"><img src="' + S.img(p.img[1] || p.img[0]) + '" alt="' + S.esc(p.t) + '" loading="lazy"></div><span><b>' + S.esc(p.t) + '</b><span>' + S.rs(p.p) + '</span></span></a>');
+  });
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

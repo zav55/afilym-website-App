@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Checkout · EFILYM</title>
+<meta name="description" content="EFILYM one-page checkout with cash on delivery.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store checkout: one page, Pakistani address, delivery dates, cash on delivery, JazzCash, Easypaisa, card. Demo only, nothing is charged.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#F7F6F3; --sc-surface:#FFFFFF; --sc-ink:#171615; --sc-ink-soft:#57544F; --sc-accent:#1F6B45; --sc-accent-ink:#FFFFFF; }
+  .co { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); padding: calc(var(--e-bar-h) + 2rem) 0 5rem; align-items: start; }
+  .co h1 { margin: 0 0 .4rem; }
+  .lede { color: var(--sc-ink-soft); margin: 0 0 1.5rem; }
+  .blk { background: var(--sc-surface); border: 1px solid var(--e-line); border-radius: 6px; padding: clamp(1.1rem, 2.5vw, 1.75rem); margin-bottom: 1rem; }
+  .blk h2 { font-family: var(--sc-font-display); font-size: 1.2rem; margin: 0 0 1rem; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+  .f { display: grid; gap: .35rem; margin-bottom: 1rem; }
+  .f label { font-size: .9rem; font-weight: 600; }
+  .f label small { font-weight: 400; color: var(--sc-ink-soft); }
+  .f input { min-height: 48px; border: 1px solid #c9c6c0; border-radius: var(--e-radius); padding: 0 .85rem; background: #fff; font-size: 1rem; }
+  .f input:focus { border-color: var(--sc-ink); outline: 2px solid var(--sc-ink); outline-offset: 0; }
+  .f .hint { font-size: .84rem; color: var(--sc-ink-soft); margin: 0; }
+  .f .err { font-size: .86rem; color: var(--e-err); margin: 0; display: none; }
+  .f.is-bad input { border-color: var(--e-err); }
+  .f.is-bad .err { display: block; }
+  .f.is-ok input { border-color: var(--e-ok); }
+  .choice { display: grid; gap: .5rem; }
+  .opt { display: grid; grid-template-columns: auto 1fr auto; gap: .8rem; align-items: center; padding: .95rem 1rem; border: 1px solid #c9c6c0; border-radius: var(--e-radius); cursor: pointer; }
+  .opt:has(input:checked) { border-color: var(--sc-ink); box-shadow: inset 0 0 0 1px var(--sc-ink); }
+  .opt:has(input:disabled) { opacity: .5; cursor: not-allowed; }
+  .opt input { width: 20px; height: 20px; accent-color: var(--sc-ink); margin: 0; }
+  .opt b { display: block; font-weight: 600; }
+  .opt small { color: var(--sc-ink-soft); font-size: .86rem; }
+  .opt .amt { font-variant-numeric: tabular-nums; font-size: .95rem; text-align: right; }
+  .tag { display: inline-block; font-size: .75rem; font-weight: 600; padding: .1rem .45rem; border-radius: 3px; background: #e3efe7; color: #1F6B45; margin-left: .4rem; vertical-align: 1px; }
+  .paynote { font-size: .88rem; color: var(--sc-ink-soft); margin: .8rem 0 0; }
+  .side { position: sticky; top: calc(var(--e-bar-h) + 1.5rem); }
+  .side .blk { margin: 0; }
+  .side .e-line-item { grid-template-columns: 64px 1fr auto; padding: .75rem 0; }
+  .side .e-line-item img { width: 64px; height: 80px; }
+  .side .e-step, .side .e-link { display: none; }
+  .side summary { cursor: pointer; font-weight: 600; display: none; min-height: 44px; align-items: center; }
+  .place { margin-top: 1rem; }
+  .place .e-btn { min-height: 56px; font-size: 1.05rem; background: var(--sc-accent); border-color: var(--sc-accent); color: var(--sc-accent-ink); }
+  .fine { font-size: .84rem; color: var(--sc-ink-soft); margin: .7rem 0 0; }
+  .formerr { color: var(--e-err); font-size: .92rem; margin: .6rem 0 0; min-height: 1.2em; }
+  .empty { padding: calc(var(--e-bar-h) + 4rem) 0 6rem; }
+  @media (max-width: 900px) {
+    .co { grid-template-columns: 1fr; }
+    .side { position: static; }
+    .side summary { display: flex; justify-content: space-between; }
+    .row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<span data-sc-progress></span>
+<header class="e-bar is-solid" data-e-bar data-e-solid></header>
+<main id="main" data-root>
+  <form class="sc-wrap co" novalidate data-form data-sc-act="flow">
+    <div>
+      <h1 class="sc-display sc-display--lg">Checkout</h1>
+      <p class="lede">No account needed. Demo only: nothing is charged or sent.</p>
+
+      <section class="blk" aria-labelledby="h-addr" data-sc-in>
+        <h2 id="h-addr">Contact and address</h2>
+        <div class="f" data-f="name"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><p class="err" id="name-err">Enter your full name.</p></div>
+        <div class="f" data-f="phone"><label for="phone">Mobile number</label><input id="phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="03XX-XXXXXXX" aria-describedby="phone-hint" required><p class="hint" id="phone-hint">The courier calls this number before delivery.</p><p class="err" id="phone-err">Enter an 11-digit number starting with 03.</p></div>
+        <div class="row">
+          <div class="f" data-f="city"><label for="cityin">City</label><input id="cityin" name="city" list="cities" autocomplete="address-level2" required><datalist id="cities"></datalist><p class="err" id="city-err">Pick your city from the list.</p></div>
+          <div class="f" data-f="area"><label for="area">Area or sector</label><input id="area" name="area" autocomplete="address-level3" placeholder="e.g. Gulberg III" required><p class="err" id="area-err">Enter your area.</p></div>
+        </div>
+        <div class="f" data-f="house"><label for="house">House and street</label><input id="house" name="house" autocomplete="street-address" placeholder="House 12, Street 4" required><p class="err" id="house-err">Enter your house and street.</p></div>
+        <div class="f" data-f="landmark"><label for="landmark">Nearest landmark <small>(optional, helps the courier)</small></label><input id="landmark" name="landmark" placeholder="Near the main mosque"></div>
+      </section>
+
+      <section class="blk" aria-labelledby="h-del" data-sc-in>
+        <h2 id="h-del">Delivery</h2>
+        <div class="choice" role="radiogroup" aria-labelledby="h-del" data-del></div>
+      </section>
+
+      <section class="blk" aria-labelledby="h-pay" data-sc-in>
+        <h2 id="h-pay">Payment</h2>
+        <div class="choice" role="radiogroup" aria-labelledby="h-pay">
+          <label class="opt"><input type="radio" name="pay" value="cod" checked><span><b>Cash on delivery</b><small>Pay the courier in cash when it arrives.</small></span><span></span></label>
+          <label class="opt"><input type="radio" name="pay" value="jazzcash"><span><b>JazzCash</b><small>Approve the payment in your JazzCash app.</small></span><span class="tag">Free delivery</span></label>
+          <label class="opt"><input type="radio" name="pay" value="easypaisa"><span><b>Easypaisa</b><small>Approve the payment in your Easypaisa app.</small></span><span class="tag">Free delivery</span></label>
+          <label class="opt"><input type="radio" name="pay" value="card"><span><b>Debit or credit card</b><small>You finish on your bank's secure page.</small></span><span class="tag">Free delivery</span></label>
+        </div>
+        <p class="paynote">Pay online and standard delivery is free. Cash on delivery is always available.</p>
+      </section>
+    </div>
+
+    <aside class="side" aria-labelledby="h-sum">
+      <div class="blk">
+        <details open data-sumbox><summary><span id="h-sum">Order summary</span><span data-sumtotal></span></summary>
+          <h2 class="e-visually-hidden">Order summary</h2>
+          <div data-lines></div>
+        </details>
+        <div data-sum style="margin-top:.8rem"></div>
+        <div class="place">
+          <button class="e-btn e-btn--wide" type="submit" data-place>Place order</button>
+          <p class="formerr" data-formerr role="alert"></p>
+          <p class="fine">We will WhatsApp you to confirm before we ship. 7-day free return.</p>
+        </div>
+      </div>
+    </aside>
+  </form>
+</main>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore, E = S.E;
+  var CITIES = ['Lahore','Karachi','Islamabad','Rawalpindi','Faisalabad','Multan','Gujranwala','Sialkot','Sargodha','Shahpur Sadar','Peshawar','Quetta','Hyderabad','Bahawalpur','Sukkur','Abbottabad','Mardan','Sahiwal','Jhelum','Okara'];
+  var EXPRESS = ['Lahore','Karachi','Islamabad'];
+  var form = document.querySelector('[data-form]');
+
+  if (!S.bag().length) {
+    document.querySelector('[data-root]').innerHTML = '<div class="sc-wrap empty sc-stack"><h1 class="sc-display sc-display--lg">Your bag is empty.</h1><p class="sc-body">Add something first, then come back here to check out.</p><p><a class="e-btn" href="index.html">See the collections</a></p></div>';
+    return;
+  }
+  document.getElementById('cities').innerHTML = CITIES.map(function (c) { return '<option value="' + c + '">'; }).join('');
+  var cityIn = document.getElementById('cityin');
+  var saved = S.load('efilym-checkout', {});
+  ['name','phone','area','house','landmark'].forEach(function (k) { if (saved[k]) form[k].value = saved[k]; });
+  cityIn.value = saved.city || S.getCity();
+
+  var state = { del: 'standard' };
+  function pay() { return form.querySelector('input[name=pay]:checked').value; }
+  function cost() {
+    var t = S.totals(), online = pay() !== 'cod';
+    var d = state.del === 'express' ? 450 : (t.sub >= E.freeOver || online ? 0 : E.delivery);
+    return { sub: t.sub, d: d, total: t.sub + d, n: t.n };
+  }
+  function paintDel() {
+    var city = cityIn.value, canExp = EXPRESS.indexOf(city) >= 0;
+    if (!canExp && state.del === 'express') state.del = 'standard';
+    var c = cost(), std = S.totals().sub >= E.freeOver || pay() !== 'cod' ? 'Free' : S.rs(E.delivery);
+    document.querySelector('[data-del]').innerHTML =
+      '<label class="opt"><input type="radio" name="del" value="standard"' + (state.del === 'standard' ? ' checked' : '') + '><span><b>Standard</b><small>Arrives ' + S.deliveryWindow(city || 'Other') + '</small></span><span class="amt">' + std + '</span></label>' +
+      '<label class="opt"><input type="radio" name="del" value="express"' + (state.del === 'express' ? ' checked' : '') + (canExp ? '' : ' disabled') + '><span><b>Express</b><small>' + (canExp ? 'Arrives ' + S.deliveryWindow(city, true) : 'Lahore, Karachi and Islamabad only') + '</small></span><span class="amt">' + S.rs(450) + '</span></label>';
+  }
+  function paintSum() {
+    var c = cost();
+    document.querySelector('[data-lines]').innerHTML = S.linesHTML();
+    document.querySelector('[data-sum]').innerHTML = '<div class="e-sum"><div><span>Subtotal (' + c.n + (c.n === 1 ? ' item' : ' items') + ')</span><span>' + S.rs(c.sub) + '</span></div><div><span>Delivery</span><span>' + (c.d ? S.rs(c.d) : 'Free') + '</span></div><div class="is-total"><span>Total</span><span>' + S.rs(c.total) + '</span></div></div>';
+    document.querySelector('[data-sumtotal]').textContent = S.rs(c.total);
+    document.querySelector('[data-place]').textContent = 'Place order · ' + S.rs(c.total);
+  }
+  function paint() { paintDel(); paintSum(); }
+  paint();
+  if (matchMedia('(max-width: 900px)').matches) document.querySelector('[data-sumbox]').open = false;
+
+  form.addEventListener('change', function (e) {
+    if (e.target.name === 'del') state.del = e.target.value;
+    if (e.target.name === 'pay' || e.target.name === 'del') paint();
+  });
+  cityIn.addEventListener('change', function () { if (CITIES.indexOf(cityIn.value) >= 0) S.setCity(cityIn.value); paint(); });
+
+  /* phone: format as 03XX-XXXXXXX while typing */
+  var phone = form.phone;
+  phone.addEventListener('input', function () {
+    var d = phone.value.replace(/\D/g, '').replace(/^92/, '0').slice(0, 11);
+    phone.value = d.length > 4 ? d.slice(0, 4) + '-' + d.slice(4) : d;
+  });
+
+  var rules = {
+    name: function (v) { return v.trim().split(/\s+/).length >= 2 || v.trim().length >= 3; },
+    phone: function (v) { return /^03\d{2}-?\d{7}$/.test(v.trim()); },
+    city: function (v) { return CITIES.indexOf(v.trim()) >= 0; },
+    area: function (v) { return v.trim().length >= 2; },
+    house: function (v) { return v.trim().length >= 3; }
+  };
+  function check(k) {
+    var wrap = form.querySelector('[data-f="' + k + '"]'), input = wrap.querySelector('input'), ok = rules[k](input.value);
+    wrap.classList.toggle('is-bad', !ok); wrap.classList.toggle('is-ok', ok);
+    input.setAttribute('aria-invalid', !ok);
+    if (!ok) input.setAttribute('aria-describedby', (k === 'phone' ? 'phone-hint ' : '') + k + '-err'); else input.setAttribute('aria-describedby', k === 'phone' ? 'phone-hint' : '');
+    return ok;
+  }
+  Object.keys(rules).forEach(function (k) {
+    var input = form.querySelector('[data-f="' + k + '"] input');
+    input.addEventListener('blur', function () { if (input.value) check(k); });
+    input.addEventListener('input', function () { if (input.closest('.f').classList.contains('is-bad')) check(k); if (!form.querySelector('.f.is-bad')) document.querySelector('[data-formerr]').textContent = ''; });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = Object.keys(rules).filter(function (k) { return !check(k); });
+    var fe = document.querySelector('[data-formerr]');
+    if (bad.length) {
+      fe.textContent = bad.length === 1 ? 'One field needs a fix.' : bad.length + ' fields need a fix.';
+      form.querySelector('[data-f="' + bad[0] + '"] input').focus();
+      return;
+    }
+    fe.textContent = '';
+    var data = { name: form.name.value.trim(), phone: form.phone.value, city: cityIn.value, area: form.area.value.trim(), house: form.house.value.trim(), landmark: form.landmark.value.trim() };
+    S.save('efilym-checkout', data);
+    var btn = document.querySelector('[data-place]'); btn.classList.add('is-loading'); btn.textContent = 'Placing order';
+    var c = cost();
+    var no = 'EF-' + String(Date.now()).slice(-6);
+    var order = { no: no, at: Date.now(), lines: S.bag().slice(), sub: c.sub, d: c.d, total: c.total, del: state.del, when: S.deliveryWindow(data.city, state.del === 'express'), pay: pay(), to: data };
+    S.save('efilym-last-order', order);
+    setTimeout(function () { S.clear(); location.href = 'order.html#' + no; }, 900);
+  });
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

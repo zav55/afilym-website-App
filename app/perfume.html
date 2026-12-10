@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Perfume · EFILYM</title>
+<meta name="description" content="Scents built from oud, rose, citrus and wood.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store, Perfume collection page with filters, product grid and bag. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#FFFFFF;--sc-surface:#F4F2EF;--sc-ink:#171512;--sc-ink-soft:#5A554E;--sc-accent:#7A1F2B;--sc-accent-ink:#FFFFFF; }
+
+  .cfoot { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 2rem; padding: 1.25rem var(--sc-gutter); font-size: .85rem; border-top: 1px solid var(--e-line); }
+  .cfoot nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+  .cfoot nav a { text-decoration: none; opacity: .8; padding-block: .5rem; }
+  .cfoot nav a:hover, .cfoot nav a[aria-current] { opacity: 1; text-decoration: underline; }
+  .cfoot .e-demo { margin: 0 0 0 auto; color: inherit; opacity: .7; }
+  .close { display: grid; grid-template-rows: 1fr auto; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+
+  .ed { min-height: 100svh; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; padding-top: var(--e-bar-h); }
+  .ed__copy { display: flex; flex-direction: column; justify-content: end; padding: 3rem var(--sc-gutter) 10vh; }
+  .ed__copy h1 { margin: 0 0 1.2rem; }
+  .ed__copy .sc-body { margin-bottom: 1.6rem; }
+  .ed__img { position: relative; overflow: hidden; animation: ed-wipe 1.3s cubic-bezier(.7,0,.2,1) .15s both; }
+  .ed__img img { position: absolute; inset: -6% 0; width: 100%; height: 112%; object-fit: cover; }
+  @keyframes ed-wipe { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+  .e-grid { --e-cols: 3; --e-gap: 2.5rem 1.5rem; --e-tile: #F4F2EF; --e-ratio: 4/5; --e-card-r: 0; }
+  .scents { display: grid; grid-template-rows: auto 1fr auto; background: #15110F; color: #F1EAE2; padding-top: var(--e-bar-h); }
+  .scents__head { padding: 1.5rem var(--sc-gutter) 1rem; display: flex; justify-content: space-between; align-items: end; gap: 2rem; }
+  .scents__head h2 { margin: 0; }
+  .scents__list { display: grid; grid-template-rows: repeat(3, 1fr); min-height: 0; }
+  .scent { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 var(--sc-gutter); overflow: hidden; color: #F1EAE2; text-decoration: none; border-top: 1px solid rgba(255,255,255,.12); }
+  .scent img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .38; transition: opacity .5s, transform 1s cubic-bezier(.2,.7,.2,1); }
+  .scent:hover img { opacity: .6; transform: scale(1.03); }
+  .scent h3 { position: relative; margin: 0; font-family: var(--sc-font-display); font-weight: 800; font-size: clamp(1.8rem, 4.6vw, 4rem); letter-spacing: -.03em; }
+  .scent p { position: relative; margin: 0; max-width: 20rem; text-align: right; color: #d9d0c5; }
+  .scents .cfoot { border-color: rgba(255,255,255,.14); color: #d9d0c5; }
+  @media (max-width: 860px) {
+    .ed { grid-template-columns: 1fr; grid-template-rows: 56svh auto; }
+    .ed__img { order: -1; } .ed__copy { padding: 1.5rem var(--sc-gutter) 2.5rem; }
+    .scent { flex-direction: column; align-items: start; justify-content: center; } .scent p { text-align: left; }
+    .scents__head { flex-direction: column; align-items: start; gap: .5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .ed__img { animation: none; } }
+</style>
+</head>
+<body class="c-perfume">
+<span data-sc-progress></span>
+<header class="e-bar" data-e-bar></header>
+<main id="main">
+
+  <section class="ed" data-sc-act="flow" aria-labelledby="hero-h">
+    <div class="ed__copy">
+      <h1 id="hero-h" class="sc-display sc-display--xl">Perfume, worn close.</h1>
+      <p class="sc-body">Scents built from oud, rose, citrus and wood, blended for long days in warm weather.</p>
+      <p><a class="e-btn" href="#shop">Shop perfume</a></p>
+    </div>
+    <div class="ed__img"><img src="img/perfume-gallerywhite-02-l.webp" alt="A perfume bottle on a white plinth" data-sc-parallax="-0.1"></div>
+  </section>
+  <section class="shop" id="shop" aria-labelledby="shop-h">
+    <div class="e-filters"><div class="sc-wrap e-filters__in">
+      <h2 id="shop-h" class="e-visually-hidden">Perfume: all products</h2>
+      <div class="e-chips" data-e-chips role="group" aria-label="Filter by type" style="display:flex;gap:.5rem"></div>
+      <span class="e-count" data-e-countlabel aria-live="polite"></span>
+      <label class="e-sort">Sort <select data-e-sort><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+    </div></div>
+    <div class="sc-wrap"><div class="e-grid" data-e-grid></div></div>
+  </section>
+  <section data-sc-act="pin" data-sc-span="1.5" data-sc-drift="#15110F" aria-labelledby="close-h">
+    <div data-sc-stage class="scents">
+      <div class="scents__head">
+        <h2 id="close-h" class="sc-display sc-display--lg" data-sc-cue="0 1 0.3 0" data-sc-kinetic="lines">Find it by what it smells like.</h2>
+      </div>
+      <div class="scents__list">
+        <a class="scent" href="product.html#f-santal" data-sc-cue="0 1 0 0"><img src="img/perfume-apothecary-03-l.webp" alt="" loading="lazy"><h3>Oud and wood</h3><p>Warm, smoky, lasts into the night.</p></a>
+        <a class="scent" href="product.html#f-rose" data-sc-cue="0 1 0 0"><img src="img/perfume-botanical-01-l.webp" alt="" loading="lazy"><h3>Rose</h3><p>Soft and bright, for every day.</p></a>
+        <a class="scent" href="product.html#f-fig" data-sc-cue="0 1 0 0"><img src="img/perfume-outdoor-02-l.webp" alt="" loading="lazy"><h3>Fresh and green</h3><p>Fig, citrus and cut grass for the heat.</p></a>
+      </div>
+      <footer class="cfoot">
+        <a class="e-mark" href="index.html">EFILYM</a>
+        <nav aria-label="All collections"><a href="hoodies.html">Hoodies</a><a href="shoes.html">Shoes</a><a href="tech.html">Tech</a><a href="watches.html">Watches</a><a href="skincare.html">Skincare</a><a href="perfume.html" aria-current="page">Perfume</a><a href="process.html">How we work</a></nav>
+        <p class="e-demo">Shahpur Sadar, Sargodha · 0326 8639654 · Example store for investors: photos are placeholders, nothing is sold.</p>
+      </footer>
+    </div>
+  </section>
+</main>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore;
+  S.grid(document.querySelector('#shop'), 'perfume', {});
+
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

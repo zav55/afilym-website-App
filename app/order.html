@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Order placed · EFILYM</title>
+<meta name="description" content="Your EFILYM order confirmation and tracking.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store order confirmation and tracking: order number, delivery dates, WhatsApp confirmation. Demo only.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#F7F6F3; --sc-surface:#FFFFFF; --sc-ink:#171615; --sc-ink-soft:#57544F; --sc-accent:#1F6B45; --sc-accent-ink:#FFFFFF; }
+  .ok { padding: calc(var(--e-bar-h) + 3rem) 0 5rem; display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+  .ok h1 { margin: 0 0 .8rem; }
+  .ok .sc-lede { color: var(--sc-ink-soft); }
+  .tick { width: 56px; height: 56px; border-radius: 50%; background: var(--sc-accent); color: #fff; display: grid; place-items: center; font-size: 1.6rem; margin-bottom: 1.2rem; }
+  .track { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 0; }
+  .track li { position: relative; padding: 0 0 1.4rem 2.2rem; color: var(--sc-ink-soft); }
+  .track li::before { content: ""; position: absolute; left: 0; top: .2rem; width: 14px; height: 14px; border-radius: 50%; border: 2px solid #bdb9b2; background: var(--sc-canvas); }
+  .track li::after { content: ""; position: absolute; left: 7px; top: 1.2rem; bottom: .1rem; width: 2px; background: #d8d5cf; }
+  .track li:last-child::after { display: none; }
+  .track li.is-done { color: var(--sc-ink); } .track li.is-done::before { background: var(--sc-accent); border-color: var(--sc-accent); }
+  .track li.is-now { color: var(--sc-ink); font-weight: 600; } .track li.is-now::before { border-color: var(--sc-accent); }
+  .track small { display: block; font-weight: 400; color: var(--sc-ink-soft); }
+  .card { background: var(--sc-surface); border: 1px solid var(--e-line); border-radius: 6px; padding: 1.5rem; display: grid; gap: 1rem; }
+  .card h2 { font-family: var(--sc-font-display); font-size: 1.15rem; margin: 0; }
+  .card dl { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; margin: 0; font-size: .93rem; }
+  .card dt { color: var(--sc-ink-soft); } .card dd { margin: 0; }
+  .card .e-line-item { grid-template-columns: 56px 1fr auto; padding: .6rem 0; } .card .e-line-item img { width: 56px; height: 70px; }
+  .acct { margin-top: 1rem; background: #EAF2EC; border-radius: 6px; padding: 1.25rem; }
+  .acct h2 { font-family: var(--sc-font-display); font-size: 1.1rem; margin: 0 0 .4rem; }
+  .acct p { margin: 0 0 .9rem; color: #3c4a41; }
+  @media (max-width: 860px) { .ok { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="e-bar is-solid" data-e-bar data-e-solid></header>
+<main id="main" data-root></main>
+<footer class="e-foot"><div class="sc-wrap"><a class="e-mark" href="index.html">EFILYM</a><a href="process.html">How we work</a><span class="e-demo">Example store for investors. Nothing was charged or sent.</span></div></footer>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore, root = document.querySelector('[data-root]');
+  var o = S.load('efilym-last-order', null);
+  if (!o || ('#' + o.no) !== location.hash) {
+    root.innerHTML = '<div class="sc-wrap ok"><div class="sc-stack"><h1 class="sc-display sc-display--lg">We could not find that order.</h1><p class="sc-body">Orders in this demo live only in this browser. Place one from any collection to see this page.</p><p><a class="e-btn" href="index.html">See the collections</a></p></div></div>';
+    return;
+  }
+  var pays = { cod: 'Cash on delivery', jazzcash: 'JazzCash', easypaisa: 'Easypaisa', card: 'Card' };
+  var first = o.to.name.split(' ')[0];
+  var items = o.lines.map(function (l) { var p = S.byId[l.id]; return p ? '<div class="e-line-item"><img src="' + S.img(p.img[0]) + '" alt=""><div><h3>' + S.esc(p.t) + '</h3><p>' + (l.size ? 'Size ' + S.esc(l.size) + ' · ' : '') + 'Qty ' + l.q + '</p></div><div class="e-line-item__price">' + S.rs(p.p * l.q) + '</div></div>' : ''; }).join('');
+  root.innerHTML =
+    '<div class="sc-wrap ok" data-sc-act="flow">' +
+      '<section aria-labelledby="ok-h">' +
+        '<div class="tick" aria-hidden="true">&#10003;</div>' +
+        '<h1 id="ok-h" class="sc-display sc-display--lg" data-sc-in>Thank you, ' + S.esc(first) + '. Your order is in.</h1>' +
+        '<p class="sc-lede" data-sc-in>Order <b>' + o.no + '</b>. It arrives <b>' + o.when + '</b>. We will WhatsApp <b>' + S.esc(o.to.phone) + '</b> to confirm before we ship.</p>' +
+        '<ol class="track" aria-label="Order progress" data-sc-in data-sc-stagger="110">' +
+          '<li class="is-done">Order placed<small>Just now</small></li>' +
+          '<li class="is-now">Confirm on WhatsApp<small>Reply YES to the message we send</small></li>' +
+          '<li>Packed in Sargodha</li>' +
+          '<li>With the courier<small>They call before they come</small></li>' +
+          '<li>Delivered<small>' + o.when + '</small></li>' +
+        '</ol>' +
+        '<div class="acct" data-sc-in><h2>Track it next time in one tap</h2><p>Save your details with your mobile number. No password needed.</p><button class="e-btn" type="button" data-acct>Save my details</button></div>' +
+      '</section>' +
+      '<aside class="card" aria-labelledby="sum-h" data-sc-in>' +
+        '<h2 id="sum-h">Order ' + o.no + '</h2>' + items +
+        '<div class="e-sum"><div><span>Subtotal</span><span>' + S.rs(o.sub) + '</span></div><div><span>Delivery (' + o.del + ')</span><span>' + (o.d ? S.rs(o.d) : 'Free') + '</span></div><div class="is-total"><span>' + (o.pay === 'cod' ? 'Pay on delivery' : 'Total') + '</span><span>' + S.rs(o.total) + '</span></div></div>' +
+        '<dl><dt>Payment</dt><dd>' + pays[o.pay] + '</dd><dt>Deliver to</dt><dd>' + S.esc(o.to.house) + ', ' + S.esc(o.to.area) + ', ' + S.esc(o.to.city) + (o.to.landmark ? '<br>Near ' + S.esc(o.to.landmark) : '') + '</dd></dl>' +
+        '<a class="e-btn e-btn--ghost e-btn--wide" href="index.html">Keep shopping</a>' +
+      '</aside>' +
+    '</div>';
+  root.querySelector('[data-acct]').addEventListener('click', function (e) { e.currentTarget.disabled = true; e.currentTarget.textContent = 'Saved on this device'; S.toast('Details saved. Demo only: nothing left your browser.'); });
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

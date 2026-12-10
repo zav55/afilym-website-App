@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your bag · EFILYM</title>
+<meta name="description" content="Your EFILYM bag.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="EFILYM example store bag page: quantities, undo remove, free delivery progress and full costs. Private investor demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23141210'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23F3EFE8' font-family='Arial' font-weight='700'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scrollcraft.css">
+<link rel="stylesheet" href="assets/efilym.css">
+<style>
+  :root { --sc-canvas:#F7F6F3; --sc-surface:#EDEBE6; --sc-ink:#171615; --sc-ink-soft:#57544F; --sc-accent:#171615; --sc-accent-ink:#F7F6F3; }
+  .cart { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); padding: calc(var(--e-bar-h) + 2.5rem) 0 4rem; }
+  .cart h1 { margin-bottom: .5rem; }
+  .cart .e-line-item { grid-template-columns: 110px 1fr auto; }
+  .cart .e-line-item img { width: 110px; height: 138px; }
+  .panel { position: sticky; top: calc(var(--e-bar-h) + 1.5rem); align-self: start; background: var(--sc-surface); padding: 1.5rem; border-radius: var(--e-radius); display: grid; gap: 1rem; }
+  .panel h2 { font-family: var(--sc-font-display); font-size: 1.2rem; margin: 0; }
+  .trust { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; font-size: .9rem; color: var(--sc-ink-soft); }
+  .more { padding-block: 3rem 5rem; border-top: 1px solid var(--e-line); }
+  .more .e-grid { --e-cols: 4; padding: 1.5rem 0 0; }
+  @media (max-width: 860px) { .cart { grid-template-columns: 1fr; } .panel { position: static; } .cart .e-line-item { grid-template-columns: 84px 1fr auto; } .cart .e-line-item img { width: 84px; height: 104px; } }
+</style>
+</head>
+<body>
+<header class="e-bar is-solid" data-e-bar data-e-solid></header>
+<main id="main">
+  <div class="sc-wrap cart">
+    <section aria-labelledby="bag-h">
+      <h1 id="bag-h" class="sc-display sc-display--lg">Your bag</h1>
+      <div data-lines></div>
+    </section>
+    <aside class="panel" aria-labelledby="sum-h" data-panel>
+      <h2 id="sum-h">Order summary</h2>
+      <div data-sum></div>
+      <a class="e-btn e-btn--wide" href="checkout.html" data-go>Checkout</a>
+      <ul class="trust"><li>Cash on delivery, JazzCash, Easypaisa or card</li><li>7-day free return, collected from your door</li><li>No account needed</li></ul>
+    </aside>
+  </div>
+  <section class="more" data-sc-act="flow" aria-labelledby="more-h"><div class="sc-wrap"><h2 id="more-h" class="sc-display sc-display--md" data-sc-in>You might also like</h2><div class="e-grid" data-more data-sc-in data-sc-stagger="80"></div></div></section>
+</main>
+<footer class="e-foot"><div class="sc-wrap"><a class="e-mark" href="index.html">EFILYM</a><a href="process.html">How we work</a><span class="e-demo">Example store for investors. Nothing is sold or charged.</span></div></footer>
+<script src="assets/catalog.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function () {
+  var S = window.EStore;
+  var lines = document.querySelector('[data-lines]'), sum = document.querySelector('[data-sum]'), panel = document.querySelector('[data-panel]'), go = document.querySelector('[data-go]');
+  function paint() {
+    var t = S.totals();
+    if (!S.bag().length) { lines.innerHTML = S.linesHTML() + S.emptyHTML(); panel.hidden = true; return; }
+    panel.hidden = false;
+    lines.innerHTML = S.freeBar(t) + S.linesHTML();
+    sum.innerHTML = S.sumHTML(t);
+    go.textContent = 'Checkout · ' + S.rs(t.total);
+  }
+  S.bindLines(lines); S.onChange(paint); paint();
+  var inBag = S.bag().map(function (l) { return l.id; });
+  var picks = S.E.products.filter(function (p) { return inBag.indexOf(p.id) < 0 && !p.sizes; }).slice(0, 8).filter(function (_, i) { return i % 2 === 0; });
+  document.querySelector('[data-more]').innerHTML = picks.map(function (p) { return S.card(p); }).join('');
+})();
+</script>
+<script src="assets/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>
