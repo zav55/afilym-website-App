@@ -142,9 +142,13 @@
     opt.querySelector('[data-size]').focus({ preventScroll: true });
     return true;
   }
-  function addIt(e) { var b = e.currentTarget; if (needSize()) return false; b.classList.add('is-loading'); setTimeout(function () { b.classList.remove('is-loading'); }, 350); S.add(p.id, size, 1); return true; }
+  function addIt(e, once) {
+    var b = e.currentTarget; if (needSize()) return false;
+    if (once && S.bag().some(function (l) { return S.lineKey(l) === p.id + '|' + size; })) return true;   /* Buy now: already in the bag, don't add a second one */
+    b.classList.add('is-loading'); setTimeout(function () { b.classList.remove('is-loading'); }, 350); S.add(p.id, size, 1); return true;
+  }
   root.querySelector('[data-addbag]').addEventListener('click', function (e) { if (addIt(e)) S.openBag(); });
-  root.querySelector('[data-buynow]').addEventListener('click', function (e) { if (addIt(e)) location.href = 'checkout.html'; });
+  root.querySelector('[data-buynow]').addEventListener('click', function (e) { if (addIt(e, true)) location.href = 'checkout.html'; });
 
   var mbar = document.querySelector('[data-mbar]');
   mbar.innerHTML = '<span>' + S.rs(p.p) + '</span><button class="e-btn e-btn--ghost" type="button" data-m="add">Add to bag</button><button class="e-btn" type="button" data-m="buy">Buy now</button>';

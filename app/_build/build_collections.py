@@ -16,10 +16,13 @@ def nxt(c):
     return ORDER[(ORDER.index(c) + 1) % 6]
 
 
+CURRENT = ' aria-current="page"'  # kept out of the f-string: Python before 3.12 rejects a backslash there
+
+
 def foot(c):
     return f'''<footer class="cfoot">
         <a class="e-mark" href="index.html">EFILYM</a>
-        <nav aria-label="All collections">{''.join(f'<a href="{k}.html"{" aria-current=\"page\"" if k == c else ""}>{NAMES[k]}</a>' for k in ORDER)}<a href="process.html">How we work</a></nav>
+        <nav aria-label="All collections">{''.join(f'<a href="{k}.html"{CURRENT if k == c else ""}>{NAMES[k]}</a>' for k in ORDER)}<a href="process.html">How we work</a></nav>
         <p class="e-demo">Shahpur Sadar, Sargodha · 0326 8639654 · Example store for investors: photos are placeholders, nothing is sold.</p>
       </footer>'''
 

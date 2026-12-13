@@ -12,7 +12,8 @@
   /* ---------- storage ---------- */
   function load(k, fallback) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: bag lives for this page only */ } }
-  var bag = load(KEY, []).filter(function (l) { return byId[l.id]; });
+  var bag = load(KEY, []).filter(function (l) { return l && byId[l.id]; });
+  bag.forEach(function (l) { l.q = Math.max(1, Math.min(9, Math.floor(+l.q) || 1)); l.size = String(l.size || ''); });   /* a bad saved quantity must not break the totals */
 
   function lineKey(l) { return l.id + '|' + (l.size || ''); }
   function totals() {
